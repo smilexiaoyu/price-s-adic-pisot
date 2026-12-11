@@ -1,0 +1,8 @@
+Fri Dec 11 03:35:13 CST 2026
+compiling Edges
+compiling Ends
+compiling Gap
+compiling Swap
+     126 audit.txt
+d5b135afcb4c66188e27e26a6b77a9a7448192d621542d7bb4b3a216bf48786e  fresh.ndjson
+./fresh.ndjson ../price.ndjson differ: char 291923505, line 5401125

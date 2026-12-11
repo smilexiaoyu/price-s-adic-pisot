@@ -1,0 +1,8 @@
+proof-sha.txt 91 files match
+Local import graph: 89 subordinate modules + Price.lean
+Axiom table: {'propext, Classical.choice, Quot.sound': 195, 'propext, Quot.sound': 1}
+Export metadata: {'exporter': {'name': 'lean4export', 'version': '3.1.0'}, 'format': {'version': '3.1.0'}, 'lean': {'githash': '611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9', 'version': '4.36.0'}}
+SHA256: 381bab20f7e75896af061b6cfc8d2cce68735249e848f02e7281a92e9b745f17 exact Mac export match: True
+Axiom records: ['Classical.choice', 'Quot.sound', 'propext']
+196 roots found in NDJSON, including 8 principal theorems
+OK. These static checks do not replace kernel replay.

@@ -1,0 +1,203 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=24mm,right=24mm,top=21mm,bottom=21mm]{geometry}
+\usepackage{amsmath,amssymb,fontspec,xcolor}
+\setmainfont{Noto Serif CJK SC}
+\setsansfont{Noto Sans CJK SC}
+\setmonofont{DejaVu Sans Mono}[Scale=0.84]
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus .6pt
+\definecolor{ink}{HTML}{123747}
+\definecolor{green}{HTML}{00685F}
+\definecolor{low}{HTML}{415B65}
+\definecolor{pale}{HTML}{EDF6F3}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\linespread{1.46}
+\raggedbottom
+\newcommand{\startpg}[2]{{\sffamily\small\bfseries\color{green}S-ADIC PISOT\quad / \quad LEAN 4.36\hfill #1}\par
+{\color{green}\hrule height 0.85pt}\vspace{12pt}
+{\sffamily\bfseries\LARGE\color{ink}#2}\par\medskip}
+\newcommand{\hd}[1]{\par\smallskip{\sffamily\bfseries\large\color{green}#1}\par\nobreak}
+\newcommand{\footpg}[1]{\par\vfill{\color{green}\hrule height .45pt}\vspace{3pt}
+{\color{low}\footnotesize\sffamily #1\hfill \thepage\quad / \quad 7}\par\newpage}
+\newcommand{\note}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}
+\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep}{\color{ink}#1}}\endgroup\par}
+\newcommand{\src}[1]{{\color{low}\small\ttfamily #1}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\T}{\mathbb T}
+\newcommand{\ab}{\operatorname{ab}}
+\newcommand{\I}{\mathcal I}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\blank}{\hspace{.6em}}
+\begin{document}
+\startpg{定理与范围 \quad 2026 年 12 月 11 日}{任意有限字母表上的 PRICE 型 S-adic Pisot 猜想}
+\textbf{Lean 形式化证明导读}\quad
+将无限词的前缀计数投影到环面，每读一个字母，相位就沿同一个方向平移一步。关键问题是，已知相位，能否恢复整条符号序列？下面的定理给出几乎处处肯定的回答。
+
+\note{\textbf{定理}\quad 设有限字母表有 $d\ge 2$ 个字母。对任意满足 PRICE 条件的幺模代换指令序列，单侧和双侧语言移位各有唯一不变概率测度，且都与同一个 $(d-1)$ 维环面上的 Haar 平移测度共轭。两者均有纯离散谱。相应的 Rauzy 子瓦片按零和整数格平移，处处覆盖，几乎处处恰好覆盖一次。}
+
+\hd{从哪一行开始核查}
+主入口在 \src{Price/Main.lean}，命名空间为 \src{Price.Directive}。\\
+\src{price\_s\_adic\_pisot} 汇总全部结论。\\
+\src{PRIC.complete} 去掉了对复返左向量的输入要求。\\
+\src{pric\_explicit} 在 \src{Price/Statement.lean} 中逐项展开假设与双侧 $L^2$ 谱结论，适合先检查是否暗含了待证结论。
+
+\hd{最困难的一步}
+在某一层切开整条符号路径，截断会制造假差异。证明只记录两端固定宽度内的带标号整数边。足够多次微小平移中，必有两次端部完全相同。它们的差在展开后只留下占比趋零的边，而一阶矩仍能测出平移方向。取足够多的方向，就能控制任意两个相邻字母的交换。
+
+\hd{结论的边界}
+这里保留了返回层语言的统一平衡性。文献 [1] 的猜想 3.5 对平衡性只要求初始语言满足，仍超出本证明的范围。这份导读供独立复核，用语和细节以随附 Lean 源码为准。
+
+\hd{阅读顺序}
+第 2 页列出定义。第 3 至 5 页从指令序列构造可比较的窗口。第 6 页说明一阶矩为何足以处理任意字母数。第 7 页用反证法排除多重覆盖，再把几何结论转回符号动力系统。
+
+\footpg{总入口 \quad Price/Main.lean \qquad Price/Statement.lean}
+\startpg{01 \quad 假设}{指令序列的量词}
+令 $\sigma_s:A\to A^+$ 为非擦除代换。记
+$\sigma_{[s,t)}=\sigma_s\circ\cdots\circ\sigma_{t-1}$，先作用右端。矩阵第 $j$ 列是字母 $j$ 的像的计数向量。各单步矩阵行列式均为 $\pm1$。记乘积为 $M_{[s,t)}$。Lean 中 \src{mat} 的两个自然数参数分别是起点和长度。
+
+第 $s$ 层语言 $\mathcal L_s$ 由某个 $\sigma_{[s,t)}(j)$ 中出现的全部有限因子组成，其中 $t\ge s$，$j\in A$。取值于 $A$ 的单侧或双侧序列，所有有限窗口都属于 $\mathcal L_0$ 时，便是所研究的移位空间的点。
+
+\hd{同一对严格递增的自然数列 $n_k,\ell_k$}
+\textbf{P}\quad 存在固定 $b>0$ 和逐项正的矩阵 $B$，使每个 $\ell_k\ge b$ 且
+$M_{[\ell_k-b,\ell_k)}=B$。
+
+\textbf{R}\quad 每个 $0\le j<\ell_k$ 都有 $\sigma_{n_k+j}=\sigma_j$。这里要求代换本身相等，包含字母的排列顺序。
+
+\textbf{I}\quad 对每个起点 $s$，存在阈值 $m_s$，使每个 $m\ge m_s$ 的 $M_{[s,s+m)}$ 的特征多项式在 $\mathbb Q$ 上不可约。
+
+\textbf{C}\quad 存在同一个常数 $C$，使所有 $\mathcal L_{n_k+\ell_k}$ 中任一对等长词 $u,v$ 对每个字母 $i$ 都满足 $\big||u|_i-|v|_i\big|\le C$。
+
+\textbf{E}\quad 存在非零非负向量 $v$ 和正数 $a_k$，使
+$a_k M_{[0,n_k)}^{\mathsf T}v\to v$。这等价于方向归一化后复返。
+
+\note{源码将前四项连同字母数、非擦除与幺模条件封装为 \src{PRIC}。在同一组见证上加入 E 并取存在量词，得到 \src{PRICE}。主证明只调用前一组条件。这一事实本身不说明两类指令序列严格不同。}
+\hd{谱结论具体指什么}
+对移位 $T$ 和唯一不变 Borel 概率测度 $\mu$，记 $U_TF=F\circ T$。结论要求
+\[
+  \overline{\operatorname{span}_{\mathbb C}\{F\in L^2(\mu;\mathbb C):
+             \exists \lambda\in\mathbb C,\ U_TF=\lambda F\}}=L^2(\mu;\mathbb C).
+\]
+此处闭包取 $L^2$ 范数拓扑，所用测度的存在性、唯一性和不变性均由证明给出。
+\footpg{定义 \quad Directive · Shift · OneSide \qquad 文献 [1] 定义 5.8}
+\startpg{02 \quad 频率与体积}{把不同层放入同一个空间}
+记 $H z=\sum_i z_i$，$f_s$ 为第 $s$ 层和为一的频率向量，$\pi_s z=z-(Hz)f_s$。平衡性经有限代换向前传递，得每层的前缀偏差有界。不可约性给出频率坐标的有理线性无关性。借助复返块，证明还得到对每个固定整数向量 $z$ 的收缩
+\[
+                 \pi_0 M_{[0,m)}z\longrightarrow 0 .
+\]
+\hd{用棱柱比较不同层的体积}
+选取在任意深度都能以一个代换块起始的基点 $x^{(s)}$。以 $\ab$ 表示字母计数，定义子瓦片和沿频率方向加厚的棱柱
+\[
+ R_{s,i}=\overline{\{\pi_s\ab(x^{(s)}_{[0,m)})\,:\,x^{(s)}_m=i\}},
+ \qquad B_{s,i}=R_{s,i}+[0,1] f_s .
+\]
+从第 $m$ 层返回第零层，令 $M=M_{[0,m)}$，$S=HMf_m$。相应线性变换满足
+\[
+ A=\pi_0 M+f_0H,\qquad A\pi_m z=\pi_0 Mz,\qquad |\det A|=1/S .
+\]
+按字母在代换词中出现的位置，零层棱柱分解为平移后的深层棱柱的像。此时只得到体积的次可加不等式。
+
+\hd{统一的体积常数}
+取 $\rho=\max_i |B_{0,i}|/f_{0,i}$，其中竖线表示体积。复返时的紧集外逼近给出上界，并由代换关系传到每一层。最大值处取等号，正矩阵迫使充分深层的所有坐标都取等号，再用复返和传递得到
+\[
+            |B_{s,i}|=\rho f_{s,i}\qquad(s\ge0,\ i\in A).
+\]
+因此同一棱柱分解中各出现位置的像两两交集为零测集。环面覆盖给出 $\rho\ge1$，没有假设它是整数。
+
+\note{两个尺度不能混用。式中的 $1/S$ 是棱柱变换的体积因子。后文的边数用全部字母像长度之和 $N$ 归一化。因 $f_m$ 是概率向量，$S\le N$，这给出了第 5 页估计所需的不等式方向。}
+\footpg{Frequency · Independent · Contraction · Prism · Rigidity · Disjoint}
+\startpg{03 \quad 非平稳性}{同时控制频率、高度和标记}
+单一代换可以反复使用同一个矩阵。指令序列需要选出一列层数 $b_r$，让此后的所有比较都沿这同一列成立。下文简写
+\[
+ M_r=M_{[0,b_r)},\quad N_r=\sum_j HM_r e_j,\quad
+ g_r=HM_r/N_r,\quad \widehat f_r=f_{b_r}.
+\]
+\hd{嵌套返回的三个作用}
+利用 R，把旧层数 $s$ 接在一次足够长的返回 $n_k$ 后面。新乘积为
+$M_{[0,n_k)}M_{[0,s)}$。因此所选旧乘积始终是以后乘积的右因子。
+
+一方面，逐次约束频率的移动量，避开依次枚举的整数关系，得到 $\widehat f_r\to f$，其中 $f$ 正且坐标有理线性无关。另一方面，取子列使 $g_r\to g$。对每个非零整数 $z$，收缩性与幺模性迫使某个 $M_rz$ 的各坐标严格同号。嵌套关系让这种符号在归一化后仍留下正的绝对下界。由此 $g$ 正，且 $z\mapsto gz$ 在整数格上单射。
+
+同时控制相邻返回棱柱的对称差和外界，得到有界可测集 $K_i$，使
+\[
+ |B_{b_r,i}\mathbin{\triangle}K_i|\longrightarrow0,\qquad |K_i|=\rho f_i .
+\]
+
+\hd{相位决定带标号的边}
+写 $\pi z=z-(Hz)f$。在相位 $y$，只要 $y+\pi z\in K_i$，便标记从 $z$ 指向 $z+e_i$ 的边。真实第 $b_r$ 层用 $\widehat f_r,B_{b_r,i}$ 作相同定义。任意固定有限组边的标记事件均按对称差收敛，包括指定某些边不出现的联合事件。
+
+沿 $f$ 方向将 $(k/f_i)f$ 逐坐标下取整。得到的整数点互异且投影有界。相应的标记事件都在同一有界区域内，测度相同且为正。对尾并集取交，便能在正测度相位上同时看到任意多个标记。
+
+\hd{从极限图案回到真实层}
+固定窗口和有限个平移时，有界性将所有可能出现的边限制在同一个有限盒内。把正测度相位集按照盒内的全部标记细分，至少有一种联合图案仍占正测度。先用小球截取其中的一部分，再用对称差收敛转到真实层。这样保留了各个平移之间的依赖关系。
+\footpg{Nested · Selection · Bound · Limits · LimitSystem · Rich · Records}
+\startpg{04 \quad 关键估计}{两端相同，截断就不会制造假差异}
+给定平移 $u\in\Z^d$，在窗口 $|Hz|\le m$ 中，收集满足
+$y+\pi(z+u)\in K_i$ 的全部边 $(z,i)$，将其和记作 $D_u$。比较有限多个 $\|\pi u\|\le1$ 的平移。上一页的构造允许选取 $D_0$ 任意大，且整组窗口图案在正测度相位上出现。
+
+\hd{为何只需固定宽度}
+将 $(z,i)$ 展开成从 $M_rz$ 出发、按 $\sigma_{[0,b_r)}(i)$ 行走的路径。若两个被标记的父边产生同一条子边，令 $a$ 为父边起点之差。两个前缀的长度控制 $|g_r a|$，棱柱和相位的界控制 $\|\pi_{b_r}a\|$。于是
+\[
+ Ha=\frac{g_r a-g_r\pi_{b_r}a}{g_r\widehat f_r}
+\]
+一致有界。取整数界 $W$，只记录 $m-W<|Hz|\le m$ 中的边。每端各点减去同端某一点后，落在固定有限盒内。因此对每个窗口，记录的可能数至多为同一个 $K$，与 $m$ 无关。
+
+\hd{为何剩余的边只占极小比例}
+固定一对端部记录相同的窗口，令 $C=D_u-D_v$。有限联合事件的收敛给出直径可任意小、体积统一不低于 $\beta>0$ 的紧相位集 $E_r$。剔除零测例外后，完整展开的每个标记子边只有一个父边。若窗内一条子边只能靠窗外父边抵消，其窗内父边一定靠近端点，因而已在另一窗口出现，矛盾。
+
+记 $\I_r$ 为未归一化的展开，$\delta_r(u)=\pi_0 M_r u$。起点 $x$ 对应的探测集为 $\pi_0 x+A_r E_r$。若两探测集相交，幺模性给出整数 $z=M_r^{-1}(x-x')$。其归一化高度 $g_rz$ 有界，投影 $\pi_{b_r}z$ 的范数不超过 $E_r$ 的直径，故 $z$ 只可能取有限多个值。由 $\pi z\ne0$ 对非零整数 $z$ 成立，取足够小的直径就能迫使 $x=x'$。每个探测集体积至少 $\beta/N_r$。于是
+\[
+ \beta\,\frac{\|\I_r C\|_1}{N_r}
+ \le\sum_i |(B_{0,i}-\delta_r(u))\mathbin{\triangle}(B_{0,i}-\delta_r(v))|
+ \longrightarrow0 .
+\]
+右边由平移在 $L^1$ 中的连续性趋零。下文称具有此衰减性质的链为慢链。
+
+\footpg{Parents · Paint · Match · Separate · Compare · Join}
+\startpg{05 \quad 从局部到整体}{一阶矩给出全部横向自由度}
+\hd{端部相同的窗口仍能区分方向}
+固定 $\|\pi v\|<1/(K+1)$ 的整数向量 $v$，取 $u=tv$，$t=0,\ldots,K$。有两个不同指标 $i>j$ 的端部记录相同。令 $T(C)=\sum_{z,a} C_{z,a}\,\pi z$，$w$ 是 $D_0$ 的边数。平移只在两端改变有界层数的边，故
+\[
+ T(D_{tv})=T(D_0)-tw\pi v+O_v(1),\qquad
+ -T\!\left(\frac{D_{iv}-D_{jv}}{(i-j)w}\right)=\pi v+O_v(1/w).
+\]
+先对每个固定窗口证明慢链性质，再令 $w$ 增大。由环面稠密性可选任意小、彼此独立的 $d-1$ 个投影。行列式连续性给出 $d-1$ 条慢链，其矩张成 $\ker H$。
+
+\hd{从矩到 Laurent 多项式}
+若慢链的边界非零，取边界支撑上 $gz$ 最小的点。用截断函数 $\max(t-g_rz,0)$ 将它与其余点分开，沿展开路径求和望远镜消去。边界测试有非零极限，却受趋零的归一化总变差控制。因此慢链闭合。
+
+把链写成 Laurent 列 $C_a(X)=\sum_z C_{z,a}X^z$。以 $z_a$ 和 $(Hz)z_a$ 测试闭合关系，得到
+\[
+ C_a(\mathbf1)=0,\qquad
+ \left.\frac{d}{dt}C_a(e^t,\ldots,e^t)\right|_{t=0}=-T(C)_a .
+\]
+加一列坐标单位向量后，将其余列除以 $t$ 再令 $t\to 0$，极限方阵可逆。原 Laurent 行列式 $P$ 因而非零。伴随矩阵将 $PC$ 写成这些列的组合。若 $C$ 闭合，单位列的系数必为零，所以 $PC$ 是慢链。
+
+\hd{为何可以去掉因子 $P$}
+取 $P$ 中 $gz$ 最小的单项式，其余各项在极限高度上都与它相隔一个正距离。展开后用最小项解出当前高度带中的系数，右边只用到 $PC$ 和更低高度带内的系数。固定链的归一化支撑高度有界，只需有限次迭代，即可去掉非零因子。故每个基本方格的边界都是慢链，特别是 $ab$ 和 $ba$ 展开后的边差为 $o(N_r)$。
+
+\footpg{Variation · Windows · Small · Flux · FirstOrder · Transverse · Cycles · Inflation}
+\startpg{06 \quad 结论与复核}{排除多重覆盖，恢复符号序列}
+\hd{一个不能消失的重叠}
+若 $\rho>1$，取 $1/\rho<c<1$。沿高度 $g$ 倾斜并缩短棱柱，得到总体积 $c\rho>1$ 的一族集合。单位格的体积只有一，因此有正测度重叠。相对位移只有有限种，故存在固定的两条不同父边 $(0,j),(z,k)$，满足
+\[
+                 -g_k<gz<g_j ,
+\]
+且有无穷多个层次的两条展开路径没有共同子边。这个结论来自同一分解中不同出现位置的几乎处处不交。
+
+选择连接词 $a,b$ 使 $\ab(b)-\ab(a)=z$。令 $U=aj,V=bk$。上式保证 $UV$ 与 $VU$ 展开时，两段目标字母的高度区间有正比例重叠。没有共同子边会使边差至少为 $N_r$ 的一个固定正比例。但 $UV$ 只须有限次相邻交换就能变成 $VU$，上一页给出的总损失为 $o(N_r)$。矛盾，故 $\rho=1$。
+
+\hd{从体积一到谱}
+删去坐标 $p$ 使零和格对应 $\Z^{d-1}$。将子瓦片按单位立方体切开，利用总体积和处处覆盖，得到几乎处处唯一的字母与平移指标。去掉重叠集及全部整数次旋转像，相位唯一决定整条序列。相位由未来前缀确定，因而单侧也成立。环面平移向量为 $(-f_{0,i})_{i\ne p}\bmod 1$。拉回 Haar 测度和 Fourier 特征函数，得到唯一不变概率及复 $L^2$ 纯离散谱。
+
+\hd{文献与核验入口}
+{\small [1] Berthé, Steiner \& Thuswaldner. \textsf{Geometry, dynamics, and arithmetic of S-adic shifts}. Ann. Inst. Fourier 69 (2019), 1347–1409.\\
+{}[2] W. Steiner. HDR，第 30 页，PRICE 型环面共轭猜想。}
+
+{\small 核验记录、版本与局限见压缩包中的 \src{README.md}。本导读省略了技术细节，独立评审应重建源码并逐项核对定理的类型。}
+\par\vfill{\color{green}\hrule height .45pt}\vspace{3pt}
+{\color{low}\footnotesize\sffamily Obstruction · Gap · Swap · Tiling · CodeCore · Realization · OneSide\hfill 7\quad / \quad 7}
+\end{document}
