@@ -1,0 +1,79 @@
+{
+  "different_kind_or_type": {
+    "count": 5,
+    "private_samples": [
+      "._private.PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.MefAffine.0.PaperLib.Pisot.Native.NativeTorusLift.linearInflation._proof_1",
+      "._private.PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.MefAffine.0.PaperLib.Pisot.Native.NativeTorusLift.linearInflation._proof_2",
+      "._private.PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.MefAffine.0.PaperLib.Pisot.Native.NativeTorusLift.linearInflation._proof_3"
+    ],
+    "public_count": 0,
+    "public_samples": []
+  },
+  "different_value": {
+    "count": 15,
+    "private_samples": [
+      "._private.PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.MefAffine.0.PaperLib.Pisot.Native.NativeTorusLift.linearInflation._proof_1",
+      "._private.PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.MefAffine.0.PaperLib.Pisot.Native.NativeTorusLift.linearInflation._proof_2",
+      "._private.PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.MefAffine.0.PaperLib.Pisot.Native.NativeTorusLift.linearInflation._proof_3"
+    ],
+    "public_count": 10,
+    "public_samples": [
+      ".PaperLib.Pisot.GeneralAlgebra.complex_power_mul_conjugateProduct_ne_rat",
+      ".PaperLib.Pisot.Native.NativeTorusLift.continuous_linearInflation",
+      ".PaperLib.Pisot.Native.NativeTorusLift.historyFactor_surjective",
+      ".PaperLib.Pisot.Native.NativeTorusLift.historyRotationFlow._proof_1",
+      ".PaperLib.Pisot.Native.NativeTorusLift.historyRotationFlow._proof_2",
+      ".PaperLib.Pisot.Native.NativeTorusLift.linearDeflation",
+      ".PaperLib.Pisot.Native.NativeTorusLift.linearInflation",
+      ".PaperLib.Pisot.Native.NativeTorusLift.linearInflationHomeomorph"
+    ]
+  },
+  "first_difference": [
+    "._private.PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.MefAffine.0.PaperLib.Pisot.Native.NativeTorusLift.linearInflation._proof_1",
+    "._private.PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.MefAffine.0.PaperLib.Pisot.Native.NativeTorusLift.linearInflation._proof_2"
+  ],
+  "identical": false,
+  "identical_prefix_lines": 7452924,
+  "kinds_left": {
+    "axiom": 3,
+    "ctors": 1146,
+    "def": 11857,
+    "opaque": 2,
+    "quot": 4,
+    "recs": 1048,
+    "thm": 47908,
+    "types": 1046
+  },
+  "kinds_right": {
+    "axiom": 3,
+    "ctors": 1146,
+    "def": 11857,
+    "opaque": 2,
+    "quot": 4,
+    "recs": 1048,
+    "thm": 47909,
+    "types": 1046
+  },
+  "only_left": {
+    "count": 0,
+    "private_samples": [],
+    "public_count": 0,
+    "public_samples": []
+  },
+  "only_right": {
+    "count": 1,
+    "private_samples": [
+      "._private.PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.MefAffine.0.PaperLib.Pisot.Native.NativeTorusLift.linearInflation._proof_4"
+    ],
+    "public_count": 0,
+    "public_samples": []
+  },
+  "same_root_type_and_value": {
+    ".Nonunit.Example.all_orders": true,
+    ".Nonunit.Example.determinant": true,
+    ".Nonunit.Example.different": true,
+    ".Nonunit.all_directives": true,
+    ".Nonunit.nonsingular": true,
+    ".Nonunit.pureDiscreteConjecture": true
+  }
+}

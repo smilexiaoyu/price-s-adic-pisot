@@ -1,0 +1,45 @@
+def Nonunit.PureDiscreteConjecture.{u_1} : Type u_1 → Prop :=
+fun I =>
+  ∀ (n : ℕ),
+    0 < n →
+      ∀ (F : CommonMatrix.Family (Fin n) I),
+        CommonMatrix.Primitive F.matrix →
+          1 < |F.matrix.det| →
+            CommonMatrix.IrreduciblePisot F.matrix →
+              ∀ (w : ℕ → I),
+                Price.PureSystem ⇑(Price.Directive.shift (F.directive w) 0) ∧
+                  Price.PureSystem (Price.Directive.oneShift (F.directive w))
+def CommonMatrix.Primitive.{u_1} : {A : Type u_1} → [Fintype A] → [DecidableEq A] → Matrix A A ℤ → Prop :=
+fun {A} [Fintype A] [DecidableEq A] M => ∃ b, 0 < b ∧ ∀ (i j : A), 0 < (M ^ b) i j
+def CommonMatrix.IrreduciblePisot.{u_1} : {A : Type u_1} → [Fintype A] → [DecidableEq A] → Matrix A A ℤ → Prop :=
+fun {A} [Fintype A] [DecidableEq A] M =>
+  Irreducible (M.map ⇑(Int.castRingHom ℚ)).charpoly ∧
+    ∃ β,
+      1 < β ∧
+        (M.map ⇑(Int.castRingHom ℂ)).charpoly.IsRoot ↑β ∧
+          ∀ (z : ℂ), (M.map ⇑(Int.castRingHom ℂ)).charpoly.IsRoot z → z = ↑β ∨ ‖z‖ < 1
+def Price.PureSystem.{u_1} : {X : Type u_1} → [MeasurableSpace X] → (X → X) → Prop :=
+fun {X} [MeasurableSpace X] T =>
+  ∃ μ,
+    MeasureTheory.IsProbabilityMeasure μ ∧
+      Price.DiscreteSpectrum T μ ∧
+        ∀ (η : MeasureTheory.Measure X),
+          MeasureTheory.IsProbabilityMeasure η → MeasureTheory.MeasurePreserving T η η → η = μ
+def Price.DiscreteSpectrum.{u_1} : {X : Type u_1} →
+  [inst : MeasurableSpace X] → (X → X) → MeasureTheory.Measure X → Prop :=
+fun {X} [MeasurableSpace X] T μ =>
+  MeasureTheory.IsFiniteMeasure μ ∧
+    ∃ (hT : MeasureTheory.MeasurePreserving T μ μ),
+      (Submodule.span ℂ {v | ∃ c, (MeasureTheory.Lp.compMeasurePreservingₗᵢ ℂ T hT) v = c • v}).topologicalClosure = ⊤
+Nonunit.pureDiscreteConjecture.{u_1} (I : Type u_1) [Fintype I] [Nonempty I] : Nonunit.PureDiscreteConjecture I
+Nonunit.nonsingular.{u_1} {n : ℕ} (hn : 2 ≤ n) {I : Type u_1} [Fintype I] [Nonempty I]
+  (F : CommonMatrix.Family (Fin n) I) (hp : CommonMatrix.Primitive F.matrix) (hd : F.matrix.det ≠ 0)
+  (hi : CommonMatrix.IrreduciblePisot F.matrix) (w : ℕ → I) :
+  Price.PureSystem ⇑(Price.Directive.shift (F.directive w) 0) ∧
+    Price.PureSystem (Price.Directive.oneShift (F.directive w))
+'PaperLib.Pisot.Native.exists_common_descendant_of_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nonunit.Model.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nonunit.Model.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nonunit.Mean.pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nonunit.nonsingular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nonunit.pureDiscreteConjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
