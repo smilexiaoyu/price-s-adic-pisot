@@ -1,0 +1,6 @@
+fresh/proof.ndjson source-build/proof.ndjson differ: char 400578523, line 7451666
+DIFFERENT proof.ndjson
+fresh/extension.ndjson source-build/extension.ndjson differ: char 401816948, line 7452925
+DIFFERENT extension.ndjson
+IDENTICAL axioms.log
+IDENTICAL extras-axioms.log

@@ -1,0 +1,45 @@
+BUILD Base
+OK Base
+BUILD Perron
+OK Perron
+BUILD Matches
+OK Matches
+BUILD Pool
+OK Pool
+BUILD Uniform
+OK Uniform
+BUILD Returns
+OK Returns
+BUILD Placement
+OK Placement
+BUILD Gaps
+OK Gaps
+BUILD Mean
+OK Mean
+BUILD Bohr
+OK Bohr
+BUILD Unique
+OK Unique
+BUILD Fourier
+OK Fourier
+BUILD Density
+OK Density
+BUILD Koopman
+OK Koopman
+PASS FIRST 14
+BUILD Pure
+OK Pure
+BUILD Target
+OK Target
+BUILD Systems
+OK Systems
+BUILD Unary
+OK Unary
+BUILD Complete
+OK Complete
+AUDIT_OK
+ 451759626 proof.ndjson
+EXPORT_OK
+Fri Dec 11 09:34:09 UTC 2026
+Fri Dec 11 09:54:21 UTC 2026
+CHECK_EXIT=0

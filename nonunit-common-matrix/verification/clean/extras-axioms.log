@@ -1,0 +1,19 @@
+def Price.Directive.space.{u_1} : {A : Type u_1} → Price.Directive.Seq A → ℕ → Set (ℤ → A) :=
+fun {A} σ s => {x | ∀ (z : ℤ) (m : ℕ), Price.Directive.window x z m ∈ Price.Directive.language σ s}
+def Price.Directive.oneSpace.{u_1} : {A : Type u_1} → Price.Directive.Seq A → Set (ℕ → A) :=
+fun {A} σ => {x | ∀ (k m : ℕ), Price.Directive.oneWindow x k m ∈ Price.Directive.language σ 0}
+def Price.Directive.language.{u_1} : {A : Type u_1} → Price.Directive.Seq A → ℕ → Set (List A) :=
+fun {A} σ s => {u | ∃ n i, u <:+: Price.Directive.block σ s n i}
+def Price.Directive.incidence.{u_1} : {A : Type u_1} → [DecidableEq A] → Price.Directive.Rule A → Matrix A A ℤ :=
+fun {A} [DecidableEq A] φ => Matrix.of fun i j => Price.Directive.counts (φ j) i
+Nonunit.all_directives {n : ℕ} (hn : 0 < n) (σ : Price.Directive.Seq (Fin n)) (M : Matrix (Fin n) (Fin n) ℤ)
+  (hM : ∀ (k : ℕ), Price.Directive.incidence (σ k) = M) (hp : CommonMatrix.Primitive M)
+  (hi : CommonMatrix.IrreduciblePisot M) :
+  Price.PureSystem ⇑(Price.Directive.shift σ 0) ∧ Price.PureSystem (Price.Directive.oneShift σ)
+Nonunit.Example.all_orders (w : ℕ → Bool) :
+  Price.PureSystem ⇑(Price.Directive.shift (Nonunit.Example.family.directive w) 0) ∧
+    Price.PureSystem (Price.Directive.oneShift (Nonunit.Example.family.directive w))
+'Nonunit.all_directives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nonunit.Example.all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nonunit.Example.different' depends on axioms: [propext, Quot.sound]
+'Nonunit.Example.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]

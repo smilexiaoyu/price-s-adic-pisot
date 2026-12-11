@@ -1,0 +1,25 @@
+def Review.Claim : Prop :=
+∀ (d : ℕ),
+  0 < d →
+    ∀ (σ : ℕ → Fin d → List (Fin d)) (M : Matrix (Fin d) (Fin d) ℤ),
+      (∀ (t : ℕ) (i j : Fin d), ↑(List.count i (σ t j)) = M i j) →
+        (∃ r, 0 < r ∧ ∀ (i j : Fin d), 0 < (M ^ r) i j) →
+          Irreducible (M.map ⇑(Int.castRingHom ℚ)).charpoly →
+            (∃ β,
+                1 < β ∧
+                  (M.map ⇑(Int.castRingHom ℂ)).charpoly.IsRoot ↑β ∧
+                    ∀ (z : ℂ), (M.map ⇑(Int.castRingHom ℂ)).charpoly.IsRoot z → z = ↑β ∨ ‖z‖ < 1) →
+              Review.Spectral (Review.left (Review.product σ)) ∧
+                Review.Spectral (Review.rightInfiniteLeft (Review.product σ))
+def Review.Spectral : {X : Type} → [MeasurableSpace X] → (X → X) → Prop :=
+fun {X} [MeasurableSpace X] T =>
+  (∃! μ, MeasureTheory.IsProbabilityMeasure μ ∧ MeasureTheory.MeasurePreserving T μ μ) ∧
+    ∀ (μ : MeasureTheory.Measure X),
+      MeasureTheory.IsProbabilityMeasure μ →
+        ∀ (h : MeasureTheory.MeasurePreserving T μ μ),
+          (Submodule.span ℂ
+                {g |
+                  g ≠ 0 ∧
+                    ∃ c, ‖c‖ = 1 ∧ (MeasureTheory.Lp.compMeasurePreservingₗᵢ ℂ T h) g = c • g}).topologicalClosure =
+            ⊤
+'Review.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
