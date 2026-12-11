@@ -1,0 +1,38 @@
+\hd{The statement to inspect.}
+The entry point \id{Prism.full} takes an arbitrary sequence with a common matrix, primitivity, the irreducible Pisot condition and \(d\ge 2\). The witness carries equality of its directive with the supplied sequence. The exchange and volume assertions extend \id{Prism.explicit_real_padic}. The spectral consequence is also available as \id{Nonunit.all_directives}. This latter declaration is compiled with the project and lies outside the list of 19 individual axiom reports.
+
+\hd{Source boundary.}
+On 11 December 2026 we ran a fresh project build in an existing OrbStack Debian 13 guest on AArch64. We used the official Linux Lean 4.36.0 release and verified the nine Git revisions in the dependency manifest, including Mathlib at
+\begin{center}
+\id{fc4f59e577feb1a4956671bc04ac18aaaf8cd842}.
+\end{center}
+External libraries used precompiled artifacts. The new local output tree started empty. We checked the frozen source manifest before and after compiling the entire local dependency graph, including the proof of the stationary input.
+
+\hd{Results.}
+All 265 local files compiled in 705 seconds. They comprise 231 previously developed dependencies, 30 geometry modules, one umbrella and three audits. The audit outputs matched the original records byte for byte. The 19 axiom reports use only subsets of \(\{\text{\id{propext}},\text{\id{Classical.choice}},\text{\id{Quot.sound}}\}\).
+
+Exporting the dependency closures of the named roots took 246 seconds. All three SHA-256 digests matched the original macOS records. The table abbreviates each digest to its first 16 hexadecimal digits.
+
+\medskip
+{\small\renewcommand{\arraystretch}{1.28}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+\textbf{Group}&\textbf{Bytes}&\textbf{SHA-256 prefix}&\textbf{Acceptances}\\
+\midrule
+Full realization & 466\,217\,161 & \id{03bc72811c0918cc} & \replayFull \\
+Explicit coordinates & 466\,514\,022 & \id{7d9dd005a7892d56} & \replayExplicit \\
+Examples & 466\,489\,300 & \id{3a16480a3df92680} & \replayExamples \\
+\bottomrule
+\end{tabular*}\par}
+\medskip
+Compilation and export ran as an unprivileged user. We used Linux bubblewrap for replay through \id{lake check --paranoid --json --from-export}. The six checkers are Lean paranoid, lean4lean, nanoda, con-leche, con-ron and Lean default. The bundle contains the original streams, timestamps, exit codes, tool hashes and the source-to-declaration index.
+
+\hd{Independent reproduction.}
+From a fresh extraction run \id{python3 verify.py} for the recorded evidence. With the pinned toolchain, Git, Python 3.10 or newer and working bubblewrap on Linux, run
+\begin{center}
+\id{python3 rebuild.py ../prism-fresh --paranoid}
+\end{center}
+Use a new destination outside the bundle. The instructions also cover preinstalled dependencies. The proof exports are regenerated locally.
+
+\hd{Scope.}
+The comparisons with the two classical models, the number-field identification, the stepped tiling argument and the local rank calculations are proofs on paper. The machine checks concern the Lean statements and their dependencies. They do not certify equivalence to a statement in the literature.

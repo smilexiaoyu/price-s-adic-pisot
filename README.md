@@ -1,6 +1,27 @@
 # S-adic Pisot：PRICE 与共同关联矩阵定理
 
-本仓库包含两项相互衔接的形式化定理（Lean 4.36.0）。
+## 最新成果：共同矩阵 S-adic Pisot 系统的几何共轭与铺砌
+
+**2026-12-11 · Lean 4.36.0 · 独立复验包**
+
+在固定本原、不可约 Pisot 关联矩阵、字母数至少为二的条件下，允许代换字的顺序任意变化，无行列式单位限制。形式化结果给出单侧和双侧符号实现、实数与非阿基米德混合几何、可测共轭、基本域及瓦片体积。经典模型的精确识别、阶梯铺砌与相邻层细分由论文书面证明承担；不声称这些新增书面推导已经形式化，也不推广到任意变矩阵系统。
+
+[中文论文](Prism-Verification/paper/Prism-ZH.pdf) · [English manuscript](Prism-Verification/paper/Prism-EN.pdf) · [LaTeX source](Prism-Verification/paper/) · [Lean theorem Prism.full](Prism-Verification/project/Adic/Full.lean) · [完整独立复验包](Prism-Verification/) · [Linux 核验记录](Prism-Verification/linux/RESULTS.md)
+
+记录显示：Debian 13 / Lean 4.36.0，265 个本地 Lean 文件从源码构建，19 项公理审计，三份导出摘要与 macOS 一致，六种检查器共 18 次沙箱回放通过。依赖缓存按锁定版本复用；未从源码重新编译整个工具链或 Mathlib。
+
+```sh
+cd Prism-Verification
+python3 verify.py
+# Linux 独立重建（需匹配工具链与 bubblewrap）
+python3 rebuild.py ../prism-fresh --paranoid
+```
+
+独立复验包包含完整源码、论文、审阅指南和历史证据；作为独立项目使用，不改变此前各阶段的 Lean 源码及构建配置。
+
+---
+
+以下保留此前两项相互衔接的形式化定理及说明（Lean 4.36.0）。
 
 | 结果 | 定理入口 | 范围 |
 |---|---|---|

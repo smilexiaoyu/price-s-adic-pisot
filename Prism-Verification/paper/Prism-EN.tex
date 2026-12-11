@@ -1,0 +1,110 @@
+\RequirePackage{fix-cm}
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,top=25mm,bottom=25mm,headheight=16pt,headsep=9mm,footskip=13mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,amsthm,booktabs,tabularx,xcolor,fancyhdr}
+\usepackage[unicode,breaklinks=true]{hyperref}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}
+\newfontfamily\ens{Latin Modern Sans}
+\definecolor{navy}{HTML}{102F43}
+\definecolor{sea}{HTML}{006B65}
+\definecolor{grayink}{HTML}{496274}
+\definecolor{hair}{HTML}{A8C3C6}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,citecolor=sea,pdftitle={Geometric conjugacy and tilings for common-matrix S-adic Pisot shifts},pdfauthor={LiuLiuMath}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{navy}\ens\bfseries\small LIULIUMATH\quad\color{sea} / \quad SYMBOLIC DYNAMICS}
+\fancyhead[R]{\color{grayink}\ens\small COMMON-MATRIX S-ADIC SHIFTS}
+\fancyfoot[L]{\color{grayink}\ens\small REAL AND NON-ARCHIMEDEAN GEOMETRY}
+\fancyfoot[R]{\color{navy}\ens\bfseries\thepage}
+\renewcommand{\headrule}{\color{hair}\hrule width\headwidth height .55pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt plus 1pt minus .5pt}
+\linespread{1.01}\sloppy\raggedbottom
+\clubpenalty=8500\widowpenalty=8500\displaywidowpenalty=7000
+\makeatletter
+\renewcommand\section{\clearpage\@startsection{section}{1}{\z@}{-2ex plus -.8ex minus -.3ex}{.85ex plus .2ex}{\color{navy}\sffamily\Large\bfseries}}
+\makeatother
+\newcommand{\hd}[1]{\par\smallskip{\bfseries\color{navy}#1}\enspace\ignorespaces}
+\newcommand{\thm}[1]{\par\smallskip{\bfseries\color{sea}#1}\enspace\ignorespaces}
+\newcommand{\id}[1]{{\ttfamily\upshape\fontsize{9.3}{11.5}\selectfont\detokenize{#1}}}
+\newcommand{\guide}[1]{\par\nopagebreak\begingroup\raggedright\small\color{grayink}\itshape #1\par\endgroup}
+\newcommand{\R}{\mathbb R}\newcommand{\Z}{\mathbb Z}\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}\newcommand{\N}{\mathbb N}\newcommand{\T}{\mathbb T}
+\newcommand{\A}{\mathcal A}\newcommand{\B}{\mathcal B}\newcommand{\U}{\mathcal U}
+\newcommand{\F}{\mathcal F}\newcommand{\D}{\mathcal D}\newcommand{\W}{\mathcal W}
+\newcommand{\K}{\mathcal K}\newcommand{\G}{\mathcal G}\newcommand{\RR}{\mathcal R}
+\newcommand{\eps}{\varepsilon}\newcommand{\bs}{\boldsymbol\sigma}
+\newcommand{\pr}{\mathfrak p}\newcommand{\inte}{\operatorname{int}}
+\newcommand{\cl}{\operatorname{cl}}\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Span}{\operatorname{span}}\newcommand{\diam}{\operatorname{diam}}
+\newcommand{\ab}{\operatorname{ab}}\newcommand{\sg}{\operatorname{sgn}}
+\newcommand{\dist}{\operatorname{dist}}\newcommand{\1}{\mathbf{1}}
+\newcommand{\norm}[1]{\lVert#1\rVert_\infty}
+\newcommand{\AMS}{\href{https://arxiv.org/pdf/1301.7316\#page=14}{[AMS]}}
+\newcommand{\MT}{\href{https://www.numdam.org/item/10.5802/aif.2884.pdf}{[MT]}}
+\newcommand{\link}[2]{\href{#1}{#2}}
+\newcommand{\eqend}{\hfill\(\square\)}
+\begin{document}
+\setlength{\abovedisplayskip}{5pt plus 2pt}\setlength{\belowdisplayskip}{5pt plus 2pt}
+\setlength{\abovedisplayshortskip}{4pt}\setlength{\belowdisplayshortskip}{4pt}
+{\ens\small\bfseries\color{sea} RESEARCH MANUSCRIPT \quad / \quad 11 DECEMBER 2026\par}
+\vspace{3mm}
+{\bfseries\color{navy}\fontsize{22}{26}\selectfont
+ Geometric conjugacy and tilings for\\ common-matrix S-adic Pisot shifts\par}
+\vspace{3mm}
+{\color{hair}\hrule height .75pt}
+\medskip
+\textbf{Abstract.} Fix a primitive incidence matrix with irreducible characteristic polynomial and a Pisot dominant root, on at least two letters. For every directive of substitutions with this matrix, the actual prefix map realizes a compact group rotation on invariant conull sets. In the unimodular case we identify the precise torus map asked about by Arnoux, Mizutani and Sellami. In the non-unit case we identify the matrix completion with a compact open subgroup of the finite representation space. A unique crossing of height zero then converts lattice multiplicity one into multiplicity one for the stepped translation set. For a constant directive this gives the assertion of Minervino and Thuswaldner's Conjecture 9.3. For general directives the subdivision connects successive tails.
+
+\hd{The proof in outline.}
+The stationary input is a common-descendant theorem for overlapping intervals, included with its proof in the accompanying Lean sources [LM]. Finitely many overlap tables suffice to pass from this input to arbitrary directives. The repeated object is a table of truth values. The substitutions that produced it need never recur. This gives a whole matching block at each scale. A uniform bound on the number of words in a phase fibre lets us control all alternative readings at once.
+
+The comparison with the classical non-unit model involves a second distinction. A lattice describes the translations at a fixed integer level. The classical translation set uses a real interval whose length depends on the label. For a typical point let \(h_j\) be the physical height of the unique representative in level \(j\), with label \(i_j\). We show
+\[
+ h_j-h_{j-1}=\ell_{i_j}>0,\qquad
+ h_{j-1}<0\le h_j\quad\Longleftrightarrow\quad 0\le h_j<\ell_{i_j}.
+\]
+Exactly one level contributes a representative inside the classical window.
+
+\hd{Scope of the evidence.}
+Sections 1--5 present the geometric realization and lattice tiling with a precise stationary input. Sections 6--10 identify the two classical models and give mathematical consequences on paper. Section 11 compares the quantifiers with the literature. The final section records the boundary of formal verification.\par
+\bigskip
+{\small\renewcommand{\arraystretch}{1.35}
+\begin{tabularx}{\linewidth}{@{}p{.20\linewidth}p{.40\linewidth}X@{}}
+\toprule
+\textbf{Statement}&\textbf{Geometric object}&\textbf{Where it is proved}\\
+\midrule
+Theorems A, B & Prefix map and lattice tiling & Lean source and §§1--5\\
+Corollary C & The specific [AMS] torus map & §6, by direct identification\\
+Lemmas 2, 3 & Local coordinates and subtiles & §§7--8, on paper\\
+Theorem D & The full stepped tiling of [MT] & §9, by a height argument\\
+\bottomrule
+\end{tabularx}\par}
+\clearpage
+\input{body-en}
+\input{bridge-en}
+\section{Comparison with earlier statements}
+
+\hd{The original question.}
+The universal directive quantifier is already present in \AMS{}, §6.1. Corollary C gives the requested conclusion for their specific continuous semiconjugacy. The non-unit parenthesis there anticipates a \(p\)-adic component without specifying the entire conjugacy. Formulas (1), (2) and (5) make this extension precise. The boundary-dimension question and the varying-matrix programme in §6.2 remain outside this result.
+
+\hd{The stationary specialization.}
+Theorem 8.3 of \MT{} gives the stationary tile equation and regularity properties. Their §8.2 discusses a domain exchange under strong coincidence. Our coordinates give exactly the increments \(+\Phi'(\ell_i)\). Their Theorem 9.2 gives a multiple tiling in the whole representation space. Theorem 9.10 uses strong coincidence and property (F) as sufficient conditions for a tiling. Equations (7), (10) and (11) yield the assertion of their Conjecture 9.3 with no such additional premises. No converse claim about (F) is made.
+
+\hd{The contribution of switching.}
+One lattice, one rotation and one stepped translation set serve every directive with this matrix. The subtiles can vary with the tail. Each level has covering degree one and each expanded piece decomposes into pieces at the next level. An individual nonstationary tiling need not be fixed by a single substitution. We make no assertion about arbitrary varying matrices, suspension flows for switched directives or global topological conjugacy.
+
+\hd{Related work.}
+For unimodular directives with property PRICE, [BST], Proposition 7.5, already proves that the multiple-covering degree does not depend on the positive normal. For compatible unimodular families, [GMRS], Corollary 6.5, obtains pure discrete spectrum for recurrent directives when the envelope has measure less than twice the covolume. Theorems A and B here require neither recurrence nor this volume bound.
+
+Rossi [R], §6.3, introduced a matrix completion and mixed prefix coordinates. Conjecture 6.3.4 asks for regularity and a lattice multiple tiling under broader matrix hypotheses. For the common-matrix system we specify the lattice and obtain degree one for the aligned limit-word windows. Lemma 3 characterizes those windows by a deep Hausdorff limit. A union including all shallow prefixes would require a separate identification. We do not assert Rossi's conjecture in its generality.
+
+Theorem 6 of [N] concerns the stationary stepped tiling. Section 9 gives the deduction for a constant directive.
+
+\section{Formal evidence and reproducibility}
+\input{checks-en}\input{receipt-en}
+\section*{References}
+\begingroup\normalsize\setlength{\parskip}{10pt}
+\input{refs}
+\endgroup
+\end{document}

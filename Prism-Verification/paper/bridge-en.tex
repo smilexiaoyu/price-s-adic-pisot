@@ -1,0 +1,200 @@
+\section{The torus map of Arnoux, Mizutani and Sellami}
+
+Arnoux, Mizutani and Sellami construct a continuous factor onto a torus rotation for a family of substitutions with a common incidence matrix. In \AMS{}, \S6.1, they ask whether this particular factor is a measurable conjugacy. We identify the map on the entire one-sided shift.
+
+\hd{Hypotheses and domain.}
+In the unimodular setting of \AMS{}, \S3.2, the primitive integral matrix \(M\) has all eigenvalues other than the Perron root strictly inside the unit circle. For \(d\ge 2\), primitivity gives \(\beta>1\). Irreducibility follows here. Indeed, since \(\beta\) is simple, a nontrivial factorization of \(\chi_M\) would give a monic integral factor of positive degree all of whose roots have modulus less than one. Its constant term would be a nonzero integer of modulus less than one.
+
+Let \(u=u^{(0)}\) be any limit word in the sense of \AMS{}, Definitions 2.6 and 2.7, so that \(u^{(n)}=\sigma_n(u^{(n+1)})\). The words \(B_{0,n}(u^{(n)}_0)\) are prefixes of \(u\) of unbounded length. Conversely, each \(B_{0,n}(a)\) occurs in \(B_{0,n+b}(u^{(n+b)}_0)\) since \(M^b>0\). Thus \(u\) has exactly the legal language and its forward orbit closure \(\Omega_{\bs}\) equals \(X^+\).
+
+\hd{The lattice and the sign of the rotation.}
+Write \(E^s\) for the contracting subspace of \(M\) and \(\pi_s\) for projection onto it along \(\R f\). Unimodularity gives \(D=0\), hence \(K=H/L\). The linear isomorphism
+\[
+ J=\pi_s|_H\colon H\longrightarrow E^s,\qquad
+ J^{-1}(v)=v-S(v)f
+\]
+carries \(L\) to \(\Gamma=\pi_s L\). Its induced isomorphism
+\(\bar J\colon K\to E^s/\Gamma\) sends \(\delta\) to \([\pi_s e_i]\) for every \(i\), since \(J(e_i-f)=\pi_s e_i\). In the tower model the zeroth coordinate of \(q(v,0)\) is \(-v\bmod\Z^d\). Using the real quotient in (1) fixes the sign of the forward shift.
+
+\thm{Corollary C.}
+The semiconjugacy of \AMS{}, \S6.1, based at \(u\), is given everywhere by
+\begin{equation}
+ F_u(x)=\bar J\big(\theta^+(x)-\theta^+(u)\big).
+ \tag{6}
+\end{equation}
+It restricts to a measure-preserving conjugacy on invariant conull sets.
+
+\textbf{Proof.}
+On the dense orbit of \(u\), the right-hand side at \(T^tu\) is
+\[
+ t[\pi_s e_i]=[\pi_s P(u_{[0,t)})],
+\]
+since \(P(u_{[0,t)})-te_i\in L\). This is the projected prefix of the stepped line, taken modulo \(\Gamma\). Both maps are continuous, proving (6). Translation and the group isomorphism preserve Haar probability, so the assertion follows from Theorem A.\eqend
+
+The individual pieces agree as well. If two points have the same future, the difference of their real coordinates under \(G\) stays fixed under simultaneous forward shifts by (2). It tends to zero by continuity. The real coordinate therefore descends to a continuous map \(g^+\) on \(X^+\). Taking the closure of the projected prefixes before occurrences of \(i\) in \(u\) gives \(J(\RR_i)-Jg^+(u)\).
+
+In fact \(g^+(u)=0\) for every such limit word. In the aligned prefix of \(o\) of depth \(n+b\), choose an occurrence of \(B_{0,n}(u^{(n)}_0)\) at a boundary of a depth-\(n\) block. If its starting position is \(t_n\), the future of \(T^{t_n}o\) converges to \(u\). The prefix before that occurrence has population \(M^nz_n\), where \(z_n\) ranges over a finite set of populations of prefixes of depth-\(b\) blocks. Thus \(\pi M^nz_n\to0\), proving the claim. Theorem B now gives a fundamental domain with a partition modulo null sets.
+
+\guide{The comparison concerns the measurable conjugacy in \AMS{}, pp.~13--14. The boundary dimension and the varying matrices in \S6.2 are separate questions.}
+
+\section{The compact open subgroup at the finite places}
+
+Choose the positive left Perron row \(\ell\) over \(k=\Q(\beta)\), using the distinguished real embedding for the order. In the notation of \MT{}, §4.1, we use \(\alpha=\beta\), \(v_\alpha=\ell\) and prefix digit \(\delta(u)=\ell P(u)\). We use the same scale for the length vector in both models. Put
+\[
+ V=\ell\Z^d,\qquad
+ W=V\Z[\beta^{-1}]=\bigcup_{n\ge0}\beta^{-n}V.
+\]
+The equality follows from \(\beta V\subset V\). The rational span of the entries of \(\ell\) is nonzero and stable under multiplication by \(\beta\), hence equals \(k\). As \([k:\Q]=d\), these entries form a rational basis.
+
+Let \(A_\infty\) be the product over the remaining Archimedean places, with one complex coordinate for each conjugate pair. In the notation of \MT{}, the representation space is
+\[
+ F=\prod_{\pr\mid(\beta)} k_\pr,\qquad K_\sigma=A_\infty\times F .
+\]
+Write \(j_f\) for the diagonal map into \(F\) and set
+\[
+ \Phi'(w)=\big((\tau(w))_{\tau\ne{\rm id}},\,j_f(w)\big),\qquad
+ C_f=\overline{j_f(V)}\subset F.
+\]
+The index \(\tau\) runs over the chosen representatives in \(A_\infty\). We reserve \(K\) for the compact phase group of Theorem A.
+
+\thm{Lemma 2.}
+There is a topological group isomorphism \(D\to C_f\) sending \(\iota z\) to \(j_f(\ell z)\). The subgroup \(C_f\) is compact and open in \(F\), and
+\begin{equation}
+ F=\bigcup_{n\ge0}\beta^{-n}C_f,\qquad
+ \{w\in W:j_f(w)\in C_f\}=V.
+ \tag{7}
+\end{equation}
+
+\textbf{Proof.}
+For each rational prime \(p\), the basis above identifies \(\Z_p^d\) with a full lattice \(U_p=\ell\Z_p^d\) in \(k\otimes_\Q\Q_p=\prod_{\pr\mid p}k_\pr\). Under this identification \(M\) acts by multiplication by \(\beta\). Let \(\operatorname{pr}_p\) project onto the factors with \(|\beta|_\pr<1\). The image \(C_p=\operatorname{pr}_p(U_p)\) is compact and open. The kernel \(N_p\) on \(U_p\) is a full lattice in the complementary product of unit factors. On that product multiplication by \(\beta\) preserves Haar volume. Since \(\beta N_p\subset N_p\), equality follows. Consequently
+\[
+ \bigcap_{n\ge0}\beta^n U_p=N_p,\qquad
+ \{x\in U_p:\operatorname{pr}_p x\in\beta^n C_p\}=\beta^n U_p.
+\]
+For the first equality, project the intersection onto the contracting factors. For the second, subtract a lift in \(\beta^n U_p\) and use \(N_p=\beta^nN_p\).
+
+The rational primes below the places dividing \((\beta)\) are precisely those dividing \(|\det M|\), by the norm formula. Now (5) identifies \(D\) with the product of the corresponding \(C_p\). Simultaneous approximation of the coefficient vectors in \(\Z_p^d\) by integer vectors, by the Chinese remainder theorem, identifies this product with \(C_f\) and gives the claimed formula on \(\iota\Z^d\).
+
+Contraction on \(F\) proves the first equality of (7). For the second, take \(w=\beta^{-n}\ell z\) with \(z\in\Z^d\) and \(j_f(w)\in C_f\). The preceding inverse-image formula gives \(\ell z\in\beta^n U_p\) for \(p\mid|\det M|\). At every other prime \(M\) is invertible over \(\Z_p\). Thus \(M^{-n}z\in\Z_p^d\) for every \(p\), so this rational vector lies in \(\Z^d\). It follows that \(w\in V\), and the reverse inclusion holds by definition.\eqend
+
+\guide{Equation (5) and the local kernels are formalized. Lemma 2 identifies the resulting group with the closure of the coefficient module in the finite coordinates of \MT{}, \S3.}
+
+\section{Identification of the Rauzy subtiles}
+
+Define \(J_\infty(v)=(\tau(\ell)v)_{\tau\ne{\rm id}}\), applying each embedding entrywise to the row \(\ell\). Each such row annihilates \(f\), since it is a left eigenvector for \(\tau(\beta)\ne\beta\). Restoring the conjugate rows and adjoining \(\ell\) gives a basis of left eigenvectors. Thus the kernel on \(\R^d\) is \(\R f\), and \(J_\infty|_H\) is a real linear isomorphism onto \(A_\infty\). Taking its product with the isomorphism in Lemma 2 gives
+\[
+ \Psi\colon E\longrightarrow E'=A_\infty\times C_f,\qquad
+ \Psi(\pi z,\iota z)=\Phi'(\ell z)\quad(z\in\Z^d).
+\]
+In particular, \(u_i\) maps to \(\Phi'(\ell_i)\) and \(\Delta L\) maps to \(\Phi'(\ell L)\).
+
+For the directive starting at \(s\), put \(R_i^{(s)}=\Psi(\RR_i^{(s)})\). At \(s=0\) this gives
+\[
+ R_i^{(0)}=\overline{\{\Phi'(\ell P_t):t\ge0,\ o_t=i\}} .
+\]
+Since \(E'\) is clopen in \(K_\sigma\), closure, interior and boundary for these sets agree in both spaces. Scale Haar measure on \(K_\sigma\) so its restriction to \(E'\) corresponds under \(\Psi\) to the measure in Theorem B. Every tail has the same lattice, hence the same covolume and normalization.
+
+\thm{Lemma 3.}
+Let \(B\) act on \(K_\sigma\) by multiplication by the image of \(\beta\) at each place. Then
+\begin{equation}
+ R_i^{(s)}
+   =\bigcup_{\sigma_s(j)=uiv}
+       \big(BR_j^{(s+1)}+\Phi'(\ell P(u))\big).
+ \tag{8}
+\end{equation}
+The union, indexed by occurrences, is disjoint in measure. For a constant directive the sets are exactly the subtiles of \MT{}, equation (8.2).
+
+\textbf{Proof.}
+Use the maximum of the local distances, with ordinary modulus at complex places. The contraction ratio of \(B\) is some \(\eta<1\). Let \(F_{s,n,i}\) consist of the coordinates \(\Phi'(\ell P(v))\) for all factorizations \(B_{s,n}(a)=viw\), over all \(a\). Coordinates of proper prefixes of all such blocks are uniformly bounded. Indeed, decomposing a prefix successively gives a sum of the form \(\sum_{r=0}^{n-1}B^r d_r\), where the \(d_r\) belong to the finite set of one-step prefix coordinates.
+
+Take any prefix of an aligned future at level \(s\) ending just before \(i\). Read the prefix and this occurrence inside a sufficiently deep initial block. At depth \(n\), its coordinate belongs to \(F_{s,n,i}\) up to the contribution of the preceding complete blocks. This contribution is \(B^n\) times a uniformly bounded prefix coordinate. Conversely, each \(B_{s,n}(a)\) occurs as a complete block in the aligned initial block of depth \(n+b\). The preceding complete blocks again contribute \(O(\eta^n)\). Taking closures yields
+\[
+ d_{\rm H}(F_{s,n,i},R_i^{(s)})=O(\eta^n)
+\]
+uniformly in \(s,i\) and the choice of aligned future.
+
+Splitting off \(\sigma_s\) gives (8) for the finite sets at depths \(n+1\) and \(n\). Passing to the Hausdorff limit proves (8) even when the aligned futures are chosen independently. In the stationary case \(F_{0,n,i}=\Phi'(\mathbb Z_{\sigma,i}^{(n)})\), so this is exactly the Hausdorff limit in \MT{}, (4.12). The induced operator on tuples of nonempty compact sets is a contraction in the maximum Hausdorff metric. Its unique fixed point agrees with the solution in \MT{}, Theorem 8.3.
+
+Finally, the product formula gives \(B\) Haar modulus \(\beta^{-1}\). By Theorem B the sum of the measures on the right of (8) is \(\beta^{-1}\sum_j M_{ij}f_j=f_i\), exactly the measure on the left. This proves disjointness in measure.\eqend
+
+\section{From the lattice to the stepped surface}
+
+\thm{Theorem D.}
+Let \(\Gamma_{\rm st}=\{(\Phi'(w),i):w\in W,\ 0\le w<\ell_i\}\), where the inequalities use the distinguished real embedding. For every \(s\) the labelled family
+\begin{equation}
+ \big(R_i^{(s)}+\Phi'(w)\big)_{\,i\in\A,\ w\in W,\ 0\le w<\ell_i}
+ \tag{9}
+\end{equation}
+is a locally finite tiling of \(K_\sigma\), with multiplicity one almost everywhere. Inflation by \(B^{-1}\) followed by subdivision according to \(\sigma_s\) gives the entire tiling for the next tail. For a constant directive this is the self-replicating tiling of \MT{}, Conjecture 9.3.
+
+\textbf{Proof.}
+Fix \(s\) and suppress it. By (7), \(j_f(W)\) is dense in \(F\), since the closures of \(j_f(\beta^{-n}V)\) exhaust \(F\). Each open coset of \(C_f\) therefore contains \(j_f(w_0)\) for some \(w_0\in W\), and the parameters in \(W\) mapping into this coset are precisely \(w_0+V\). We work in the corresponding clopen coset \(\Phi'(w_0)+E'\). There are at most countably many such cosets.
+
+For each \(j\in\Z\), temporarily disregard the height condition in (9) and consider
+\[
+ \big(R_i+\Phi'(w_0+\ell z)\big)_{\,i\in\A,\ z\in\Z^d,\ S(z)=j}.
+\]
+This family is a translate of the lattice tiling of Theorem B, since \(S^{-1}(j)\cap\Z^d=je_0+L\). Removing the union of the exceptional null sets over all \(j\), we obtain for each remaining \(y\) a unique representation at every integer \(j\),
+\[
+ y=r_j+\Phi'(w_0+\ell z_j),\qquad r_j\in R_{i_j},\qquad S(z_j)=j .
+\]
+As \(R_i\) is the image of the entire cylinder \([i]\), the pointwise identity (2) gives \(r_j+\Phi'(\ell_{i_j})\in\bigcup_i R_i\). Subtract the same increment from the translation parameter. The resulting representation has index \(j-1\), so uniqueness gives
+\begin{equation}
+ z_{j-1}=z_j-e_{i_j},\qquad h_j=w_0+\ell z_j,\qquad
+ h_j-h_{j-1}=\ell_{i_j}>0.
+ \tag{10}
+\end{equation}
+The increments are bounded below by \(\min_i\ell_i>0\). Hence \(h_j\) tends to \(-\infty\) and \(+\infty\) at the respective ends of \(\Z\). For every \(j\), equation (10) gives
+\[
+ h_{j-1}<0\le h_j\quad\Longleftrightarrow\quad 0\le h_j<\ell_{i_j}.
+\]
+Exactly one \(j\) satisfies these conditions. By (7) and the basis property of \(\ell\), every candidate in (9) lies in one integer family. Thus the crossing selects a unique label, including when \(h_j=0\).
+
+The full diagonal image \(\{(w,\Phi'(w)):w\in W\}\) is discrete in \(\R\times K_\sigma\). Indeed, near zero the finite coordinates restrict \(w\) to \(V\) by (7), and the Archimedean image of \(V\) is a lattice. A discrete subgroup meets compact sets in finite sets. The heights in (9) are bounded and the prototiles compact, so only finitely many labels meet any given compact set. The union is therefore closed. Being conull, it is all of \(K_\sigma\), since Haar measure has full support. The same fact excludes intersections of distinct interiors. Regular closedness and null boundaries follow from Theorem B.
+
+\hd{Subdivision.}
+For \(0\le w<\ell_i\), translate (8) and inflate to obtain
+\begin{equation}
+ B^{-1}\big(R_i^{(s)}+\Phi'(w)\big)=
+ \bigcup_{\sigma_s(j)=uiv}
+ \left(R_j^{(s+1)}+\Phi'\!\left(\frac{w+\ell P(u)}{\beta}\right)\right).
+ \tag{11}
+\end{equation}
+For a fixed \(j\), the intervals \([\ell P(u),\ell P(u)+\ell_i)\), in order of occurrence in \(\sigma_s(j)\), partition \([0,\beta\ell_j)\) because \(\ell M=\beta\ell\). Given any next-level label \((j,w')\), exactly one interval contains \(\beta w'\), and it determines \(w=\beta w'-\ell P(u)\in W\). Conversely every parent and occurrence in (11) yield an admissible child, since \(\beta^{-1}W=W\). Each child label occurs exactly once. The label transformation is the projection of \(T_{\rm ext}^{-1}\) in \MT{}, (4.10) and Proposition 4.8. For a constant directive the two tilings agree. Under switching the identity relates successive tails.\eqend
+
+\guide{The translation set is that of \MT{}, (4.4) and (4.9). The transfer in (10) uses the pointwise exchange identity. Lemmas 2--3 and Theorem D are proved here on paper.}
+
+\section{A nonrecurrent directive and the one-letter case}
+
+\hd{Determinant six.}
+Let \(\sigma^+(0)=0^7 1\), \(\sigma^+(1)=01\), and obtain \(\sigma^-\) by reversing each image word. The common data are
+\[
+ M=\begin{pmatrix}7&1\\1&1\end{pmatrix},\qquad
+ \chi_M(t)=t^2-8t+6,\qquad
+ \beta=4+\sqrt{10},\qquad \ell=(3+\sqrt{10},1).
+\]
+For instance, choose \(\sigma^-\) at the indices \(2^k\), \(k\ge0\), and \(\sigma^+\) elsewhere. The pair \(\sigma^-\sigma^-\) occurs only at indices \(1,2\). This directive is nonrecurrent, although its symbolic shift is minimal.
+
+Since \(M^2=8M-6I\) vanishes modulo \(2\), we have \(B_2=0\). The polynomial is Eisenstein at \(2\). At \(3\) its distinct roots \(0,2\) modulo \(3\) lift by Hensel's lemma to a contracting root and a unit root. Their difference is a unit, so the two spectral projectors preserve the integral lattice. Consequently, as additive topological groups,
+\[
+ D\simeq\Z_2^2\times\Z_3,\qquad
+ K_\sigma\simeq\R\times\Q_2(\sqrt{10})\times\Q_3 .
+\]
+In particular, the two rational primes contribute different local ranks.
+
+\hd{A boundary label under switching.}
+Write \(a=3+\sqrt{10}\), so \(\beta=a+1\). By symmetry of \(M\) the normalized frequencies and therefore the two subtile volumes are \(a/\beta\) and \(1/\beta\), regardless of the directive. To see what changes, consider the child label \((1,w')\) with \(w'=a/\beta\). This lies in \(W\cap[0,\ell_1)\) and \(\beta w'=a\). The two subdivisions give
+\[
+\begin{array}{c|cc|c}
+ \sigma_s(1)&\text{first interval}&\text{second interval}&\text{parent label}\\
+ \hline
+ 01&[0,a)&[a,a+1)&(1,0)\\
+ 10&[0,1)&[1,1+a)&(0,a-1)
+\end{array}
+\]
+In the first order the height is the left endpoint of the second interval. In the reversed order it lies strictly inside that interval. Formula (11) assigns a unique parent in either case.
+
+\hd{The one-letter case.}
+For \(a\mapsto a^m\), \(m>1\), the shift is a singleton and cannot realize the nonzero first-level increment \(1/m\bmod1\). The geometric statement has a separate elementary proof. Normalize \(\ell_a=1\). The compact group \(C=\prod_{p\mid m}\Z_p\) satisfies \(C=\bigcup_{r=0}^{m-1}(mC+r)\), since these digits represent \(C/mC\) by the Chinese remainder theorem. Contraction makes \(C\) the unique nonempty compact solution. Each coset of \(C\) in \(\prod_{p\mid m}\Q_p\) has a representative in \(\Z[1/m]\) by clearing denominators and applying the same remainder theorem. Two such representatives differ by an element of \(C\) exactly when their difference is integral. Restriction to \([0,1)\) gives one representative per coset, proving the stepped tiling and its \(m\)-piece subdivision.
+
+\guide{The formal examples are \id{Prism.TwoPrimes.all_orders}, \id{Prism.TwoPrimes.two_places} and \id{Prism.unary_obstruction}. The local ranks, the explicit nonrecurrent directive and the one-letter tiling are derived here.}

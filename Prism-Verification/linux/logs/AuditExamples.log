@@ -1,0 +1,4 @@
+'Prism.Frame.infinite_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.TwoPrimes.two_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.TwoPrimes.different' depends on axioms: [propext, Quot.sound]
+'Prism.TwoPrimes.all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,226 @@
+\section{Geometric realization for every ordering}
+
+Let \(\A=\{0,\ldots,d-1\}\) with \(d\ge 2\). Write \(P(w)\) for the column of letter counts of a word \(w\), and \(S(z)=\sum_i z_i\). Consider a directive sequence \(\bs=(\sigma_s)_{s\ge 0}\) of substitutions on \(\A\) with
+\[
+ P(\sigma_s(j))=Me_j\quad(s\ge 0,\ j\in\A),\qquad
+ M^b>0\quad\text{entrywise for some }b\ge 1.
+\]
+Suppose that \(\chi_M\) is irreducible over \(\Q\), with a root \(\beta>1\) and all other roots of modulus less than one. Let \(Mf=\beta f\), \(f>0\), \(S(f)=1\). The matrix fixes the multiset of letters in each image. Their order can change at every step, with no recurrence or distributional hypothesis on the directive sequence.
+
+Put \(B_{s,n}=\sigma_s\circ\cdots\circ\sigma_{s+n-1}\), with \(B_{s,0}\) the identity. A word is legal at level \(s\) if it is a factor of some \(B_{s,n}(j)\). Let \(X\subset\A^\Z\) and \(X^+\subset\A^\N\) consist of all sequences whose finite factors are legal at level zero. We write \(T\) for the left shift on either space.
+
+\hd{The group and the increment.}
+Let \(H=\ker S\subset\R^d\), \(L=H\cap\Z^d\) and \(\pi z=z-S(z)f\). Write \(\iota z\) for the compatible residue classes of \(z\in\Z^d\) in the inverse limit below. All groups are written additively.
+\begin{equation}
+ D=\varprojlim_n\Z^d/M^n\Z^d,\qquad E=H\times D,\qquad
+ \Delta z=(z,\iota z)\quad(z\in L),\qquad K=E/\Delta L. \tag{1}
+\end{equation}
+Write \(q\colon E\to K\) for the quotient map. Set \(u_i=(e_i-f,\iota e_i)\). Since \(u_i-u_j=\Delta(e_i-e_j)\), the class \(\delta=q(u_i)\) is independent of \(i\). Choose an aligned point \(o\in X\), meaning that for every \(n\) its future begins with some \(B_{0,n}(j)\). We prove existence below. Put \(P_t=P(o_{[0,t)})\).
+
+\thm{Theorem A (Geometric realization).}
+There is a continuous map \(G\colon X\to E\) such that
+\begin{equation}
+ G(T^t o)=(P_t-tf,\iota P_t)\quad(t\ge 0),\qquad
+ G(Tx)=G(x)+u_{x_0}. \tag{2}
+\end{equation}
+The map \(\theta=qG\) depends only on the future and induces a continuous surjection \(\theta^+\colon X^+\to K\). Each shift admits a unique invariant probability measure. On invariant conull sets, \(\theta\) and \(\theta^+\) are measure-preserving conjugacies to translation by \(\delta\) on \(K\) with Haar probability \(m_K\). Both shifts have pure discrete spectrum.
+
+\thm{Theorem B (Labelled lattice tiling).}
+For the cylinder \([i]=\{x\in X:x_0=i\}\), put
+\[
+ \RR_i=G([i])
+       =\overline{\{(P_t-tf,\iota P_t):t\ge 0,\ o_t=i\}},
+ \qquad \RR=\bigcup_i\RR_i .
+\]
+The family \((\RR_i+\Delta z)_{i\in\A,\ z\in L}\) is a locally finite cover of \(E\) with pairwise disjoint interiors. Almost every point has exactly one label \((i,z)\). Each tile is compact, has nonempty interior, equals the closure of its interior and has Haar-null boundary. Normalize Haar measure \(\lambda\) on \(E\) by \(\lambda(\RR)=1\). For the invariant probability \(\mu\) on \(X\),
+\[
+ G_*\mu=\lambda|_{\RR},\qquad \lambda(\RR_i)=f_i.
+\]
+The piecewise translation \(r\mapsto r+u_i\) on \(\RR_i\), defined almost everywhere, is measurably conjugate to the shift via \(G\).
+
+\guide{Formal statement in \id{Adic/Full.lean}, theorem \id{Prism.full}. The structure \id{Frame.TileExchange} extends \id{Frame.Explicit}, which extends \id{Frame.Result}.}
+
+\section{The graph of the prefix phase}
+
+\hd{Uniform discrepancy.}
+Fix a positive row vector \(\ell M=\beta\ell\), and put \(h(z)=\ell z\), \(\rho=\ell f\) and \(A=\sum_i\ell_i\). Since \(\chi_M\) is separable and \(\pi\) annihilates the expanding eigenspace, \(\sum_{n\ge 0}\|\pi M^n\|<\infty\). At the first level of a decomposition of a legal factor, remove the two partial images at its ends and retain the word of complete images. If the factor lies in a single image, remove the whole factor. Iteration writes its count vector as a finite sum of terms \(M^j v_j\), with \(v_j\) uniformly bounded by the lengths of the images of individual letters. Thus a single constant \(D_0\) works at every level and for every directive with matrix \(M\). For every legal word \(w\),
+\begin{equation}
+ \norm{\pi P(w)}\le D_0,\qquad
+ \big|h(P(w))-\rho\,|w|\big|\le AD_0. \tag{3}
+\end{equation}
+
+\hd{Minimality and alignment.}
+Call \(B_{s,n}(i)\) an \(n\)-supertile at level \(s\). Its geometric length is \(\beta^n\ell_i\), so its symbolic length is comparable to \(\beta^n\), uniformly in \(i,s\). Any word occurring in an \(n\)-supertile occurs in every \((n+b)\)-supertile at the same level. In concatenations of these larger supertiles the gaps between occurrences are bounded. Taking arbitrarily long concatenations also gives occurrences arbitrarily far from both ends. By compactness every legal word extends to a two-sided point. The bounded gaps imply minimality, and every legal one-sided sequence is the future of a point of \(X\). The sets of points beginning at time zero with some \(B_{0,n}(j)\) are nonempty, closed and nested. Their intersection supplies \(o\).
+
+\hd{A torus description.}
+Write \(\T=\R/\Z\), and set \(\Phi(v)_n=M^{-n}v\bmod\Z^d\) for \(v\in\R^d\). The map \(z\bmod M^n\Z^d\mapsto M^{-n}z\bmod\Z^d\) identifies \(D\) with the sequences \(a\in(\T^d)^\N\) satisfying \(a_0=0\) and \(Ma_{n+1}=a_n\). In this description \(\iota z=\Phi(z)\). The homomorphism
+\[
+ E\longrightarrow(\T^d)^\N,\qquad (v,a)\longmapsto a-\Phi(v)
+\]
+has kernel \(\Delta L\). Its image consists of the sequences \(y\) with \(My_{n+1}=y_n\) and \(S(y_0)=0\) in \(\T\). Indeed, lift \(-y_0\) to \(v\in H\) and take \(a=y+\Phi(v)\). The quotient \(K\) is compact, since a closed fundamental parallelepiped of \(L\) in \(H\), times \(D\), maps onto it. We thus obtain a topological group isomorphism onto this image. In these coordinates \(\delta=\Phi(f)\).
+
+The entries of \(f\) are rationally independent. Otherwise the rational rows annihilating \(f\) would form a nonzero proper subspace invariant under right multiplication by \(M\), contrary to irreducibility. Consequently
+\[
+ \{k^T\in\Z^{1\times d}: k^TM^{-n}f\in\Z\}=\Z\mathbf 1^TM^n .
+\]
+In fact, if the integer on the left is \(a\), the rational row \(k^TM^{-n}-a\mathbf 1^T\) annihilates \(f\). By Kronecker's theorem the nonnegative multiples of \(\delta_n\) are dense in \(\{v\in\T^d:S(M^nv)=0\}\). Every finite initial segment of a compatible sequence is determined by its last entry. Hence the forward orbit of zero under translation by \(\delta\) is dense in \(K\).
+
+\hd{A possible ambiguity.}
+Apply the Gottschalk--Hedlund theorem coordinatewise to \(x\mapsto e_{x_0}-f\), using (3) on the orbit of \(o\). We obtain a continuous \(g\colon X\to H\) with \(g(o)=0\) and \(g(T^t o)=P_t-tf\). Consider the compact set
+\[
+ Z=\overline{\{(T^t o,t\delta):t\ge 0\}}\subset X\times K.
+\]
+Both coordinate projections are onto. For \((x,y)\in Z\) we have \(y_0+g(x)=0\bmod\Z^d\), as is seen on the defining orbit. In particular, if \((o,a)\in Z\), then \(a_0=0\). Translating \((o,a)\) forward gives \((T^t o,t\delta+a)\in Z\) for all \(t\ge 0\). By closure and iteration,
+\[
+ (x,y)\in Z\quad\Longrightarrow\quad (x,y+ka)\in Z\quad(k\ge 0).
+\]
+We next rule out every nonzero \(a\) with this property and \((o,a)\in Z\).
+
+\guide{See \id{Adic/Frame.lean}, \id{Tower.lean}, \id{Plane.lean} and \id{Graph.lean}. The formal construction starts with the closed subgroup generated by the increment.}
+
+\section{Unique phases and a finite set of overlaps}
+
+\hd{Counting windows with residues.}
+Fix \(n\), and let \(R\) be the shortest symbolic length of an \(n\)-supertile at level zero. The longest is at most \(C_0R\) for an integer \(C_0\) independent of \(n\). For \((x,y)\in Z\) record the pair
+\[
+ \big(x_{[0,R)},\, y_n+\Phi(g(x))_n\big).
+\]
+On the defining orbit, the second entry is \(\Phi(P_t)_n\). Read the window in an aligned initial supertile of depth greater than \(n\), chosen long enough to include the next \(n\)-supertile. All complete \(n\)-supertiles preceding the window contribute zero to this residue. Two consecutive supertile types and the initial offset in the first therefore determine both entries. The finite set of possible records is closed, so at most \(d^2 C_0R\) records occur on \(Z\).
+
+By (3), a periodic point would have the rational frequency vector of its period equal to \(f\), which is impossible. The Morse--Hedlund theorem gives at least \(R+1\) distinct windows. For each one fix a representing pair \((x,y)\in Z\). Varying \(k\) in \((x,y+ka)\) produces as many different records for that window as there are multiples of \(a_n\). Thus the order of \(a_n\) is bounded independently of \(n\). Choose an integer \(N_0>0\) divisible by all these orders. On the finite group \(\T^d[N_0]\) of \(N_0\)-torsion points, \(M\) acts bijectively on its eventual image. Compatibility puts every \(a_n\) in this image. Since \(a_0=0\), all \(a_n\) vanish.
+
+If two phases occur over \(x\), translate the two pairs forward along a common sequence of times taking \(x\) to \(o\) in the limit. By compactness a subsequence gives two phases over \(o\) with the original difference. Hence the difference is zero. The first projection of \(Z\) is now a continuous bijection onto \(X\) from a compact space. Its inverse makes \(Z\) the graph of a continuous surjection \(\theta\colon X\to K\) with \(\theta(Tx)=\theta(x)+\delta\). Define
+\[
+ G(x)=\big(g(x),\,\theta(x)+\Phi(g(x))\big).
+\]
+The second entry belongs to \(D\) because its zeroth coordinate vanishes. We have \(qG=\theta\), and (2) holds on the defining orbit, hence everywhere by continuity. Points with the same future approach one another under forward iteration, whereas their phase difference is constant. Their phases therefore agree. The future projection is a quotient map, so the induced map \(\theta^+\) is continuous.
+
+\hd{The stationary input.}
+For \(i,j\in\A\) and \(z\in\Z^d\), call \((i,j,z)\) a positive overlap if the intervals \([0,\ell_i)\) and \([h(z),h(z)+\ell_j)\) intersect. A substitution \(\tau\) with incidence matrix \(M_\tau\) \emph{hits} this triple if
+\[
+ \tau(i)=uav,\qquad \tau(j)=u'av',\qquad P(u)=M_\tau z+P(u')
+\]
+for some letter \(a\) and words \(u,u',v,v'\). We use the following single-substitution result from the accompanying proof. For a primitive irreducible Pisot substitution and positive Perron lengths, every positive overlap at an integral displacement is hit by some power of the substitution. The two parents need not occur together in any legal word.
+
+\hd{A finite set of displacements.}
+Put
+\[
+ \mathcal P=\{z\in\Z^d:|h(z)|\le A,\ \norm{\pi z}\le 1+2D_0\}.
+\]
+The identity \(\rho S(z)=h(z)-h(\pi z)\) bounds \(S(z)\) on this set, hence also \(z=\pi z+S(z)f\). Thus \(\mathcal P\) is finite. Choose \(q_0\ge 1\) such that \(\norm{\pi M^m z}\le 1\) for \(m\ge q_0\) and \(z\in\mathcal P\). In a block of \(m\) substitutions, choose child letters in the two images, preceded by \(u,v\), respectively. Their relative displacement is
+\[
+ z'=M^m z+P(v)-P(u).
+\]
+If the children overlap positively, then \(|h(z')|\le A\). By (3), \(\norm{\pi z'}\le 1+2D_0\). Thus \(z'\) again lies in \(\mathcal P\).
+
+\guide{The stationary input is \id{PaperLib.Pisot.Native.exists_common_descendant_of_overlap} in \id{OverlapCoincidence.lean}. For uniqueness of phase see \id{stabilizer} and \id{single} in \id{Adic/Phase.lean}.}
+
+\section{Uniform coincidence without recurrence}
+
+\thm{Lemma 1.}
+There is a bound \(N\), independent of the directive sequence and the starting level \(s\), such that some \(B_{s,p}\) with \(0\le p\le N\) hits every positive overlap in \(\A^2\times\mathcal P\).
+
+\textbf{Proof.}
+For a fixed \(s\), record the truth value of each hit by \(B_{s,p}\) on \(\A^2\times\mathcal P\), taking \(p=0,q_0,2q_0,\ldots\). There are at most \(r=2^{d^2|\mathcal P|}\) tables. Among the first \(r+1\) tables two agree, at positions \(p\) and \(p+m\), say. Then \(m\ge q_0\) and \(p+m\le N=rq_0\). Write \(\tau=B_{s+p,m}\).
+
+The matrix \(M^m\) is primitive and has irreducible Pisot characteristic polynomial. Indeed, any embedding of \(\Q(\beta)\) fixing \(\beta^m\) must send \(\beta\) to a conjugate of modulus greater than one. Only \(\beta\) qualifies. Thus \(\Q(\beta^m)=\Q(\beta)\), so \(\beta^m\) has degree \(d\). All other eigenvalues of \(M^m\) are contracting, and \(\ell\) remains a positive left Perron vector.
+
+We claim by induction on \(k\) that every triple in the table hit by \(\tau^k\) is hit by \(B_{s,p}\). For \(k=0\), the triple has equal letters and zero displacement. For \(k+1\), decompose \(\tau^{k+1}=\tau^k\circ\tau\). The common descendant lies in the images under \(\tau^k\) of two selected child letters of \(\tau\). Its positive length implies that the child intervals overlap positively, since their lengths and displacement in the expanded picture are scaled by the same positive factor. Their triple belongs to the table by the displacement bound and is hit by \(\tau^k\). Only prefixes of the actual block \(\tau=B_{s+p,m}\) enter the displacement estimate (3). We use \(\tau^k\) solely as a witness to a hit. Its words need never occur in the original directive. Induction gives a hit on the children by \(B_{s,p}\), hence a hit on the parents by \(B_{s,p}\circ\tau=B_{s,p+m}\). Equality of the tables gives a hit on the parents by \(B_{s,p}\). Applying the stationary input to \(\tau\) proves the claim of the lemma for every positive overlap.\eqend
+
+\hd{Near returns of the phase.}
+For each fixed \(m\), if \(k\delta_m\) is sufficiently close to zero in \(\T^d\), there is a \(v\in\Z^d\) such that
+\begin{equation}
+ S(M^mv)=k,\qquad \norm{\pi v}\le 1,\qquad
+ |h(M^mv)-k\rho|\le 1. \tag{4}
+\end{equation}
+Indeed, \(\delta_m=\beta^{-m}f\bmod\Z^d\). Take \(v\) close enough to \(k\beta^{-m}f\) that the last two inequalities hold and \(|S(M^mv)-k|<1\). The latter difference is integral. This argument rounds at level \(m\) and therefore also works when \(|\det M|>1\).
+
+\hd{Choice of scale.}
+Given an integer \(R\ge 1\), let \(l\) be the least nonnegative integer such that \(\beta^l\min_i\ell_i\ge 2RA\). Then every \(B_{0,l}(i)\) has at least \(2R\) letters. Apply Lemma 1 at \(s=l\) and put \(m=l+p\), \(c=\beta^m\). Minimality of \(l\) and \(p\le N\) give \(c=O(R)\), with a constant independent of the directive. Fix an integer \(C>1\) large enough that for all \(R\),
+\[
+ 2(cA+AD_0+2)\le CR\rho .
+\]
+The value of \(p\) may vary with the level and the directive. Only the upper bound must be uniform.
+
+\guide{See \id{Model.pump}, \id{Model.uniform}, \id{Model.near} and \id{Model.scales} in \id{Nonunit}.}
+
+\begingroup
+\fontsize{10.42}{12.47}\selectfont
+\setlength{\parskip}{3pt plus 1pt}
+\section{Decoding the phase and measuring the tiles}
+
+\hd{Matching a whole block.}
+Let \(\theta(x)=\theta(x')\) and choose \(R,l,p,m,c,C\) as above. Approximate \(x,x'\) by forward iterates of \(o\) agreeing with them on \([0,CR)\). By continuity of \(\theta\), the two phases can be made close enough at level \(m\) that the time difference satisfies (4). Interchange the two points if necessary and write the times as \(b_0,b_0+k\), with \(k\ge 0\). Choose a sufficiently deep initial supertile \(B_{0,m}(w)\) containing both windows. In the geometric realization of \(w\) by consecutive half-open intervals of lengths \(\ell_i\), mark the points
+\[
+ t/c,\qquad t/c+h(v),\qquad t=b_0\rho+cA+AD_0+2.
+\]
+To see that both lie in the required range, write \(H_j=h(P_j)\). By (3) and the choice of \(C\),
+\[
+ H_{b_0}+cA+2\le t\le H_{b_0+CR}-cA-2 .
+\]
+The same inequalities hold with \(b_0\) replaced by \(b_0+k\), \(t\) replaced by \(t+c h(v)\), and the margin \(2\) reduced to \(1\), by (3), (4) and the same scale bound. Thus each marked point lies inside its corresponding window after rescaling by \(c\). In particular, the whole first parent interval, of scaled length at most \(cA\), lies in the first window.
+
+Let the letters containing the two marks be \(i,j\), preceded in \(w\) by \(u,u'\). Translate the second interval by \(-h(v)\) so the marks coincide. The resulting overlap is positive, with displacement \(z=P(u')-P(u)-v\). The transverse bound from (3) and (4) gives \(z\in\mathcal P\). By Lemma 1, \(B_{l,p}(i)\) and \(B_{l,p}(j)\) have a common letter \(a\) preceded by words \(e,e'\) with \(P(e)=M^p z+P(e')\). After expansion by \(B_{0,l}\), the count vectors at the starts of the two copies of \(B_{0,l}(a)\) differ by
+\[
+ M^l\big(M^p(P(u')-P(u))+P(e')-P(e)\big)=M^m v .
+\]
+By (4) their symbolic positions differ by exactly \(k\). The common word has length at least \(2R\) and therefore contains one whole interval of the grid \([jR,(j+1)R)\), \(0\le j<C\), measured from the start of the first window. Thus \(x,x'\) agree on at least one of these \(C\) intervals.
+
+Simultaneous shifts preserve equality of phases. Recursively divide a prefix of length \(C^a\) into \(C\) equal blocks, retaining at most \(C-1\) blocks at each step in which disagreement is possible. For every integer \(a\ge 0\) we obtain
+\[
+ \frac{1}{C^a}\#\{0\le n<C^a:x_n\ne x'_n\}\le (1-1/C)^a .
+\]
+
+\hd{A uniform bound for a whole fibre.}
+We need a bound on the number of length-\(R\) words represented in any single phase fibre, independent of \(R\). Choose \(m\) afresh so that each \(m\)-supertile has at least \(R\) letters. For a given \(y\in K\), there are only finitely many length-\(R\) prefixes in \(\theta^{-1}(y)\). For each choose an orbit sample with the same prefix and phase in a sufficiently small neighbourhood of \(y\) that every nonnegative difference of sample times satisfies (4) at this \(m\). These choices are possible by density and continuity.
+
+Write \(s\) for the earliest sample time, and compare it with any sample at \(s+k\). Within a common deep initial supertile, write \(w,w'\) for the words of complete \(m\)-supertiles preceding the respective cuts, and \(r,r'\) for the offsets inside the current supertiles. Thus \(s=S(M^mP(w))+r\), and similarly for \(s+k\). For the vector \(v\) from (4), put \(z=P(w')-P(w)-v\). Then
+\[
+ r'=r-S(M^m z),\qquad \norm{\pi z}\le 2D_0+1,\qquad
+ |h(z)|\le 4AD_0+2A+1 .
+\]
+For the last bound, (3) applied to the expanded prefix and the current supertile yields
+\[
+ |\beta^m h(P(w))-s\rho|\le AD_0+r\rho
+                 \le 2AD_0+\beta^m A .
+\]
+Use the corresponding bound at \(s+k\), subtract, apply (4) and divide by \(\beta^m\). As in Section 3, the bounds on \(h(z)\) and \(\pi z\) leave only a fixed finite set of integral vectors. Once the earliest cut is fixed, \(z\) determines \(r'\), and two successive supertile types determine the window at that offset. Hence a constant \(J\) bounds the number of prefixes in every fibre at every length.
+
+\clearpage
+\hd{Exceptional phases.}
+The set \(B\) of phases admitting two distinct initial letters is closed, since it is the finite union of the intersections \(\theta([i])\cap\theta([j])\) for \(i\ne j\). Choose at most \(J\) representatives of the length-\(C^a\) prefixes over \(y\). If \(y+n\delta\in B\) for \(0\le n<C^a\), shift two witnesses back by \(n\) in \(X\). Two of the representatives must then disagree at \(n\). The pairwise bound gives, for every \(y\),
+\[
+ \frac{1}{C^a}\sum_{n=0}^{C^a-1}\1_B(y+n\delta)
+ \le J^2(1-1/C)^a .
+\]
+Integration against Haar probability and passage to the limit give \(m_K(B)=0\). No measurable choice of representatives is needed.
+
+\guide{For the bound on representatives see \id{Adic/Offsets.lean}. For the two counting arguments see \id{Adic/Sparse.lean} and \id{Adic/Coding.lean}.}
+
+\hd{Inverse coding.}
+Remove \(\bigcup_{n\in\Z}(B+n\delta)\) from \(K\), leaving the invariant conull set \(K_*\). For \(y\in K_*\), read at index \(n\) the unique \(i\) such that \(y+n\delta\in\theta([i])\). Each of these regions is closed, so the resulting map is measurable. By surjectivity the sequence so obtained is the unique preimage of \(y\) in \(X\). Its future gives the unique preimage in \(X^+\), since every one-sided point has a two-sided extension. This coding transports Haar probability to an invariant probability on each shift. Conversely, the image of any invariant probability is invariant under a dense group of translations, hence is Haar probability. Uniqueness follows from the inverse coding on \(K_*\). The characters of \(K\) span a dense subspace of \(L^2(K,m_K)\), proving Theorem A.
+
+\hd{Lifting the cover.}
+Surjectivity of \(qG\) gives the cover in Theorem B. For a compact subset of \(E\), only bounded real translation vectors can bring any of the finitely many compact tiles into contact with it. The lattice family is therefore locally finite. If \(q(e)\in K_*\), its unique preimage \(x\) determines \(G(x)\), the label \(x_0\), and the unique \(z\in L\) such that \(e-G(x)=\Delta z\).
+
+Let \(U\) be a half-open fundamental parallelepiped for \(L\) in \(H\). Then \(U\times D\) is a fundamental domain for \(\Delta L\). Normalize ambient Haar measure to give it mass one. Its restriction to this domain projects to \(m_K\), since translation followed by reduction into the domain acts by countably many measure-preserving translations on disjoint pieces. Hence \(q^{-1}(K\setminus K_*)\) has measure zero in the domain and in each of its countably many translates. This proves almost everywhere uniqueness of the label. Interiors are pairwise disjoint since any nonempty open set has positive Haar measure.
+
+In a locally finite closed cover, a point in just one tile is interior to that tile. Thus the boundaries are null. Take any \(x\) with \(\theta(x)\in K_*\). Its forward orbit is dense and stays over \(K_*\). The images under \(G\) of the visits to \([i]\) lie in \(\inte\RR_i\) and are dense in \(\RR_i\), since the cylinder is clopen. This proves regularity and nonempty interior. Density of the orbit of \(o\), together with (2), gives the prefix closure formula in Theorem B.
+
+\hd{Volumes and the exchange.}
+The set \(\RR\) is now a fundamental domain up to null sets. Transferring its pieces into \(U\times D\) by lattice translations gives \(\lambda(\RR)=1\) and \(q_*(\lambda|_{\RR})=m_K\). The unique lift into \(\RR\) over \(K_*\) therefore gives \(G_*\mu=\lambda|_{\RR}\). By (2),
+\[
+ g_i(Tx)-g_i(x)=\1_{[i]}(x)-f_i .
+\]
+Integration and almost everywhere uniqueness of the label give \(\lambda(\RR_i)=\mu([i])=f_i\). On the same conull sets, (2) intertwines \(T\) with the piecewise translation and proves its measure preservation. This completes the proof of Theorem B.
+
+\hd{Local factors of the completion.}
+For each rational prime \(p\), put \(B_p=\bigcap_{m\ge 0}M^m\Z_p^d\). The adjugate identity shows that \(|\det M|^m\) annihilates \(\Z^d/M^m\Z^d\). The Chinese remainder decomposition into primary components identifies the \(p\)-component with \(\Z_p^d/M^m\Z_p^d\) and commutes with the transition maps. Passing to inverse limits gives
+\begin{equation}
+ D\simeq\prod_{p\mid|\det M|}\Z_p^d/B_p . \tag{5}
+\end{equation}
+Indeed, at each prime a compatible family of cosets lifts to \(\Z_p^d\) by compactness of nested nonempty closed sets. The kernel is \(B_p\), and the resulting continuous bijection from the compact quotient to a Hausdorff group is a homeomorphism.
+
+\guide{For the proofs see \id{Adic/OneSide.lean} through \id{Adic/Full.lean} in [LM].}
+
+\par\endgroup

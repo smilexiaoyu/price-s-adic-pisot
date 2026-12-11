@@ -35,5 +35,4 @@ the full unpacked distribution apart from itself.
 The new work was developed with ChatGPT and checked on the user's Mac.
 No subagent or Codex CLI worker was used in this stage. Only the stated
 projects and the Lean / Mathlib dependency stack are required. Claims here
-concern the included formal statements. Historical priority and external
-peer review are outside the scope of the checks.
+concern the included formal statements. External peer review is outside the scope of the checks.

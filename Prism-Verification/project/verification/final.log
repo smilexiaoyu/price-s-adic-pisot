@@ -1,0 +1,17 @@
+Adic/Checks Fri Dec 11 11:39:49 UTC 2026
+Adic/Coordinates Fri Dec 11 11:39:59 UTC 2026
+Adic Fri Dec 11 11:40:14 UTC 2026
+'Prism.explicit_real_padic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.all_directives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.realPadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.kernel_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.tiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.realizationPlus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.determinant_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.unary_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXPORT Fri Dec 11 11:40:34 UTC 2026
+ 466514022 explicit.ndjson
+REPLAY Fri Dec 11 11:41:55 UTC 2026
+SUCCESS Fri Dec 11 12:04:33 UTC 2026

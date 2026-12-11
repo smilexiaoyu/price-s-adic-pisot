@@ -1,0 +1,14 @@
+\hd{重建记录}265 个文件在 705 秒内全部编译通过，包括此前的 231 个依赖、30 个几何模块、一个汇总文件及三个审计文件。三份审计输出与原版逐字节相同。19 项声明仅用到 \id{propext}、\id{Classical.choice} 与 \id{Quot.sound} 中的部分或全部。
+
+\hd{导出与回放}从具名根声明导出证明项及其依赖，共耗时 246 秒。三份导出的 SHA-256 均与原版一致。下表只列摘要前 16 位。沙箱用于证明回放，编译和导出以普通用户身份运行。
+\par\smallskip
+{\fontsize{10.5}{12}\selectfont\linespread{1.08}\selectfont\renewcommand{\arraystretch}{1.23}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+\textbf{导出组}&\textbf{字节数}&\textbf{SHA-256 前缀}&\textbf{检查器通过数}\\
+\midrule
+完整实现 & 466\,217\,161 & \id{03bc72811c0918cc} & \replayFull \\
+显式坐标 & 466\,514\,022 & \id{7d9dd005a7892d56} & \replayExplicit \\
+具体例子 & 466\,489\,300 & \id{3a16480a3df92680} & \replayExamples \\
+\bottomrule
+\end{tabular*}\par}

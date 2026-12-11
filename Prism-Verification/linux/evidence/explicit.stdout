@@ -1,0 +1,35 @@
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl continuousMultilinearCurryRightEquiv._proof_2: lean4lean took 1074
+[anonymous]:thmDecl continuousMultilinearCurryLeftEquiv._proof_1: lean4lean took 1204
+[anonymous]:thmDecl continuousMultilinearCurryLeftEquiv._proof_2: lean4lean took 1597
+[anonymous]:thmDecl invariantBasisNumber_of_nontrivial_of_commRing: lean4lean took 1103
+[anonymous]:thmDecl Complex.volume_preserving_equiv_pi: lean4lean took 1399
+[anonymous]:thmDecl Complex.integral_boundary_rect_of_hasFDerivAt_real_off_countable: lean4lean took 1142
+[anonymous]:thmDecl HasFDerivAt.smul: lean4lean took 1151
+[anonymous]:thmDecl _private.Mathlib.Analysis.Normed.Operator.Bilinear.0.ContinuousLinearMap.exists_eq_compSLₗ: lean4lean took 1106
+[anonymous]:thmDecl hasFDerivAt_ringInverse: lean4lean took 1607
+[anonymous]:thmDecl hasFDerivAt_inv': lean4lean took 1522
+[anonymous]:thmDecl iteratedFDerivWithin_succ_apply_right: lean4lean took 4383
+[anonymous]:thmDecl DFinsupp.instAddGroup._proof_5: lean4lean took 1163
+[anonymous]:thmDecl Submodule.biSup_eq_range_dfinsupp_lsum: lean4lean took 1178
+[anonymous]:defnDecl LinearMap.lflip: lean4lean took 1470
+[anonymous]:thmDecl TensorProduct.lift.equiv._proof_1: lean4lean took 1908
+[anonymous]:thmDecl Algebra.TensorProduct.mul_assoc: lean4lean took 1298
+[anonymous]:thmDecl Algebra.TensorProduct.instSemiring._proof_2: lean4lean took 1303
+[anonymous]:thmDecl LinearMap.map_mul_of_map_mul_tmul: lean4lean took 1496
+[anonymous]:thmDecl _private.Init.Data.Nat.Lemmas.0.Nat.lt_sub_iff_add_lt'._proof_1_1: lean4lean took 1560
+checked 62529 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: accepted 62528 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: accepted 62528 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: Quot.sound, propext, Classical.choice

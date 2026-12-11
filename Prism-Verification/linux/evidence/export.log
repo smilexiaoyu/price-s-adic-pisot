@@ -1,0 +1,17 @@
+2026-12-11T12:59:24+00:00
+leanexport Adic.Full -- Prism.full Prism.Frame.mass_formula
+466217161 full.ndjson
+03bc72811c0918cc488d26712240c283a18751c9504742cfad4057bd419e12b4  full.ndjson
+MATCH full
+2026-12-11T13:00:49+00:00
+leanexport Adic -- Prism.explicit_real_padic Prism.all_directives Prism.Frame.realPadic Prism.determinant_two Prism.unary_obstruction
+466514022 explicit.ndjson
+7d9dd005a7892d56d196718194635d313fea5ff4083d54b83fd0c48f601538c4  explicit.ndjson
+MATCH explicit
+2026-12-11T13:02:07+00:00
+leanexport Adic.TwoPrimes -- Prism.Frame.infinite_component Prism.TwoPrimes.two_places Prism.TwoPrimes.different Prism.TwoPrimes.all_orders
+466489300 examples.ndjson
+3a16480a3df92680ecd12178effd92a73b7d39b709efd986fb645c913e23ec79  examples.ndjson
+MATCH examples
+EXPORT PASS seconds=246
+2026-12-11T13:03:30+00:00

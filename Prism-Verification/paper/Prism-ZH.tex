@@ -1,0 +1,409 @@
+\RequirePackage{fix-cm}
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=24mm,headheight=16pt,headsep=9mm,footskip=13mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,amsthm,booktabs,tabularx,xcolor,fancyhdr}
+\usepackage[unicode,breaklinks=true]{hyperref}
+\IfFileExists{/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc}{
+\setmainfont{NotoSerifCJK-Regular.ttc}[Path=/usr/share/fonts/opentype/noto/,FontIndex=2,BoldFont=NotoSerifCJK-Bold.ttc,BoldFeatures={FontIndex=2}]
+\setsansfont{NotoSansCJK-Regular.ttc}[Path=/usr/share/fonts/opentype/noto/,FontIndex=2,BoldFont=NotoSansCJK-Bold.ttc,BoldFeatures={FontIndex=2}]
+}{\setmainfont{Noto Serif CJK SC}\setsansfont{Noto Sans CJK SC}}
+\setmonofont{Latin Modern Mono}[Scale=1.02]
+\newfontfamily\en{Latin Modern Roman}
+\newfontfamily\ens{Latin Modern Sans}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 0.65pt
+\definecolor{navy}{HTML}{102F43}
+\definecolor{sea}{HTML}{006B65}
+\definecolor{grayink}{HTML}{496274}
+\definecolor{hair}{HTML}{A8C3C6}
+\hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,citecolor=sea,pdftitle={共同矩阵 S-adic Pisot 系统的几何共轭与铺砌},pdfauthor={LiuLiuMath}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\color{navy}\ens\bfseries\small LIULIUMATH\quad\color{sea} / \quad SYMBOLIC DYNAMICS}
+\fancyhead[R]{\color{grayink}\sffamily\small 共同矩阵与任意指令 \quad\ens 2026.12.11}
+\fancyfoot[L]{\color{grayink}\ens\small REAL AND NON-ARCHIMEDEAN GEOMETRY\quad / \quad S-ADIC PISOT}
+\fancyfoot[R]{\color{navy}\ens\bfseries\thepage}
+\renewcommand{\headrule}{\color{hair}\hrule width\headwidth height .55pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\linespread{1.32}
+\setlength{\emergencystretch}{1.5em}
+\newcommand{\secpage}[3]{\clearpage\phantomsection\pdfbookmark[1]{#1 #2}{s#1}%
+{\color{sea}\ens\bfseries\small #1\quad / \quad #3\par}\vspace{1mm}%
+{\color{navy}\sffamily\bfseries\fontsize{18}{24}\selectfont #2\par}\vspace{1.5mm}}
+\newcommand{\hd}[1]{\par\smallskip{\sffamily\bfseries\color{navy}#1}\quad}
+\newcommand{\thm}[1]{\par\smallskip{\sffamily\bfseries\color{sea}#1}\quad}
+\newcommand{\id}[1]{{\ttfamily\fontsize{9.5}{12}\selectfont\detokenize{#1}}}
+\newcommand{\guide}[1]{\par\vfill{\color{hair}\hrule height .55pt}\vspace{1.4mm}{\color{grayink}\sffamily\fontsize{9}{13}\selectfont #1\par}}
+\newcommand{\R}{\mathbb R}\newcommand{\Z}{\mathbb Z}\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}\newcommand{\N}{\mathbb N}\newcommand{\T}{\mathbb T}
+\newcommand{\A}{\mathcal A}\newcommand{\B}{\mathcal B}\newcommand{\U}{\mathcal U}
+\newcommand{\F}{\mathcal F}\newcommand{\D}{\mathcal D}\newcommand{\W}{\mathcal W}
+\newcommand{\K}{\mathcal K}\newcommand{\G}{\mathcal G}\newcommand{\RR}{\mathcal R}
+\newcommand{\eps}{\varepsilon}\newcommand{\bs}{\boldsymbol\sigma}
+\newcommand{\pr}{\mathfrak p}\newcommand{\inte}{\operatorname{int}}
+\newcommand{\cl}{\operatorname{cl}}\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Span}{\operatorname{span}}\newcommand{\diam}{\operatorname{diam}}
+\newcommand{\ab}{\operatorname{ab}}\newcommand{\sg}{\operatorname{sgn}}
+\newcommand{\dist}{\operatorname{dist}}\newcommand{\1}{\mathbf{1}}
+\newcommand{\norm}[1]{\lVert#1\rVert_\infty}
+\newcommand{\AMS}{\href{https://arxiv.org/pdf/1301.7316\#page=14}{[AMS]}}
+\newcommand{\MT}{\href{https://www.numdam.org/item/10.5802/aif.2884.pdf}{[MT]}}
+\newcommand{\link}[2]{\href{#1}{#2}}
+\newcommand{\eqend}{\hfill\(\square\)}
+\begin{document}
+\setlength{\abovedisplayskip}{6pt plus 1pt}\setlength{\belowdisplayskip}{6pt plus 1pt}
+\setlength{\abovedisplayshortskip}{4pt}\setlength{\belowdisplayshortskip}{4pt}
+\pdfbookmark[0]{共同矩阵 S-adic Pisot 系统的几何共轭与铺砌}{title}
+{\ens\bfseries\color{sea} RESEARCH MANUSCRIPT \quad / \quad DECEMBER 2026\par}
+\vspace{3mm}
+{\sffamily\bfseries\color{navy}\fontsize{22}{31}\selectfont
+共同矩阵 S-adic Pisot 系统的\\几何共轭与铺砌\par}
+{\en\large\color{grayink}Geometric conjugacy and tilings for common-matrix \(\mathcal S\)-adic Pisot shifts\par}
+\vspace{2mm}
+{\color{hair}\hrule height .75pt}
+\medskip
+\hd{摘要}设每一步都可重新排列代换字中的字母，唯独每列的字母计数保持不变。若字母至少有两个，共同矩阵本原且特征多项式满足不可约 Pisot 条件，则对任意指令序列，双向与单向符号移位都由同一个紧群平移实现。我们证明实际前缀给出的几何映射几乎处处可逆，字母瓦片组成基本域，归一化体积等于字母频率。
+
+幺模时，我们逐点识别 Arnoux、Mizutani 与 Sellami 在 §6.1 指定的环面映射。非幺模时，矩阵完备化对应有限处空间中的一个紧开子群。我们用一个严格递增的高度序列，把零和格的唯一覆盖转化为完整表示空间内的阶梯唯一覆盖。常值指令给出 Minervino 与 Thuswaldner 猜想 9.3 所述的自复制铺砌。任意指令给出相邻尾序列之间的铺砌细分。
+
+\medskip
+{\en\small\linespread{1.08}\selectfont
+\textbf{Abstract.} Let a primitive incidence matrix have irreducible characteristic polynomial and a Pisot dominant root. For every directive with this matrix on at least two letters, the actual prefix map realizes a Haar rotation on invariant conull sets. In the unit case this identifies the specific torus factor of Arnoux, Mizutani and Sellami. In the non-unit case we identify the finite completion with a compact open subgroup, then pass from lattice translates to the stepped translation set by a unique crossing of height zero. The stationary specialization gives the tiling assertion of Minervino and Thuswaldner. With switching, subdivision relates successive tails. The formal proof covers the symbolic realization and lattice tiling. The comparisons and stepped tiling are proved here on paper.\par}
+\medskip
+\hd{证明的分工}第 1 至 5 节陈述并解释已形式化的主结果，保留单代换重合定理这一明确引用的输入。第 6 至 10 节给出坐标识别、铺砌推论与文献对照。最后两节列出机器复验边界和文献。
+\hd{贯穿全文的等式}对同一点在第 \(j\) 个整数层的表示，记其高度为 \(h_j\)。若该层读到字母 \(i_j\)，则相邻高度之差就是这个字母的几何长度。故
+\[
+ h_j-h_{j-1}=\ell_{i_j}>0,\qquad
+ h_{j-1}<0\le h_j\quad\Longleftrightarrow\quad 0\le h_j<\ell_{i_j}.
+\]
+右边正是经典非幺模模型的半开窗口。第 9 节证明左边的越零时刻存在且唯一。
+\guide{关键词\quad 代换动力系统，Rauzy 分形，纯离散谱，非幺模完备化，阶梯平移集。\\
+主声明\quad \id{Prism.full}\qquad 形式化语言\quad Lean 4.36.0\qquad 文稿类型\quad 研究稿}
+
+
+\secpage{01}{同一矩阵，任意顺序}{THE SYMBOLIC REALIZATION}
+设 \(\A=\{0,\ldots,d-1\}\)，\(d\ge2\)。记 \(P(w)\) 为词 \(w\) 的字母计数列向量，\(S(z)=\sum_i z_i\)。取任意一列代换 \(\bs=(\sigma_s)_{s\ge0}\)，满足
+\[
+  P(\sigma_s(j))=Me_j,\qquad M^b>0\ \text{逐项成立，某个 } b\ge1.
+\]
+假定 \(\chi_M\) 在 \(\Q\) 上不可约，根中有 \(\beta>1\)，其余根的模都小于 1。取正向量 \(Mf=\beta f\)、\(S(f)=1\)，令 \(B_{s,n}=\sigma_s\circ\cdots\circ\sigma_{s+n-1}\)，约定 \(B_{s,0}\) 为恒等。第 \(s\) 层的合法词是各 \(B_{s,n}(j)\) 的有限因子。记第零层合法双向及单向移位为 \(X,X^+\)，左移均记 \(T\)。
+
+\hd{坐标}令 \(H=\ker S\subset\R^d\)，\(L=H\cap\Z^d\)，\(\pi z=z-S(z)f\)。以下是加法群，\(\iota\) 取各层相容剩余类。
+\begin{equation}
+ D=\varprojlim_n\Z^d/M^n\Z^d,\quad E=H\times D,\quad
+ \Delta z=(z,\iota z)\ (z\in L),\quad K=E/\Delta L. \tag{1}
+\end{equation}
+记 \(q:E\to K\) 为商映射。令 \(u_i=(e_i-f,\iota e_i)\)，\(\delta=q(u_i)\) 与 \(i\) 无关。取对齐基点 \(o\in X\)，即对于每个 \(n\)，其未来以某个 \(B_{0,n}(j)\) 开头。记 \(P_t=P(o_{[0,t)})\)。
+
+\thm{定理 A（混合几何实现）}存在连续映射 \(G:X\to E\)，使得
+\begin{equation}
+ G(T^t o)=(P_t-tf,\iota P_t),\qquad G(Tx)=G(x)+u_{x_0}. \tag{2}
+\end{equation}
+映射 \(\theta=qG\) 只依赖未来，诱导连续满射 \(\theta^+:X^+\to K\)。两移位各有唯一不变概率。\(\theta,\theta^+\) 在各自不变满测集上给出到 Haar 概率平移 \(y\mapsto y+\delta\) 的保测共轭。特别地，两个系统都有纯离散谱。
+
+\thm{定理 B（带标号的格铺砌）}令 \([i]=\{x\in X:x_0=i\}\)，则
+\[
+ \RR_i=G([i])=\overline{\{(P_t-tf,\iota P_t):t\ge0,\ o_t=i\}}.
+\]
+集合族 \((\RR_i+\Delta z)_{i\in\A,z\in L}\) 局部有限，处处覆盖 \(E\)，内部两两不交且几乎处处恰有一个标号。每块瓦片紧致、内部非空，等于其内部的闭包，边界为 Haar 零测集。将环境 Haar 测度 \(\lambda\) 归一化为 \(\lambda(\RR)=1\)，其中 \(\RR=\bigcup_i\RR_i\)。记 \(\mu\) 为 \(X\) 的不变概率，则 \(G_*\mu=\lambda|_{\RR}\)，\(\lambda(\RR_i)=f_i\)，且区域上的分片平移 \(r\mapsto r+u_i\) 几乎处处与移位共轭。
+
+\guide{形式化入口\quad \id{Adic/Full.lean} 的 \id{Prism.full}。\\
+继承关系\quad  \id{Frame.TileExchange} 经 \id{Frame.Explicit} 到 \id{Frame.Result}。}
+
+\secpage{02}{如何把前缀延拓成连续相位}{THE PHASE GRAPH}
+\hd{一致界与极小性}取正左特征向量 \(\ell M=\beta\ell\)，记 \(h(z)=\ell z\)，\(\rho=\ell f\)，\(A=\sum_i\ell_i\)。特征多项式可分，\(\pi\) 消去唯一扩张方向，故 \(\sum_{n\ge0}\|\pi M^n\|<\infty\)。把合法因子逐层向上拆开，每一步只留下两端的不完整代换字，其计数一致有界。因此存在 \(D_0\) 使每层每个合法词 \(w\) 满足
+\begin{equation}
+ \norm{\pi P(w)}\le D_0,\qquad \big|h(P(w))-\rho\,|w|\big|\le AD_0. \tag{3}
+\end{equation}
+又 \(h(P(B_{s,n}(i)))=\beta^n\ell_i\)，各超级字母长度均与 \(\beta^n\) 可比。任一合法词若见于 \(n\) 层超级字母，则见于每个 \(n+b\) 层超级字母。更深层的拼接给出有界间隙与任意长的两侧延拓，故系统非空、极小。逐层取有指定起始超级字母的嵌套闭集得到 \(o\)。
+
+\hd{相位塔}在 \((\T^d)^{\N}\) 中令 \(\Phi(v)_n=M^{-n}v\bmod\Z^d\)，其中 \(\T=\R/\Z\)。群 \(D\) 可写成 \(a_0=0,\ Ma_{n+1}=a_n\) 的相容塔，\(\iota z=\Phi(z)\)。映射
+\[
+ (v,a)\longmapsto a-\Phi(v)
+\]
+的核恰是 \(\Delta L\)。其像是所有满足 \(My_{n+1}=y_n,\ S(y_0)=0\bmod 1\) 的塔。事实上可先提升 \(-y_0\) 到 \(H\)，再作差。由 \(H/L\) 与 \(D\) 紧，所得连续双射把 \(K\) 同胚到该像，且 \(\delta=\Phi(f)\)。
+
+不可约性使 \(f_i\) 在 \(\Q\) 上线性无关，因消去 \(f\) 的有理行向量空间在右乘 \(M\) 下不变。第 \(n\) 层上满足 \(k^TM^{-n}f\in\Z\) 的整数行恰为 \(\Z\mathbf1^TM^n\)。由环面上的 Kronecker 定理，\(t\delta\) 的非负轨道在每层容许集合中稠密。有限层由最高层决定，故它在 \(K\) 中稠密。
+
+\hd{消去相位歧义}由 (3) 与 Gottschalk–Hedlund 定理，存在连续 \(g:X\to H\) 满足 \(g(T^t o)=P_t-tf\)，取 \(g(o)=0\)。令 \(Z=\overline{\{(T^to,t\delta):t\ge0\}}\)。若 \((o,a)\in Z\)，则 \(a_0=0\)，且对 \((x,y)\in Z\) 有 \((x,y+ka)\in Z\)（先沿轨道平移，再取极限）。下面证明这一歧义只能为零。
+\guide{对应源码\quad \id{Adic/Frame.lean}、\id{Tower.lean}、\id{Plane.lean} 与 \id{Graph.lean}。正文用等价的环面刻画说明稠密性。Lean 直接取平移生成的闭子群，再证明所需的相容性和满射性。}
+
+\secpage{03}{从单值性到统一的整块匹配}{FINITE TABLES}
+\hd{续证相位单值}固定 \(n\)，令 \(R\) 为该层最短超级字母长度，最长者至多为 \(C_0R\)。对轨道点，长 \(R\) 的未来窗口及 \(y_n+\Phi(g(x))_n\) 同时由相邻两个超级字母和内部偏移决定。后一项是 \(\Phi(P_t)_n\)，完整的超级字母在此坐标消失。有限记录集对取极限封闭，故所有 \((x,y)\in Z\) 至多给出 \(d^2 C_0R\) 种记录。
+
+由 (3)，周期点会使 \(f\) 有理，故不存在周期点。Morse–Hedlund 定理给出至少 \(R+1\) 种窗口。每种窗口均能配上 \(y+ka\)，从而 \(a_n\) 的阶有独立于 \(n\) 的上界。取公共倍数 \(N\)。在有限群 \(\T^d[N]\) 上，\(M\) 在其稳定像上双射。相容塔的每一项都在该像内，\(a_0=0\) 迫使整塔为零。若别处有两相位，沿同一子列移向 \(o\)，两相位之差保持不变，也只能为零。
+
+现在 \(Z\) 是连续满射 \(\theta\) 的图，\(\theta(Tx)=\theta(x)+\delta\)。令
+\[
+ G(x)=\big(g(x),\,\theta(x)+\Phi(g(x))\big).
+\]
+第二个分量在第零层为零。轨道上直接验证 (2)，再由连续性推广。若两点有相同未来，其正向像渐近，故相位差为零。取未来的连续满射从紧空间映至 Hausdorff 空间，\(\theta^+\) 因而连续。
+
+\hd{匹配的输入}称 \((i,j,z)\) 为正重叠，若 \(z\in\Z^d\) 且区间 \([0,\ell_i)\)、\([h(z),h(z)+\ell_j)\) 相交。若代换 \(\tau\) 的两词可写成 \(uav,u'av'\)，并满足 \(P(u)=M_\tau z+P(u')\)，称 \(\tau\) 命中该状态。下文采用随附源码中的单代换定理。对一个本原不可约 Pisot 代换及其正 Perron 瓦长，每个正重叠都由它的某个幂命中。这是本证明使用的主要定态输入。
+
+\hd{有限表}只需考察
+\[
+ \mathcal P=\{z\in\Z^d:|h(z)|\le A,\ \norm{\pi z}\le1+2D_0\}.
+\]
+由 \(\rho S(z)=h(z)-h(\pi z)\) 知此集有限。取 \(q_0\ge1\)，使 \(m\ge q_0\) 时 \(\norm{\pi M^m z}\le1\) 对表内位移一致成立。若展开 \(m\) 层，两前缀为 \(u,v\)，正重叠子状态的位移 \(M^m z+P(v)-P(u)\) 仍在表内，横向界来自 (3)，高度界来自正重叠。
+\guide{关键输入\quad \id{PaperLib.Pisot.Native.exists_common_descendant_of_overlap}。\\
+文件\quad \id{OverlapCoincidence.lean}。相位单值见 \id{Adic/Phase.lean} 中的 \id{stabilizer} 与 \id{single}。}
+
+
+\secpage{04}{重复的是有限表，指令可以不回归}{UNIFORM MATCHING}
+\hd{抽取一段}固定起始层 \(s\)。记录 \(B_{s,p}\) 在 \(\A^2\times\mathcal P\) 上的命中真值表，\(p\) 依次取 \(0,q_0,2q_0,\ldots\)。表数至多 \(r=2^{d^2|\mathcal P|}\)，故在前 \(r+1\) 项中出现两张相同的表，设其位置为 \(p,p+m\)。记 \(\tau=B_{s+p,m}\)，则 \(m\ge q_0\)，\(p+m\le N=rq_0\)。
+
+矩阵 \(M^m\) 仍本原且不可约 Pisot。事实上固定 \(\beta^m\) 的域嵌入只能把 \(\beta\) 送到模大于一的共轭根，故 \(\Q(\beta^m)=\Q(\beta)\)。所以 \(\beta^m\) 的次数仍为 \(d\)，其余根仍收缩。单代换输入可用于 \(\tau\)。
+
+\thm{引理 1}较早的表已命中表内每个正重叠。特别地，\(N\) 与 \(s\) 和指令无关。
+
+\textbf{证明}\quad 对 \(k\) 归纳，证明表内任何被 \(\tau^k\) 命中的状态都被 \(B_{s,p}\) 命中。\(k=0\) 时只能是同字母、零位移。若 \(\tau^{k+1}\) 命中，先按最内层 \(\tau\) 切开。两次选中的子字母构成被 \(\tau^k\) 命中的子状态。公共后代的正长度保证其父区间有正重叠，故子状态也有正重叠，由第 3 节仍在表内。归纳给出 \(B_{s,p}\) 对它的命中。拼接即得 \(B_{s,p}\circ\tau=B_{s,p+m}\) 对原状态的命中。两表相同，结论成立。注意 (3) 只用于实际段 \(\tau\) 的前缀，无须 \(\tau^k\) 在原指令中出现。再对每个正重叠选取单代换定理给出的 \(k\) 即可。\eqend
+
+\hd{相位近返回}对任意固定 \(m\)，若 \(k\delta_m\) 在 \(\T^d\) 上充分接近零，取 \(v\in\Z^d\) 使 \(v-k\beta^{-m}f\) 足够小，就有
+\begin{equation}
+ S(M^mv)=k,\quad \norm{\pi v}\le1,\quad |h(M^mv)-k\rho|\le1. \tag{4}
+\end{equation}
+第一式的误差既是整数又严格小于 1。取整发生在第 \(m\) 层，因此不需要 \(M^{-1}\) 保持整数格。
+
+\hd{安排尺度}给定 \(R\ge1\)，取最小 \(l\ge0\) 满足 \(\beta^l\min_i\ell_i\ge 2RA\)。每个 \(B_{0,l}(i)\) 至少含 \(2R\) 个字母。对 \(s=l\) 使用引理 1，令 \(m=l+p,\ c=\beta^m\)。因 \(p\le N\)，有 \(c=O(R)\)。可一次选定整数 \(C>1\)，使所有 \(R\) 均满足
+\[
+ 2(cA+AD_0+2)\le CR\rho.
+\]
+\guide{源码\quad \id{Nonunit} 下的 \id{Model.pump}、\id{Model.uniform}、\id{Model.near} 与 \id{Model.scales}。\\
+量词顺序\quad 对每个固定矩阵，存在统一上界。每个起始层可选不同的命中层数 \(p\)。}
+
+\secpage{05.1}{同一相位为何几乎处处只读出一个词}{FIBRES AND TILES}
+\hd{在两个位置切开}设 \(x,x'\) 有相同相位。用基点正轨道分别逼近，保持长 \(CR\) 窗口不变，且两时刻差 \(k\ge0\) 满足 (4)，必要时交换次序。取足够深的初始超级字母写成 \(B_{0,m}(w)\)，容纳两窗口，第一个窗口的起点记为 \(b_0\)。置 \(t=b_0\rho+cA+AD_0+2\)。在词 \(w\) 的几何区间中标出
+\[
+                 t/c,\qquad t/c+h(v).
+\]
+由 (3)、(4) 和上一页的尺度界，两点都在区间内。设包含它们的半开字母区间分别为 \(i,j\)，前缀为 \(u,u'\)。平移第二个区间使两点重合，则 \(z=P(u')-P(u)-v\) 给出正重叠，由 (3)、(4) 得 \(z\in\mathcal P\)。引理 1 给出 \(B_{l,p}(i),B_{l,p}(j)\) 中的共同字母 \(a\)，相应前缀为 \(e,e'\)。展开后两份 \(B_{0,l}(a)\) 的起点计数差为
+\[
+ M^l\big(M^p(P(u')-P(u))+P(e')-P(e)\big)=M^m v.
+\]
+故符号位置恰差 \(k\)。第一父区间在 \([t-cA,t+cA]\) 内，由 (3) 知它位于第一窗口内。长至少 \(2R\) 的同词块包含一个完整的 \(R\) 格。于是同相位的两词在前 \(C\) 个连续的 \(R\) 格中至少有一格完全相同。各格起点同步平移，迭代可知长 \(C^a\) 的前缀失配比例至多 \((1-1/C)^a\)。
+
+\hd{同时控制整个纤维}另取使最短超级字母长至少 \(R\) 的层 \(m\)。在给定相位的足够小邻域取轨道样本，覆盖该纤维全部长 \(R\) 窗口，任两样本的时差满足这一层的 (4)。以最早样本为准。样本位置 \(s,s+k\) 前的完整超级字母前缀记 \(w,w'\)，内部偏移为 \(r,r'\)。则 \(z=P(w')-P(w)-v\) 满足
+\[
+ r'=r-S(M^mz),\quad \norm{\pi z}\le2D_0+1,\quad |h(z)|\le4AD_0+2A+1.
+\]
+最后一式来自 \(|\beta^m h(P(w))-s\rho|\le 2AD_0+\beta^m A\) 及对第二样本的同一估计，再用 (4) 并除以 \(\beta^m\)。故 \(z\) 只有固定有限种。它与两个相邻字母决定窗口，代表数有统一上界 \(J\)。
+
+\thm{零重叠}设 \(B\) 为能读出至少两个首字母的相位集。固定 \(y\)，在其纤维中按长 \(C^a\) 的前缀各取一个代表。若 \(0\le n<C^a\) 且 \(y+n\delta\in B\)，则将两个首字母不同的原像用 \(T^{-n}\) 拉回，必有两个代表在第 \(n\) 位失配。求和后对 Haar 概率积分，得 \(m_K(B)\le J^2(1-1/C)^a\)，令 \(a\to\infty\) 即得零。
+\guide{源码\quad \id{Adic/Offsets.lean} 的 \id{representatives}、\id{Sparse.lean} 的 \id{pairs} 与 \id{sparse}、\id{Coding.lean} 的 \id{null}。统一代表数是从两点比较推到整条纤维的必要论证步骤。}
+
+
+\secpage{05.2}{逆编码、基本域与局部因子}{MEASURE AND COMPLETION}
+\hd{译码}从 \(K\) 去掉 \(\bigcup_{n\in\Z}(B+n\delta)\)，记余下的不变满测集为 \(K_*\)。给定 \(y\in K_*\)，逐个读取使 \(y+n\delta\in\theta([i])\) 的唯一 \(i\)。这些区域闭，故读出映射可测。由满射性，读出的双向词正是 \(y\) 的唯一原像，限制到 \(n\ge0\) 即给出单向逆。任一移位不变概率的投影在稠密循环群下不变，故为 Haar 概率。逆映射于是同时给出存在性和唯一性。紧交换群的特征标张成稠密子空间，定理 A 得证。
+
+\hd{从商到环境空间}由 \(\theta=qG\) 满射，平移族处处覆盖。若紧集与一块平移瓦片相交，则平移向量的实部只能落在一个有界集，故标号只有有限个。相位属于 \(K_*\) 时，原像词唯一，其绘图位置、字母及所需的格平移也唯一。取 \(H\) 中 \(L\) 的半开基本平行体 \(U\)，则 \(U\times D\) 为 \(\Delta L\) 的基本域。其归一化限制 Haar 测度经 \(q\) 投影为 Haar 概率，故 \(q^{-1}(K\setminus K_*)\) 在各格平移上都零测。由此得到几乎处处唯一覆盖与内部不交。
+
+每一瓦片都是闭集。由局部有限与处处覆盖，任何只被一个标号覆盖的点必在该块内部，故边界零测。取相位在 \(K_*\) 中的一个原像，其正轨道稠密且相位始终在 \(K_*\)。在每个开闭柱集内取极限可知 \(\RR_i=\overline{\inte\RR_i}\)，并由柱集非空得内部非空。将同一论证用于基点稠密轨道，得到定理 B 的前缀闭包公式。
+
+\hd{体积}基本域之间按格平移逐片搬运保持测度，故 \(q_*(\lambda|_{\RR})=m_K\)。在 \(K_*\) 上唯一的提升给出 \(G_*\mu=\lambda|_{\RR}\) 和逆编码。由 (2)，
+\[
+ g_i(Tx)-g_i(x)=\1_{[i]}(x)-f_i.
+\]
+积分得 \(\lambda(\RR_i)=\mu([i])=f_i\)。同一公式 (2) 给出分片平移及其保测性。
+
+\hd{局部因子}置 \(B_p=\bigcap_{m\ge0}M^m\Z_p^d\)。有限群 \(\Z^d/M^m\Z^d\) 被 \(|\det M|^m\) 消去。有限层的中国剩余分解与过渡映射相容，取逆极限得到
+\begin{equation}
+ D\simeq\prod_{p\mid|\det M|}\Z_p^d/B_p. \tag{5}
+\end{equation}
+具体地，局部满射来自嵌套紧剩余类交非空，其核就是 \(B_p\)。紧到 Hausdorff 的连续满射给出商拓扑。这里 \(\lambda(\RR)=1\) 固定了环境 Haar 测度的比例，不要求 \(\lambda(E)\) 有限。
+\guide{源码\quad \id{Adic/OneSide.lean}、\id{Tiling.lean}、\id{Regular.lean} 与 \id{Domain.lean}。\\
+保测与局部分解\quad \id{Measure.lean}、\id{Volume.lean} 与 \id{Coordinates.lean}。}
+
+
+\secpage{06}{原文中的环面映射就是这个映射}{THE MAP OF ARNOUX, MIZUTANI AND SELLAMI}
+\hd{原问题}在 \AMS{} 的 §3.2 与 §6.1，矩阵本原、整系数、幺模，除 Perron 根外各根均收缩。作者已经得到覆盖和连续半共轭，提出的问题是这一个半共轭能否给出测度共轭。这里的不可约性没有额外缩小该问题的范围。若首一整多项式 \(\chi_M\) 还有不含 \(\beta\) 的非常数不可约因子，则该因子的常数项是非零整数，其绝对值却小于 1，矛盾。又 \(d\ge2\) 时本原性保证 \(\beta>1\)。
+
+\hd{第一步，核对定义域}取原文定义 2.6–2.7 中的任一极限词 \(u\)，记 \(\Omega_{\bs}\) 为其正轨道闭包。它的每个前缀都出现在足够深的初始超级字母中。反过来，任何合法词由本原性都出现在某个这样的前缀中。因此 \(\Omega_{\bs}=X^+\)。这里没有将双向移位直接当作单向系统。
+
+\hd{第二步，核对空间、格与方向}设 \(E^s\) 为收缩空间，\(\pi_s\) 沿 \(\R f\) 投到 \(E^s\)。幺模性使 \(D=0\)。令 \(\Gamma=\pi_s L\)，则
+\[
+ J=\pi_s|_H:H\longrightarrow E^s,\quad J^{-1}(w)=w-S(w)f,\quad
+ J(L)=\Gamma,\quad J(e_i-f)=\pi_s e_i .
+\]
+这是线性同构，故诱导紧群同构 \(\bar J:K\to E^s/\Gamma\)。特别地 \(\bar J\delta=[\pi_s e_i]\)，恰为正向移位的增量。式 (1) 使用实坐标取商，若采用相位塔，则第零坐标为实坐标的负值。这一步决定了符号。
+
+\thm{推论 C（§6.1 的指定半共轭）}以 \(u\) 为零点的原文映射处处等于
+\begin{equation}
+ F_u(x)=\bar J\!\left(\theta^+(x)-\theta^+(u)\right).
+ \tag{6}
+\end{equation}
+\textbf{证明}\quad 两边连续。在稠密轨道上，右端在 \(T^tu\) 的值为
+\[
+ t[\pi_s e_i]=[\pi_s P(u_{[0,t)})].
+\]
+等号成立是因为 \(P(u_{[0,t)})-te_i\in L\)。这正是原文的折线前缀投影再取商，故逐点相等。平移零点和群同构均保持 Haar 概率，由定理 A 得到所求测度共轭。\eqend
+
+对应的字母瓦片也逐块相符。\(G\) 的实部在相同未来上取值相同，因为其差在同步左移下不变且趋于零。将此实部记为 \(g^+\)。由 (2)，以 \(u\) 为起点得到的第 \(i\) 块正是 \(J(\RR_i)-Jg^+(u)\)。对原文的极限词，实际上 \(g^+(u)=0\)。在 \(o\) 的深度 \(n+b\) 初始块中找到 \(u\) 的深度 \(n\) 初始块，记起点为 \(t_n\)。此时 \(T^{t_n}o\) 的未来趋于 \(u\)，而 \(P_{t_n}=M^nz_n\)，其中 \(z_n\) 来自固定深度 \(b\) 的有限前缀集。于是 \(\pi M^nz_n\to0\)。故瓦片也逐块相等，定理 B 给出基本域与模零分割。
+\guide{原文定位\quad \AMS{} 预印本第 4 至 5 页定义 2.6–2.7，第 7 页的 \(\Gamma\) 和 \(\pi_s e_i\)，第 8 至 9 页的共同矩阵假设，第 13 至 14 页 §6.1。本文回答其可测共轭问题，不涉及边界维数或 §6.2 的变矩阵问题。}
+
+\secpage{07}{有限处坐标究竟占满哪一部分}{THE COMPACT OPEN SUBGROUP}
+\hd{数域坐标}以下取 \(\ell\in k^d\)，其中 \(k=\Q(\beta)\)，按主实嵌入选 \(\ell_i>0\)。设
+\[
+ V=\ell\Z^d,\qquad W=V\Z[\beta^{-1}]=\bigcup_{n\ge0}\beta^{-n}V .
+\]
+等号使用 \(\beta V\subset V\)。向量 \(\ell\) 的分量张成非零的、乘 \(\beta\) 稳定的有理子空间，故张成 \(k\)。因 \([k:\Q]=d\)，它们构成有理基。以 \(A_\infty\) 记除主实嵌入外的无穷位乘积，复共轭对只取一个复分量。令
+\[
+ F=\prod_{\pr\mid(\beta)} k_\pr,\quad
+ K_\sigma=A_\infty\times F,\quad
+ \Phi'(w)=\big((\tau w)_{\tau\ne{\rm id}},\,j_f(w)\big),\quad
+ C_f=\overline{j_f(V)}\subset F .
+\]
+按 \MT{} §4.1 的记号，\(\alpha=\beta,\ v_\alpha=\ell,\ \delta(u)=\ell P(u)\)。固定同一长度标度。这里 \(j_f\) 是到上述有限处的对角映射，\(\Phi'\) 不含主实坐标。为对照 \MT{} 保留记号 \(K_\sigma\)，它不是定理 A 的紧相位群 \(K\)。
+
+\thm{引理 2}存在拓扑群同构 \(D\simeq C_f\)，将 \(\iota z\) 送到 \(j_f(\ell z)\)。\(C_f\) 是紧开子群，且
+\begin{equation}
+ F=\bigcup_{n\ge0}\beta^{-n}C_f,\qquad
+ \{w\in W:j_f(w)\in C_f\}=V. \tag{7}
+\end{equation}
+
+\textbf{证明}\quad 在 \(k\otimes\Q_p=\prod_{\pr\mid p}k_\pr\) 内记 \(U_p=\ell\Z_p^d\)，它为满格。由 \(\ell M=\beta\ell\)，有 \(\beta U_p\subset U_p\)。投影 \(U_p\) 至 \(|\beta|_\pr<1\) 的分量，像 \(C_p\) 紧开。核 \(N_p\) 是 \(U_p\) 与其余单位方向的交，是该方向的满格。乘 \(\beta\) 保持该方向体积，且 \(\beta N_p\subset N_p\)，所以两者相等。因收缩分量的交为零，
+\[
+ N_p=\bigcap_{n\ge0}\beta^n U_p,\qquad
+ \{x\in U_p:\operatorname{pr}_p x\in\beta^n C_p\}=\beta^n U_p.
+\]
+后式由先提升再减去核中的元素得到。由域范数 \(N_{k/\Q}(\beta)=\det M\)，这些有限处下方的有理素数恰为 \(p\mid|\det M|\)。结合 (5) 和中国剩余定理给出的同时逼近，得 \(D\simeq\prod C_p=C_f\)。
+
+乘 \(\beta\) 在 \(F\) 上收缩，故有 (7) 第一式。若 \(w=\beta^{-n}v\)，\(v\in V\) 且 \(j_f(w)\in C_f\)，则对所有 \(p\mid|\det M|\)，有 \(v\in\beta^n U_p\)。其余 \(p\) 上 \(M\) 局部可逆，结论自动成立。写 \(v=\ell z\)，即 \(M^{-n}z\) 属于每个 \(\Z_p^d\)，故为整数向量。这证明 (7) 第二式。\eqend
+\guide{对应关系\quad \MT{} §3 的表示空间与系数模。式 (5) 及局部核已有 Lean 证明。引理 2 是数域语言下的书面识别，未把 \(C_f\) 一概替换为所有局部整数环的乘积。}
+
+
+\secpage{08}{把两套字母瓦片逐块对齐}{IDENTIFICATION OF THE WINDOWS}
+\hd{实坐标}令 \(J_\infty(v)=(\tau(\ell)v)_{\tau\ne{\rm id}}\)，其中 \(\tau(\ell)\) 对行向量逐项取共轭。由 \(\tau(\ell)M=\tau(\beta)\tau(\ell)\) 和 \(Mf=\beta f\)，每一行都消去 \(f\)。把复共轭对补全，这些行连同 \(\ell\) 构成特征基。因此 \(J_\infty|_H:H\to A_\infty\) 是实线性同构。与引理 2 的同构相乘得
+\[
+ \Psi:E\longrightarrow E'=A_\infty\times C_f,\qquad
+ \Psi(\pi z,\iota z)=\Phi'(\ell z),\quad z\in\Z^d .
+\]
+于是 \(u_i\) 变成 \(\Phi'(\ell_i)\)，格 \(\Delta L\) 变成 \(\Phi'(\ell L)\)。对每个尾序列记 \(R_i^{(s)}=\Psi(\RR_i^{(s)})\)。在 \(s=0\) 时，原字母块的坐标变成
+\[
+ R_i^{(0)}=\overline{\{\Phi'(\ell P_t):t\ge0,\ o_t=i\}} .
+\]
+\(E'\) 是 \(K_\sigma\) 的开闭子群，故两处取闭包、内部与边界一致。适当缩放 \(K_\sigma\) 的 Haar 测度，使之在 \(E'\) 上对应定理 B 的归一化。所有尾序列使用同一格，故同一归一化同时适用。
+
+\thm{引理 3（逐层方程）}令 \(B\) 为各收缩处乘以对应的 \(\beta\)，则
+\begin{equation}
+ R_i^{(s)}
+   =\bigcup_{\sigma_s(j)=uiv}
+       \big(BR_j^{(s+1)}+\Phi'(\ell P(u))\big).
+ \tag{8}
+\end{equation}
+并集按出现次数编号，几乎处处不交。常值时这些块恰为 \MT{} 式 (8.2) 的 Rauzy 子瓦片。
+
+\textbf{证明}\quad 记 \(F_{s,n,i}\) 为所有 \(B_{s,n}(a)\) 内紧邻 \(i\) 之前的前缀坐标集合，遍历 \(a\)。内坐标的每个有限层前缀均可逐层写成有限数字集的 \(B\)-级数，因而一致有界。取各处距离的最大值，复处用通常模，则 \(B\) 的收缩率 \(\eta<1\)。
+
+任一对齐词的前缀可在更深的初始超级字母内读出。分解为完整的 \(n\) 层块和一个内部前缀，前者的内坐标为 \(B^n\) 乘一致有界的向量。反向看，本原性使每个 \(n\) 层块都在初始 \(n+b\) 层块中出现，额外平移也为 \(O(\eta^n)\)。所以 \(d_{\rm H}(F_{s,n,i},R_i^{(s)})=O(\eta^n)\)，与对齐选择无关。对有限集先拆出 \(\sigma_s\) 再取极限即得 (8)。常值时 \(F_{0,n,i}=\Phi'(\mathbb Z_{\sigma,i}^{(n)})\)，上述极限正是 \MT{} 式 (4.12) 的 Hausdorff 极限。收缩方程也保证非空紧集解唯一。
+
+由乘积公式，\(B\) 的 Haar 模数为 \(\beta^{-1}\)。式 (8) 右侧体积之和为 \(\beta^{-1}\sum_j M_{ij}f_j=f_i\)，等于左侧体积，故各项模零不交。\eqend
+\guide{原文定位\quad \MT{} 定理 7.7、注 7.8 和定理 8.3。上面的有限层极限还说明不同尾序列各自选取对齐基点时，式 (8) 不需要额外的相容选择。}
+
+\secpage{09.1}{唯一一次越过零高度}{FROM A LATTICE TO THE STEPPED SURFACE}
+\thm{定理 D（书面推论）}令 \(\Gamma_{\rm st}=\{(\Phi'(w),i):w\in W,\ 0\le w<\ell_i\}\)。对每个 \(s\)，下列带标号集合族给出整个 \(K_\sigma\) 的局部有限铺砌
+\begin{equation}
+ \big(R_i^{(s)}+\Phi'(w)\big)_{\,i\in\A,\ w\in W,\ 0\le w<\ell_i}.
+ \tag{9}
+\end{equation}
+其重数几乎处处为一。以 \(B^{-1}\) 膨胀后，按 \(\sigma_s\) 细分可得下一尾序列的整套铺砌。常值指令时，这就是 \MT{} 猜想 9.3 中的自复制铺砌。
+
+\textbf{证明}\quad 固定 \(s\)，省略上标。由 (7)，\(j_f(W)\) 在 \(F\) 中稠密，且每个 \(C_f\) 陪集内的参数恰为 \(w_0+V\)，其中 \(w_0\in W\) 是任一代表。只需考察开闭层 \(\Phi'(w_0)+E'\)，这样的层至多可数。对每个整数 \(j\)，先不限制实高度，取全部
+\[
+             R_i+\Phi'(w_0+\ell z),\qquad i\in\A,\quad z\in\Z^d,\quad S(z)=j.
+\]
+由 \(S^{-1}(j)\cap\Z^d=je_0+L\)，它们是定理 B 的格铺砌的共同平移。在该层中删去各 \(j\) 的例外零集。对余下每个 \(y\)，同时有唯一表示
+\[
+ y=r_j+\Phi'(w_0+\ell z_j),\quad r_j\in R_{i_j},\quad S(z_j)=j.
+\]
+由处处成立的 (2)，\(r_j+\Phi'(\ell_{i_j})\in\bigcup_i R_i\)。把这一增量从平移量中减去，所得表示属于第 \(j-1\) 层。该层表示唯一，于是
+\begin{equation}
+ z_{j-1}=z_j-e_{i_j},\qquad
+ h_j=w_0+\ell z_j,\qquad h_j-h_{j-1}=\ell_{i_j}>0. \tag{10}
+\end{equation}
+对每个 \(j\)，式 (10) 给出等价关系
+\[
+ \boxed{\quad h_{j-1}<0\le h_j\quad\Longleftrightarrow\quad 0\le h_j<\ell_{i_j}.\quad}
+\]
+增量有正下界，故高度从 \(-\infty\) 严格上升至 \(+\infty\)。恰有一个 \(j\) 使这两个条件成立，从而选出 (9) 的唯一标号。若 \(h_j=0\)，半开约定仍只选中第 \(j\) 层。
+
+最后，\(W\) 在包括主实位的完整对角嵌入中离散。有限坐标靠近零时由 (7) 已退回 \(V\)，而 \(V\) 的所有无穷位构成一个格。故高度有界、其余坐标落在紧集的参数只有有限个。由此得局部有限。覆盖集闭且满测，因 Haar 测度满支撑而处处覆盖。正测度开集不能被重复覆盖，所以内部不交。
+\guide{原文定位\quad \MT{} 定义 4.3 的式 (4.4)、定义 4.7 的式 (4.9) 及 §9.1。\\
+式 (10) 是从符号时间的零和格换到实高度窗口的关键。这里只用分片平移的处处包含关系，未在例外点调用模零逆映射。}
+
+\secpage{09.2}{细分为什么正好用完下一层的标号}{SUBDIVISION AND AN EXAMPLE}
+\hd{定理 D 的细分部分}仍取 \(0\le w<\ell_i\)。式 (8) 经平移和膨胀后成为
+\begin{equation}
+ B^{-1}\big(R_i^{(s)}+\Phi'(w)\big)=
+ \bigcup_{\sigma_s(j)=uiv}
+ \left(R_j^{(s+1)}+
+     \Phi'\!\left(\frac{w+\ell P(u)}{\beta}\right)\right). \tag{11}
+\end{equation}
+对固定的 \(j\)，按 \(\sigma_s(j)\) 中各个出现从左到右排列，区间
+\[
+ [\ell P(u),\,\ell P(u)+\ell_i)
+\]
+恰好分割 \([0,\beta\ell_j)\)，因为 \(\ell M=\beta\ell\)。给定下一层任一标号 \((j,w')\)，\(\beta w'\) 落在唯一的区间内，且 \(w=\beta w'-\ell P(u)\in W\)。反过来，每个这样的 \(w\) 都生成合法的 \(w'\)。所以 (11) 中的子标号遍历下一整层恰一次。这正是 \MT{} 式 (4.10) 中 \(T_{\rm ext}^{-1}\) 的投影。常值时相邻两层瓦片相同，得到自复制。切换时等式连接两套可能不同的瓦片。\eqend
+
+\hd{一个行列式为 6 的核对}对 \(\sigma^+(0)=0^7 1,\ \sigma^+(1)=01\)，以及把每个像词倒写得到的 \(\sigma^-\)，有
+\[
+ M=\begin{pmatrix}7&1\\1&1\end{pmatrix},\quad
+ \chi_M(t)=t^2-8t+6,\quad\beta=4+\sqrt{10},\quad
+ \ell=(3+\sqrt{10},1).
+\]
+两规则可按任意次序使用。例取仅在下标 \(2^k\) 处使用 \(\sigma^-\)，其余用 \(\sigma^+\)，其中 \(k\ge0\)。连用两次 \(\sigma^-\) 的块只出现一次，故这条指令不回归。所生成的符号系统仍然极小。
+
+\(M^2=8M-6I\) 在模 2 下为零，故 \(B_2=0\)。模 3 时多项式有两个不同的根 \(0,2\)，由 Hensel 引理分成一个收缩方向和一个单位方向。两根之差为单位，故整格也由相应投影分裂。于是作为加法群
+\[
+ D\simeq\Z_2^2\times\Z_3,\qquad
+ K_\sigma\simeq\R\times\Q_2(\sqrt{10})\times\Q_3 .
+\]
+这里 \(t^2-8t+6\) 在 2 处 Eisenstein。再看细分端点。取 \(a=\ell_0\)，子标号 \((1,a/\beta)\) 对应 \(\beta w'=a\)。在 \(01\) 中它恰落在第二段左端，父标号为 \((1,0)\)。在 \(10\) 中它落在第二段内部，父标号变为 \((0,a-1)\)。
+
+\hd{单字母边界}当 \(a\mapsto a^m\)，\(m>1\)，符号空间只有一个点，不能实现非零的第一层增量。几何断言可单独核对。归一化 \(\ell_a=1\)，数字 \(0,\ldots,m-1\) 的收缩方程以 \(\prod_{p\mid m}\Z_p\) 为唯一非空紧解。由中国剩余定理，\(\Z[1/m]\cap[0,1)\) 恰给每个有限处陪集一个代表。故仍有阶梯铺砌及 \(m\) 片细分。
+\guide{核查边界\quad \id{Prism.TwoPrimes.all_orders}、\id{two_places} 与 \id{Prism.unary_obstruction} 在原包中。局部秩计算、上面的具体不回归指令解释与单字母几何论证均属书面推导。}
+
+
+\secpage{10}{哪些问题得到回答，哪些结论依赖任意切换}{SCOPE AND PRIOR WORK}
+\renewcommand{\arraystretch}{1.21}
+{\fontsize{10.4}{14.3}\selectfont
+\begin{tabularx}{\linewidth}{@{}p{.209\linewidth}p{.321\linewidth}X@{}}
+\toprule
+\textbf{文献位置}&\textbf{原文已有结论或问题}&\textbf{本文的精确对应}\\
+\midrule
+\AMS{} §6.1\newline 幺模 &共同矩阵，任意指令。已有环面半共轭，问其是否为测度共轭。&推论 C 在原单向空间逐点识别指定映射，给出肯定答案。任意指令本就属于其问题范围。\\
+\addlinespace
+\AMS{} §6.1\newline 非幺模 &提示还需加入 \(p\) 进分量，未在此处给出完整的非幺模目标。&式 (1)、(5) 指定所有局部商及对角格，定理 A、B 给出实际前缀的双向、单向共轭与铺砌。\\
+\addlinespace
+\MT{} 定理 8.3\newline 与 §8.2 &固定代换的子瓦片方程、正则性及零边界。强重合条件下有区域交换描述。&引理 3 识别常值瓦片。平移同为 \(+\Phi'(\ell_i)\)。任意切换下得到保测交换，无须另设强重合。\\
+\addlinespace
+\MT{} 定理 9.2、9.10 与猜想 9.3 &全空间多重铺砌。强重合与性质 (F) 是重数一的充分条件。猜想要求自复制铺砌。&定理 D 经 (7)、(10)、(11) 得出常值指令的原命题。这里没有从结论反推性质 (F)。\\
+\addlinespace
+任意切换的\newline 非幺模情形 &固定代换可迭代一套自复制方程。&同一平移集适用于每条尾序列，每层重数一，膨胀后精确细分为下一层。瓦片本身可随尾序列改变。\\
+\bottomrule
+\end{tabularx}\par}
+\medskip
+\hd{与其他工作比较}在幺模 PRICE 假设下，[BST] 命题 7.5 已建立不同正法向下覆盖次数不变。[GMRS] 推论 6.5 在相容幺模族中，假定包络分形体积小于两个基本域，得到每条回归指令的纯离散谱。本文使用共同矩阵，无须回归、体积上界或预设重合。
+
+[R] §6.3 已提出矩阵完备化及混合前缀坐标，猜想 6.3.4 涉及正则性与某格下的多重铺砌。本文明确采用对齐极限词或等价的深层 Hausdorff 极限，给出共同矩阵下的具体格与重数一。若把所有浅层出现直接并入，前缀约定另需检查。这里不宣称解决其一般变矩阵版本。
+
+\hd{文献}[N] 定理 6 涉及定态阶梯铺砌。本文第 9 节给出常值指令下的推导。
+\guide{范围\quad 不包含变矩阵通论、任意切换悬挂流、处处拓扑共轭或边界维数。式 (6) 至 (11) 为本文书面推导，可按各节独立审阅。}
+
+
+\secpage{11}{从声明到可复验的证据}{THE VERIFICATION BOUNDARY}
+\hd{冻结输入}原发布包的源码、依赖锁文件、证明目标与记录均保留在 \id{project/}。顶层 \id{Prism.full} 接受任意指令、共同矩阵等式、本原性与不可约 Pisot 条件。结论中的存在量词给出一组坐标，并附带实现所用的指令与输入逐项相同的证明。无需将铺砌或可识别性作为前提。
+
+\hd{Linux 重建}在已有的 OrbStack Debian 13（aarch64）上，使用官方 Lean 4.36.0 工具链。核对九项外部依赖的锁定提交，复用这些外部库的编译缓存。校验源码清单后，在空目录逐文件构建项目，未导入旧项目对象。
+\input{checks-zh}\input{receipt-zh}
+\hd{复验入口}解压后，先运行 \id{python3 verify.py} 核对记录。若要亲自验证证明，在有固定工具链、Git、Python 3.10 以上及可用 bubblewrap 的 Linux 上，从解压根目录运行
+\begin{center}\id{python3 rebuild.py ../prism-fresh --paranoid}\end{center}
+目标目录应在包外且尚未存在。脚本重编项目并重新导出，调用 Lean paranoid、lean4lean、nanoda、con-leche、con-ron 与 Lean default。离线复用依赖见说明文件。
+
+\hd{哪些陈述仍需数学审阅}本次未新增 Lean 定理。定理 A、B 的几何实现与交换性质对应 \id{Prism.full}，纯离散谱亦可由随包的 \id{Nonunit.all_directives} 核对。原文模型的逐点等同、引理 2 与 3、定理 D 和局部秩的推导由正文承担。内核回放检验证明项，无法判定非形式化文献与声明是否同义。
+\guide{包内索引\quad \id{project/verification/} 保存上一轮记录，\id{linux/} 保存本次记录，\id{paper/} 提供中英文排版源码。详见根目录的 \id{README.md}。}
+\secpage{12}{参考文献与源码}{REFERENCES}
+{\en\small\linespread{1.16}\selectfont\setlength{\parskip}{9pt}
+\input{refs}
+\par}
+\guide{原文定位以可公开访问的版本为准。AMS 的页码按 arXiv 预印本，MT 的式号、定理号与页码按期刊版。[LM] 为随附的形式化源码，目录名不表示上游项目已接收该项工作。}
+\end{document}
