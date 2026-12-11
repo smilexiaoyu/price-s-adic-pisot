@@ -1,0 +1,30 @@
+{
+  "status": "verified",
+  "date": "2026-12-11",
+  "compiled_modules": 110,
+  "main_dependency_modules": 108,
+  "new_modules": 19,
+  "new_module_lines": 2060,
+  "lean_source_files": 111,
+  "source_manifest_sha256": "1da835c2a6b0cb1434c67fe56a75986f8fb471a7bb4603bbc4b052c36dde5852",
+  "build_receipt_sha256": "0cc5a0841050a4878aa252458083d45ad47989d65e1a6152a3942af832a73e0f",
+  "proof_export_sha256": "e2aeb04e346fbf8607603c83e09bf0df8bf896c362ebda958cb907a85414809a",
+  "proof_export_bytes": 396590519,
+  "checker_exit_code": 0,
+  "kernels_accepted": [
+    "Lean paranoid",
+    "lean4lean",
+    "nanoda",
+    "con-leche",
+    "con-ron",
+    "Lean default"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sandbox_disabled": true,
+  "external_peer_review": false,
+  "paperlib_submitted_this_task": false
+}

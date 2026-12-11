@@ -1,3 +1,17 @@
+# S-adic Pisot：PRICE 与共同关联矩阵定理
+
+本仓库包含两项相互衔接的形式化定理（Lean 4.36.0）。
+
+| 结果 | 定理入口 | 范围 |
+|---|---|---|
+| PRICE / PRIC | [Price.Directive.price_s_adic_pisot](Price/Main.lean) | 幺模、满足 PRICE / PRIC 条件的变矩阵指令 |
+| 共同关联矩阵型 | [CommonMatrix.pureDiscreteConjecture](CommonMatrix/Complete.lean) | 本原幺模不可约 Pisot 共同矩阵；任意指令，包括非回归情形 |
+| 共同矩阵环面实现 | [CommonMatrix.PisotFamily.torus_realizations](CommonMatrix/Complete.lean) | 单侧及双侧系统与同一 Haar 环面平移可测共轭 |
+
+共同矩阵定理新增 19 个子模块。原 PRICE 证明源文件未改变。完整的共同矩阵[说明](COMMON_MATRIX.md)、[中文证明导读](PROOF_GUIDE_ZH.md)、[来源记录](PROVENANCE.md)和[验证报告](verification/REPORT.md)单独保存。新旧公理审计分别为 `CommonMatrixAudit.lean` 和 `Audit.lean`。共同矩阵独立交付版本已完成 110 模块空目录重建和六项内核导出检查（macOS 无沙箱）；合并后的仓库配置仍需独立 Lake 构建。原 PRICE PR 的历史核验记录不作改写。
+
+---
+
 # 幺模 PRICE 型 S-adic Pisot 猜想的 Lean 证明
 
 2026-12-11 · Lean 4.36.0 · 独立核验包
