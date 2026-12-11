@@ -1,0 +1,317 @@
+2026-12-11T12:47:39+00:00
+Linux 7.2.12-orbstack-00394-gbecdd6130068 aarch64
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+DEBIAN_VERSION_FULL=13.8
+ID=debian
+HOME_URL="https://www.debian.org/"
+SUPPORT_URL="https://www.debian.org/support"
+BUG_REPORT_URL="https://bugs.debian.org/"
+Lean (version 4.36.0, aarch64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+bubblewrap 0.12.0
+7b4cb514b778abaf46e1b79f2514754e45b0d9afa31af9ed87aa9865d3dc9219  /home/apple/work/prism-1211-2034/runtime/bin/lean
+8b03b3e2a1efe10044dfe1f73faace7bb514c721936997bcf6ad55dd87e4a9fa  /home/apple/work/prism-1211-2034/runtime/bin/lake
+0d918179573ee9cfe9c353d96c1c487790f739c3d5a83f790f278c7d23a25053  /home/apple/work/prism-1211-2034/runtime/bin/leanexport
+b3b829e18a7d43ee589dc37e351cb9480ff7301b493d8227b8c754294638b976  /home/apple/work/support/usr/bin/bwrap
+SHA256SUMS: OK
+Inputs verified. Initially empty output directory. No project olean or IR.
+LEAN_PATH=/home/apple/work/prism-1211-2034/objects:/home/apple/work/prism-1211-2034/deps:/home/apple/work/prism-1211-2034/core
+OK 1 7 Price/Directive
+OK 2 7 Price/Lift
+OK 3 8 Price/CodeHaar
+OK 4 12 Price/Heights
+OK 5 12 Price/Growth
+OK 6 16 Price/CodeCore
+OK 7 17 Price/Factors
+OK 8 20 Price/Shift
+OK 9 20 Price/Spectrum
+OK 10 22 Price/Balance
+OK 11 23 Price/Minimal
+OK 12 24 Price/CodeExtension
+OK 13 26 Price/Frequency
+OK 14 30 Price/Kronecker
+OK 15 30 Price/CodeSpectrum
+OK 16 30 Price/Tiles
+OK 17 33 Price/Occurrence
+OK 18 34 Price/Independent
+OK 19 37 Price/Coding
+OK 20 38 Price/Followers
+OK 21 38 Price/Uniform
+OK 22 43 Price/Phase
+OK 23 44 Price/Dense
+OK 24 44 Price/Contraction
+OK 25 48 Price/Realization
+OK 26 48 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/Native
+OK 27 49 Price/Columns
+OK 28 55 Price/Mass
+OK 29 55 Price/Aligned
+OK 30 56 Price/Returns
+OK 31 62 Price/Cube
+OK 32 62 Price/Offsets
+OK 33 62 Price/Prism
+OK 34 65 Price/Rigidity
+OK 35 66 Price/TileReturn
+OK 36 67 Price/Nested
+OK 37 73 Price/Outer
+OK 38 73 Price/Packing
+OK 39 76 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeIterates
+OK 40 80 Price/Continuity
+OK 41 81 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/Strip
+OK 42 86 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/Geometry
+OK 43 88 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeL1
+OK 44 89 Price/Volume
+OK 45 92 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/Perron
+OK 46 93 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeMarkedWords
+OK 47 97 Price/Degree
+OK 48 104 Price/Disjoint
+OK 49 104 Price/Limits
+OK 50 109 Price/Selection
+OK 51 111 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/StripNative
+OK 52 112 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/Target
+OK 53 116 Price/Cycles
+OK 54 117 Price/Slab
+OK 55 117 Price/Bound
+OK 56 123 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/GeometryPackets
+OK 57 123 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/GeometryRotation
+OK 58 126 Price/LimitSystem
+OK 59 131 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativePerron
+OK 60 133 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeFastPairing
+OK 61 139 Price/Slanted
+OK 62 139 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/TargetDynamics
+OK 63 144 Price/Edges
+OK 64 147 Price/Crossing
+OK 65 148 Price/FiniteSlabs
+OK 66 155 Price/Inflation
+OK 67 155 Price/Moments
+OK 68 159 Price/Obstruction
+OK 69 165 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/GeometryCompletePackets
+OK 70 166 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/GeometryNativeFlow
+OK 71 168 Price/Ends
+OK 72 173 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeFast
+OK 73 174 Price/Previous
+OK 74 176 Price/Gap
+OK 75 184 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/GeometryMismatch
+OK 76 184 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraNativeTopology
+OK 77 187 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/GeometryNativeMetric
+OK 78 192 Price/SlowSpace
+OK 79 193 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/SpectralMinimal
+OK 80 195 Price/Swap
+OK 81 199 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraNativeStarts
+OK 82 204 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraNativeNonempty
+OK 83 209 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/GeometryNativeStarts
+OK 84 210 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativePerronExistence
+OK 85 211 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/SpectralEigenspaces
+OK 86 218 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraNativeAperiodic
+OK 87 219 Price/Square
+OK 88 220 Price/Concrete
+OK 89 221 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraStartAgreement
+OK 90 223 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/SpectralGeometric
+OK 91 223 Price/Frame
+OK 92 225 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraLegalWords
+OK 93 227 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraWindowCut
+OK 94 227 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/ExpansionWords
+OK 95 229 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/ObservationRigidity
+OK 96 229 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/SpectralContraction
+OK 97 229 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/SpectralPerron
+OK 98 232 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/ExpansionFlow
+OK 99 233 Price/FirstOrder
+OK 100 233 Price/Flux
+OK 101 237 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/ObservationRotation
+OK 102 237 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/SpectralCoboundary
+OK 103 237 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/SpectralDiscrepancy
+OK 104 240 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/SpectralSuspension
+OK 105 241 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/ExpansionDescendants
+OK 106 241 Price/Transverse
+OK 107 245 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/ObservationFrequency
+OK 108 245 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/SpectralRoof
+OK 109 246 Price/Approximate
+OK 110 250 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraPacketEnumeration
+OK 111 251 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraPhysicalDensities
+OK 112 252 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/ExpansionCoefficients
+OK 113 253 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeCuts
+OK 114 258 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeTorusPhase
+OK 115 261 Price/FixedLoss
+OK 116 263 Price/Separate
+OK 117 266 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraPacketFrequencies
+OK 118 267 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/ExpansionPackets
+OK 119 267 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativePhaseOffsets
+OK 120 272 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/TileIntegral
+OK 121 273 Price/Compare
+OK 122 278 Price/Drawing
+OK 123 278 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/ObservationLinearProbes
+OK 124 281 Price/Parents
+OK 125 284 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeCrossingCuts
+OK 126 284 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/CycleComparisonNorm
+OK 127 287 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/ObservationAtomic
+OK 128 291 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/UniformMass
+OK 129 291 Price/Match
+OK 130 295 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/CycleComparisonGrowth
+OK 131 296 Price/Strip
+OK 132 298 Price/Records
+OK 133 301 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeCutTail
+OK 134 302 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativePacketMass
+OK 135 303 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeRegisteredCuts
+OK 136 306 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/ObservationEndpoints
+OK 137 309 Price/Book
+OK 138 310 Price/Paint
+OK 139 313 Price/Rich
+OK 140 317 Price/Small
+OK 141 317 Price/Windows
+OK 142 319 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraNativeProbes
+OK 143 322 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraPatchPacking
+OK 144 323 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeCutResidual
+OK 145 324 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeSmallCycle
+OK 146 326 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/ObservationNativePacket
+OK 147 328 Price/Criterion
+OK 148 329 Price/Join
+OK 149 332 Price/Variation
+OK 150 333 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraPatchGrowth
+OK 151 334 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraPatchSeparation
+OK 152 338 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/MefHistory
+OK 153 339 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeResidualCover
+OK 154 339 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NeutralCuts
+OK 155 342 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/ObservationProjectedPackets
+OK 156 344 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraArithmetic
+OK 157 345 Price/Conclusion
+OK 158 348 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraParentGrowth
+OK 159 350 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraPatchCloseness
+OK 160 351 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraPrimitive
+OK 161 355 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraTaylor
+OK 162 357 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/General20/Tensor
+OK 163 360 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/MefPhase
+OK 164 362 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeObservedCycle
+OK 165 363 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/ProjectedPacketInflation
+OK 166 366 CommonMatrix/Compactness
+OK 167 368 CommonMatrix/Family
+OK 168 369 Price/Chart
+OK 169 371 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraClosedDisjoint
+OK 170 374 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraParentMetric
+OK 171 374 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraLeading
+OK 172 376 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/FibrePairs
+OK 173 378 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/General20/StableColumns
+OK 174 378 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/General20/TensorSpectrum
+OK 175 379 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/GeneralFraction
+OK 176 384 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/MefFinite
+OK 177 387 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/MefAffine
+OK 178 387 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/GeneralProduct
+OK 179 390 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativePositive
+OK 180 393 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/ProjectedPacketEvent
+OK 181 393 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/ProjectedPacketFast
+OK 182 397 Price/OneSide
+OK 183 400 Price/Statement
+OK 184 400 Price/Tiling
+OK 185 405 CommonMatrix/Recurrence
+OK 186 407 CommonMatrix/Symbolic
+OK 187 407 CommonMatrix/PowerIrreducibility
+OK 188 410 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraHistoryCollision
+OK 189 413 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/AlgebraRegularPackets
+OK 190 414 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/FibreRank
+OK 191 417 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/FiniteCycleComparison
+OK 192 420 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/General20/NoSmall
+OK 193 421 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/MefFactor
+OK 194 422 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeFraction
+OK 195 424 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeMinorTransfer
+OK 196 426 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/ProjectedPacketRegular
+OK 197 427 Price/Main
+OK 198 429 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/General/PrefixIndependence
+OK 199 432 CommonMatrix/PisotContraction
+OK 200 434 CommonMatrix/RecurrentPrice
+OK 201 434 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/KernelFractionRow
+OK 202 437 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeFibres
+OK 203 439 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeNoSmall
+OK 204 440 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativePacketRank
+OK 205 445 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeFiniteComparison
+OK 206 446 CommonMatrix/UniformBalance
+OK 207 446 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeHistoryRank
+OK 208 450 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/PureDiscreteSpectrum/NativeIndependent
+OK 209 451 Nonunit/Target
+OK 210 453 Nonunit/Base
+OK 211 455 PaperLib/Dynamics/SymbolicDynamics/PisotSubstitution/OverlapCoincidence
+OK 212 461 Nonunit/Perron
+OK 213 468 Nonunit/Pool
+OK 214 469 Nonunit/Matches
+OK 215 474 Nonunit/Uniform
+OK 216 474 Nonunit/Returns
+OK 217 480 Nonunit/Bohr
+OK 218 485 Nonunit/Placement
+OK 219 492 Nonunit/Gaps
+OK 220 498 Nonunit/Mean
+OK 221 506 Nonunit/Unique
+OK 222 507 Nonunit/Fourier
+OK 223 514 Nonunit/Koopman
+OK 224 515 Nonunit/Density
+OK 225 521 Nonunit/Pure
+OK 226 526 Nonunit/Unary
+OK 227 527 Nonunit/Systems
+OK 228 532 Nonunit/Complete
+OK 229 538 Nonunit/Directive
+OK 230 539 Nonunit/Example
+OK 231 544 Nonunit
+OK 232 545 Adic/Frame
+OK 233 552 Adic/Tower
+OK 234 558 Adic/Words
+OK 235 565 Adic/Cut
+OK 236 571 Adic/Graph
+OK 237 579 Adic/Phase
+OK 238 587 Adic/Plane
+OK 239 588 Adic/Sample
+OK 240 596 Adic/Offsets
+OK 241 596 Adic/Space
+OK 242 601 Adic/Sparse
+OK 243 602 Adic/Primary
+OK 244 609 Adic/Coding
+OK 245 609 Adic/Product
+OK 246 617 Adic/OneSide
+OK 247 619 Adic/Tiling
+OK 248 620 Adic/Completion
+OK 249 626 Adic/Regular
+OK 250 631 Adic/Padic
+OK 251 634 Adic/Exchange
+OK 252 638 Adic/Kernel
+OK 253 645 Adic/Theorem
+OK 254 652 Adic/Checks
+OK 255 660 Adic/Coordinates
+OK 256 664 Adic/Domain
+OK 257 666 Adic
+OK 258 671 Adic/Measure
+OK 259 672 Audit
+OK 260 677 Adic/Volume
+OK 261 686 Adic/Full
+OK 262 691 AuditFull
+OK 263 693 Adic/Nontrivial
+OK 264 700 Adic/TwoPrimes
+OK 265 704 AuditExamples
+256a121825db6d294d272f1ac6e1ec68128a55e944d37263fc7eaf8a3dc25df5  /home/apple/work/prism-1211-2034/logs/Audit.log
+256a121825db6d294d272f1ac6e1ec68128a55e944d37263fc7eaf8a3dc25df5  verification/axioms.log
+MATCH axioms.log
+'Prism.explicit_real_padic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.all_directives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.realPadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.kernel_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.tiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.realizationPlus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.determinant_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.unary_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ee0ff5c5fc1a7e65fc163aee09f71d9240ba7ed52470429aecc03e24daa1d36d  /home/apple/work/prism-1211-2034/logs/AuditFull.log
+ee0ff5c5fc1a7e65fc163aee09f71d9240ba7ed52470429aecc03e24daa1d36d  verification/full-axioms.log
+MATCH full-axioms.log
+'Prism.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.fundamental' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.drawing_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.exchange_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.mass_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+70e23e915235498a4041b9547a31e6071d892f0b2bcb21fb6605845eaf1d15f4  /home/apple/work/prism-1211-2034/logs/AuditExamples.log
+70e23e915235498a4041b9547a31e6071d892f0b2bcb21fb6605845eaf1d15f4  verification/examples-axioms.log
+MATCH examples-axioms.log
+'Prism.Frame.infinite_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.TwoPrimes.two_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.TwoPrimes.different' depends on axioms: [propext, Quot.sound]
+'Prism.TwoPrimes.all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD PASS seconds=705
+2026-12-11T12:59:24+00:00

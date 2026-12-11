@@ -1,0 +1,107 @@
+theorem Prism.full : ∀ {d : ℕ} (hd : 2 ≤ d) (σ : Price.Directive.Seq (Fin d)) (M : Matrix (Fin d) (Fin d) ℤ)
+  (hM : ∀ (k : ℕ), Price.Directive.incidence (σ k) = M),
+  CommonMatrix.Primitive M →
+    CommonMatrix.IrreduciblePisot M →
+      have x := ⋯;
+      have x_1 := ⋯;
+      ∃ c, (Prism.familyOf σ M hM).directive c.w = σ ∧ c.TileExchange :=
+fun {d} hd σ M hM hp hi =>
+  let x := { pos := Decidable.byContradiction fun a => Prism.full._proof_1 hd a };
+  let x := { prop := hd };
+  Exists.casesOn (Prism.explicit_real_padic hd σ M hM hp hi) fun c h =>
+    And.casesOn h fun hw right => Exists.intro c ⟨hw, Prism.Frame.tileExchange c⟩
+structure Prism.Frame.TileExchange.{u_1} {n : ℕ} [PaperLib.Pisot.Native.AlphabetSize n] {I : Type u_1}
+  {F : CommonMatrix.Family PaperLib.Pisot.Native.Letter I} (c : Prism.Frame F)
+  [PaperLib.Pisot.Native.AlphabetSize.card.AtLeastTwo] : Prop
+number of parameters: 6
+parents:
+  Prism.Frame.TileExchange.toExplicit : c.Explicit
+fields:
+  Prism.Frame.Result.two_sided : Nonempty (c.coding.MeasuredRealization c.Haar)
+  Prism.Frame.Result.one_sided : Nonempty (c.codingPlus.MeasuredRealization c.Haar)
+  Prism.Frame.Result.same_phase : ∀ (x : ↑(Price.Directive.space (F.directive c.w) 0)),
+      c.phasePlus (Price.Directive.future x) = c.phase x
+  Prism.Frame.Result.translation : ∀ (x : ↑(Price.Directive.space (F.directive c.w) 0)) (t : ℕ),
+      c.phase ((⇑c.T)^[t] x) = c.phase x + t • c.stepK
+  Prism.Frame.Result.dense : DenseRange fun t => t • c.stepK
+  Prism.Frame.Result.frequency : ∀ (m : ℕ), ↑c.stepK m = Prism.red ((c.d.β ^ m)⁻¹ • c.d.f)
+  Prism.Frame.Result.quotient : Function.Surjective ⇑c.q ∧ ∀ (U : Set ↥c.K), IsOpen U ↔ IsOpen (⇑c.q ⁻¹' U)
+  Prism.Frame.Result.diagonal : ∀ (e : c.E),
+      c.q e = 0 ↔ ∃ z, ∑ i, z i = 0 ∧ ↑e.1 = Prism.castZ z ∧ ↑↑e.2 = c.phi (Prism.castZ z)
+  Prism.Frame.Result.congruence : ∀ (z u : PaperLib.Pisot.Native.Population) (m : ℕ),
+      (c.residue m) (c.integer z) = (c.residue m) (c.integer u) ↔ ∃ v, z - u = (F.matrix ^ m).mulVec v
+  Prism.Frame.Result.inverse_limit : ∀ (u : Prism.Tower PaperLib.Pisot.Native.Letter),
+      u 0 = 0 → (∀ (m k : ℕ), (Prism.act (F.matrix ^ k)) (u (m + k)) = u m) → ∃! y, ∀ (m : ℕ), (c.residue m) y = u m
+  Prism.Frame.Result.prime_product : Continuous ⇑c.join ∧ Function.Bijective ⇑c.join
+  Prism.Frame.Result.prime_chart : ∀ (p : Prism.Frame.Prime F),
+      Continuous ⇑(c.padic p) ∧
+        Function.Surjective ⇑(c.padic p) ∧
+          (∀ (z : PaperLib.Pisot.Native.Population), (c.padic p) ((Prism.Frame.emb p) z) = (c.coord p) (c.integer z)) ∧
+            ∀ (v : Prism.Frame.Local p), (c.padic p) v = 0 ↔ ∀ (m : ℕ), ∃ w, (Prism.Frame.localMap F p m) w = v
+  Prism.Frame.Result.continuous_drawing : Continuous c.draw
+  Prism.Frame.Result.factor : ∀ (x : ↑c.X), c.q (c.draw x) = c.phase x
+  Prism.Frame.Result.prefix_coordinates : ∀ (t : ℕ),
+      ↑(c.draw (c.orb t)).1 = Prism.castZ (PaperLib.Pisot.Native.population (c.pref t)) - t • c.d.f ∧
+        (c.draw (c.orb t)).2 = c.integer (PaperLib.Pisot.Native.population (c.pref t))
+  Prism.Frame.Result.exchange : ∀ (x : ↑(Price.Directive.space (F.directive c.w) 0)),
+      c.draw (c.T x) = c.draw x + c.move (↑x 0)
+  Prism.Frame.Result.rauzy : ∀ (i : PaperLib.Pisot.Native.Letter),
+      c.piece i = closure ((fun t => c.draw (c.orb t)) '' {t | ↑c.o ↑t = i})
+  Prism.Frame.Result.shape : ∀ (i : PaperLib.Pisot.Native.Letter),
+      IsCompact (c.piece i) ∧
+        (interior (c.piece i)).Nonempty ∧
+          closure (interior (c.piece i)) = c.piece i ∧ c.volumeE (frontier (c.piece i)) = 0
+  Prism.Frame.Result.locally_finite : ∀ (A : Set c.E), IsCompact A → {p | (c.patch p ∩ A).Nonempty}.Finite
+  Prism.Frame.Result.covers : ∀ (e : c.E), ∃ p, e ∈ c.patch p
+  Prism.Frame.Result.interiors : ∀ (p r : c.Labels), p ≠ r → Disjoint (interior (c.patch p)) (interior (c.patch r))
+  Prism.Frame.Result.multiplicity_one : ∀ᵐ (e : c.E) ∂c.volumeE, ∃! p, e ∈ c.patch p
+  Prism.Frame.Result.overlaps : c.coding.NullOverlaps c.Haar
+  Prism.Frame.Explicit.local_space : ∀ (p : Prism.Frame.Prime F), Topology.IsQuotientMap ⇑(c.padic p)
+  Prism.Frame.Explicit.product_space : Topology.IsQuotientMap ⇑c.assemble
+  Prism.Frame.Explicit.projection : Continuous ⇑c.rawPhase ∧ Function.Surjective ⇑c.rawPhase
+  Prism.Frame.Explicit.projection_kernel : ∀ (e : Prism.Frame.Raw F),
+      c.rawPhase e = 0 ↔
+        ∃ z,
+          ∑ i, z i = 0 ∧
+            ↑e.1 = Prism.castZ z ∧
+              ∀ (p : Prism.Frame.Prime F) (m : ℕ), ∃ w, (Prism.Frame.localMap F p m) w = e.2 p - (Prism.Frame.emb p) z
+  Prism.Frame.Explicit.integer_prefix : ∀ (t : ℕ),
+      c.reduceLocal ((c.draw (c.orb t)).1, Prism.Frame.diagonal F (PaperLib.Pisot.Native.population (c.pref t))) =
+        c.draw (c.orb t)
+  Prism.Frame.Explicit.step : ∀ (i : PaperLib.Pisot.Native.Letter),
+      c.rawPhase ((c.move i).1, Prism.Frame.diagonal F (PaperLib.Pisot.Native.population [i])) = c.stepK
+  Prism.Frame.TileExchange.domain : MeasureTheory.IsAddFundamentalDomain (↥c.q.ker) c.region c.ambient
+  Prism.Frame.TileExchange.projection_law : MeasureTheory.MeasurePreserving (⇑c.q) c.tileLaw c.Haar
+  Prism.Frame.TileExchange.drawing_law : MeasureTheory.MeasurePreserving c.draw c.realization.source c.tileLaw
+  Prism.Frame.TileExchange.decoding_law : MeasureTheory.MeasurePreserving c.readout c.tileLaw c.realization.source
+  Prism.Frame.TileExchange.left_inverse : ∀ᵐ (x : ↑c.X) ∂c.realization.source, c.readout (c.draw x) = x
+  Prism.Frame.TileExchange.right_inverse : ∀ᵐ (e : c.E) ∂c.tileLaw, c.draw (c.readout e) = e
+  Prism.Frame.TileExchange.translation_ae : ∀ᵐ (x : ↑(Price.Directive.space (F.directive c.w) 0)) ∂c.realization.source,
+      c.draw (c.T x) = c.rearrange (c.draw x)
+  Prism.Frame.TileExchange.exchange_law : MeasureTheory.MeasurePreserving c.rearrange c.tileLaw c.tileLaw
+  Prism.Frame.TileExchange.reads : ∀ (i : PaperLib.Pisot.Native.Letter),
+      ∀ᵐ (e : c.E) ∂c.tileLaw, e ∈ c.piece i ↔ ↑(c.readout e) 0 = i
+  Prism.Frame.TileExchange.volume : ∀ (i : PaperLib.Pisot.Native.Letter), c.ambient.real (c.piece i) = c.d.f i
+constructor:
+  Prism.Frame.TileExchange.mk.{u_1} {n : ℕ} [PaperLib.Pisot.Native.AlphabetSize n] {I : Type u_1}
+    {F : CommonMatrix.Family PaperLib.Pisot.Native.Letter I} {c : Prism.Frame F}
+    [PaperLib.Pisot.Native.AlphabetSize.card.AtLeastTwo] (toExplicit : c.Explicit)
+    (domain : MeasureTheory.IsAddFundamentalDomain (↥c.q.ker) c.region c.ambient)
+    (projection_law : MeasureTheory.MeasurePreserving (⇑c.q) c.tileLaw c.Haar)
+    (drawing_law : MeasureTheory.MeasurePreserving c.draw c.realization.source c.tileLaw)
+    (decoding_law : MeasureTheory.MeasurePreserving c.readout c.tileLaw c.realization.source)
+    (left_inverse : ∀ᵐ (x : ↑c.X) ∂c.realization.source, c.readout (c.draw x) = x)
+    (right_inverse : ∀ᵐ (e : c.E) ∂c.tileLaw, c.draw (c.readout e) = e)
+    (translation_ae :
+      ∀ᵐ (x : ↑(Price.Directive.space (F.directive c.w) 0)) ∂c.realization.source,
+        c.draw (c.T x) = c.rearrange (c.draw x))
+    (exchange_law : MeasureTheory.MeasurePreserving c.rearrange c.tileLaw c.tileLaw)
+    (reads : ∀ (i : PaperLib.Pisot.Native.Letter), ∀ᵐ (e : c.E) ∂c.tileLaw, e ∈ c.piece i ↔ ↑(c.readout e) 0 = i)
+    (volume : ∀ (i : PaperLib.Pisot.Native.Letter), c.ambient.real (c.piece i) = c.d.f i) : c.TileExchange
+field notation resolution order:
+  Prism.Frame.TileExchange, Prism.Frame.Explicit, Prism.Frame.Result
+'Prism.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.fundamental' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.drawing_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.exchange_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prism.Frame.mass_formula' depends on axioms: [propext, Classical.choice, Quot.sound]

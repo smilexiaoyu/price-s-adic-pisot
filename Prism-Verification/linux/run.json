@@ -1,0 +1,111 @@
+{
+  "platform": "Debian GNU/Linux 13 (trixie), aarch64, OrbStack",
+  "lean_version": "4.36.0",
+  "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "scope": "Fresh local source build, previously compiled manifest dependencies. Only proof replay used bubblewrap.",
+  "local_files": 265,
+  "compiled_files": 265,
+  "compiled_olean_inventory": "evidence/objects.sha256",
+  "external_cache_file_count": 19100,
+  "external_olean_count": 3820,
+  "package_count": 9,
+  "build_seconds": 705,
+  "export_seconds": 246,
+  "audit_outputs_matched": 3,
+  "axiom_reports": 19,
+  "build_started_utc": "2026-12-11T12:47:39+00:00",
+  "build_ended_utc": "2026-12-11T12:59:24+00:00",
+  "replay_wall_seconds": 2374,
+  "total_acceptances": 18,
+  "exports": [
+    {
+      "group": "full",
+      "module": "Adic.Full",
+      "roots": [
+        "Prism.full",
+        "Prism.Frame.mass_formula"
+      ],
+      "bytes": 466217161,
+      "sha256": "03bc72811c0918cc488d26712240c283a18751c9504742cfad4057bd419e12b4",
+      "matches_frozen_export": true,
+      "replay_start_utc": "2026-12-11T13:03:31+00:00",
+      "replay_end_utc": "2026-12-11T13:38:50+00:00",
+      "seconds": 2119,
+      "exit_code": 0,
+      "accepted_by": [
+        "Lean paranoid",
+        "lean4lean",
+        "nanoda",
+        "con-leche",
+        "con-ron",
+        "Lean default"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "Classical.choice"
+      ]
+    },
+    {
+      "group": "explicit",
+      "module": "Adic",
+      "roots": [
+        "Prism.explicit_real_padic",
+        "Prism.all_directives",
+        "Prism.Frame.realPadic",
+        "Prism.determinant_two",
+        "Prism.unary_obstruction"
+      ],
+      "bytes": 466514022,
+      "sha256": "7d9dd005a7892d56d196718194635d313fea5ff4083d54b83fd0c48f601538c4",
+      "matches_frozen_export": true,
+      "replay_start_utc": "2026-12-11T13:06:02+00:00",
+      "replay_end_utc": "2026-12-11T13:41:57+00:00",
+      "seconds": 2155,
+      "exit_code": 0,
+      "accepted_by": [
+        "Lean paranoid",
+        "lean4lean",
+        "nanoda",
+        "con-leche",
+        "con-ron",
+        "Lean default"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "Classical.choice"
+      ]
+    },
+    {
+      "group": "examples",
+      "module": "Adic.TwoPrimes",
+      "roots": [
+        "Prism.Frame.infinite_component",
+        "Prism.TwoPrimes.two_places",
+        "Prism.TwoPrimes.different",
+        "Prism.TwoPrimes.all_orders"
+      ],
+      "bytes": 466489300,
+      "sha256": "3a16480a3df92680ecd12178effd92a73b7d39b709efd986fb645c913e23ec79",
+      "matches_frozen_export": true,
+      "replay_start_utc": "2026-12-11T13:07:12+00:00",
+      "replay_end_utc": "2026-12-11T13:43:05+00:00",
+      "seconds": 2153,
+      "exit_code": 0,
+      "accepted_by": [
+        "Lean paranoid",
+        "lean4lean",
+        "nanoda",
+        "con-leche",
+        "con-ron",
+        "Lean default"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext",
+        "Classical.choice"
+      ]
+    }
+  ]
+}
