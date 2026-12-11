@@ -1,0 +1,63 @@
+CommonMatrix.pureDiscreteConjecture.{u_3, u_4} (A : Type u_3) (I : Type u_4) [Fintype A] [DecidableEq A] [Fintype I]
+  [Nonempty I] [TopologicalSpace A] [DiscreteTopology A] [MeasurableSpace A] [BorelSpace A] :
+  CommonMatrix.PureDiscreteConjecture A I
+CommonMatrix.PisotFamily.torus_realizations.{u_1, u_2} {A : Type u_1} {I : Type u_2} [Fintype A] [DecidableEq A]
+  [Fintype I] [Nonempty I] [TopologicalSpace A] [DiscreteTopology A] {F : CommonMatrix.Family A I} [MeasurableSpace A]
+  [BorelSpace A] (h : CommonMatrix.PisotFamily F) :
+  ∃ d,
+    ∀ (w : ℕ → I) (p : A),
+      Nonempty ((d.coding (d.origin w 0) p ⋯).MeasuredRealization (Price.haar (Price.Directive.Coord p))) ∧
+        Nonempty ((d.oneCoding p).MeasuredRealization (Price.haar (Price.Directive.Coord p))) ∧
+          Price.PureSystem ⇑(Price.Directive.shift (F.directive w) 0) ∧
+            Price.PureSystem (Price.Directive.oneShift (F.directive w))
+def CommonMatrix.PureDiscreteConjecture.{u_1, u_2} : (A : Type u_1) →
+  Type u_2 → [Fintype A] → [DecidableEq A] → [TopologicalSpace A] → [MeasurableSpace A] → Prop :=
+fun A I [Fintype A] [DecidableEq A] [TopologicalSpace A] [MeasurableSpace A] =>
+  ∀ (F : CommonMatrix.Family A I),
+    CommonMatrix.PisotFamily F →
+      ∀ (w : ℕ → I),
+        Price.PureSystem ⇑(Price.Directive.shift (F.directive w) 0) ∧
+          Price.PureSystem (Price.Directive.oneShift (F.directive w))
+structure CommonMatrix.PisotFamily.{u_1, u_2} {A : Type u_1} {I : Type u_2} [Fintype A] [DecidableEq A]
+  (F : CommonMatrix.Family A I) : Prop
+number of parameters: 5
+fields:
+  CommonMatrix.PisotFamily.letters : 2 ≤ Fintype.card A
+  CommonMatrix.PisotFamily.primitive : CommonMatrix.Primitive F.matrix
+  CommonMatrix.PisotFamily.unimodular : IsUnit F.matrix.det
+  CommonMatrix.PisotFamily.pisot : CommonMatrix.IrreduciblePisot F.matrix
+constructor:
+  CommonMatrix.PisotFamily.mk.{u_1, u_2} {A : Type u_1} {I : Type u_2} [Fintype A] [DecidableEq A]
+    {F : CommonMatrix.Family A I} (letters : 2 ≤ Fintype.card A) (primitive : CommonMatrix.Primitive F.matrix)
+    (unimodular : IsUnit F.matrix.det) (pisot : CommonMatrix.IrreduciblePisot F.matrix) : CommonMatrix.PisotFamily F
+def CommonMatrix.IrreduciblePisot.{u_1} : {A : Type u_1} → [Fintype A] → [DecidableEq A] → Matrix A A ℤ → Prop :=
+fun {A} [Fintype A] [DecidableEq A] M =>
+  Irreducible (M.map ⇑(Int.castRingHom ℚ)).charpoly ∧
+    ∃ β,
+      1 < β ∧
+        (M.map ⇑(Int.castRingHom ℂ)).charpoly.IsRoot ↑β ∧
+          ∀ (z : ℂ), (M.map ⇑(Int.castRingHom ℂ)).charpoly.IsRoot z → z = ↑β ∨ ‖z‖ < 1
+def Price.PureSystem.{u_1} : {X : Type u_1} → [MeasurableSpace X] → (X → X) → Prop :=
+fun {X} [MeasurableSpace X] T =>
+  ∃ μ,
+    MeasureTheory.IsProbabilityMeasure μ ∧
+      Price.DiscreteSpectrum T μ ∧
+        ∀ (η : MeasureTheory.Measure X),
+          MeasureTheory.IsProbabilityMeasure η → MeasureTheory.MeasurePreserving T η η → η = μ
+def Price.DiscreteSpectrum.{u_1} : {X : Type u_1} →
+  [inst : MeasurableSpace X] → (X → X) → MeasureTheory.Measure X → Prop :=
+fun {X} [MeasurableSpace X] T μ =>
+  MeasureTheory.IsFiniteMeasure μ ∧
+    ∃ (hT : MeasureTheory.MeasurePreserving T μ μ),
+      (Submodule.span ℂ {v | ∃ c, (MeasureTheory.Lp.compMeasurePreservingₗᵢ ℂ T hT) v = c • v}).topologicalClosure = ⊤
+'CommonMatrix.pureDiscreteConjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonMatrix.PisotFamily.torus_realizations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonMatrix.FrequencyData.prism_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonMatrix.PisotFamily.frequencyData' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonMatrix.IrreduciblePisot.pow_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonMatrix.PisotFamily.uniform_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonMatrix.mass_le_of_recurrent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CommonMatrix.upperSemicontinuous_measureReal_of_compact_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Price.Directive.PRIC.degree_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]

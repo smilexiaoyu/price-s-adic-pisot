@@ -1,0 +1,1783 @@
+{
+  "lean": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "source_sha256": {
+    "Price/Directive.lean": "277aa1e416683bc67a20d0ccc913fc0736b448d5537e460c07f5b40fbfc0d667",
+    "CommonMatrix/Family.lean": "1a4aa84083a2113bbb4d06a4aafa22c08f29249c3a5967fa373287066bbdc723",
+    "Price/Heights.lean": "9bd7bdeb8359c3c1842a850d4b6f85439bd258ad54896f56d00b16d4aaa16839",
+    "Price/Cycles.lean": "523d92acb5774ed43f34e957905f18b72b05ef6e45ebcb54534663fd87aba503",
+    "Price/Moments.lean": "df8df64f4bbc60bacde3cfe6d9b46ca0124206a09aa1c030e8755f14d563c946",
+    "Price/Slab.lean": "e551d73a34003c5acdf8d5dbfa96bc490f91c604276dab7908801aa1a10636b3",
+    "Price/Inflation.lean": "b24c621c14ae8d2d86def03f59a160c7b502e744fd769a4b1e5ee040a51b0196",
+    "Price/Previous.lean": "8a87b1f7fa0236332e85a1baf26d0ef02fd1f1a30b4335bfdb09aed46a180d81",
+    "Price/SlowSpace.lean": "84f50de7e9a13841e452149baa7cca9bcd1f62dd5f6ce448be17a5115a25c170",
+    "Price/Growth.lean": "6f265ed38379952124b168edf4262157464f1abbb1ca4512ad036520d05c5d45",
+    "Price/Shift.lean": "47f781c79dafdd53518139c6f45374c55c60e9bf4dec052fbc53e003614e8318",
+    "Price/Factors.lean": "bf913ebc37485b5f0e049227c9d14885e649c863e88898d3cb6a34022ed737c3",
+    "Price/Minimal.lean": "f70e39efd123bf18c0bb92a76ef8f49d028abdd72acbadc290399e1f93630be2",
+    "Price/Balance.lean": "c17dead38d2447e9508997b8b0847cd5919a69fd6513464136bbaa3217a66718",
+    "Price/Frequency.lean": "0868bf07ad4a50081780e25d216e5645b8bfebc9c9e7bdddf806ca4b902543d3",
+    "Price/Lift.lean": "028d8e934e81d13d26851cce55abb8ec52a661d2cf467d4cfea0fce9ee7d8638",
+    "Price/Tiles.lean": "30cab48551740777f74e4d599bb7a8e779720a346c20b6bcea500a17afbd204e",
+    "Price/CodeHaar.lean": "db213e70789c7fa6a1a6ab182b08b274ef5060e045342cfcffcb6c8937281af9",
+    "Price/CodeCore.lean": "6f20c5e186b699b832e68529529946c9b7f2cff2e2212818c3d9963f2f5f1096",
+    "Price/Spectrum.lean": "a80a5a9c4131dcf0c2c12881914eb4058689f0b5afd6659d68c0d90ed1632d92",
+    "Price/Phase.lean": "a755b669bf4a15b3d0f127023d94bf1df2e79bee8d2315824b32f55f47051d4b",
+    "Price/CodeExtension.lean": "01cefbfe609f31e96d783a24c86ef70700b4b6ac33742eed3b03f95a272ad516",
+    "Price/CodeSpectrum.lean": "d427eee7578598def5f42faa263529d4c48f639b1523f1404f51ce83edfcd6ee",
+    "Price/Coding.lean": "df5ddc51759c6976398c39cf8629dad33a55b14dfd286ce529e0439c0f08cd80",
+    "Price/Realization.lean": "6fe8bd369f42820399ae26b58c3aaf9894fa919efdaec88f640263ee1d4a37ac",
+    "Price/Independent.lean": "b85ad9875b34837ae7f5c0676028bd154f163e38b29edfc585f94f77389b7232",
+    "Price/Kronecker.lean": "336e5c72c8ada92edfd6e221eaea3fe303fdb9ae8c961d4658fa631328a63489",
+    "Price/Dense.lean": "2f2efca08c92957072e05d3587270911f601afcbe08bbf87dc9f2284846f8e83",
+    "Price/Mass.lean": "12a8dca195642ea76315a71ea376290c031695140dbbb39a69843c1452489a37",
+    "Price/Cube.lean": "697933b78b3959fa6488f01451cbdba565bbce14b565b8ba1728adbca77858be",
+    "Price/Occurrence.lean": "f8a15966968bec95fd8a3a012fb431cd75938ebe42f8f55c0e1bffdff1cc5021",
+    "Price/Uniform.lean": "4b84c68535a0defa569e0190b4c511f824038318d201bdefbe99d71e4eda3296",
+    "Price/Followers.lean": "66fc415744c42a089445fe686b5994ab64b894c4c1234868990fb5d8bdcb845d",
+    "Price/Contraction.lean": "4b665e9151648d690240c4142ebaaec51837a534247239b4a856bf4fd36614ba",
+    "Price/Columns.lean": "d88379fa83368b7e0afb1a760e23dc7a56315c7522e5a1dd57e605064eb759e0",
+    "Price/Returns.lean": "6a18eeb028a0d69cedb443d26c658868de3450d9abcfac77b8436f4ba4c8f2fc",
+    "Price/Aligned.lean": "1c2c6a4d9274a9583bb01b8329a1d7799bfb224ee847efc92e5eba070a5eb7a9",
+    "Price/Offsets.lean": "594490ca8b7794f39e2a8c52d61d7b9d0807394ad995866e2bd7c7eaa0ac3cfb",
+    "Price/TileReturn.lean": "89281a76a34a01dc9df3375f4a5f591f2445bdd6b57eedaefd41df6bd8eca412",
+    "Price/Prism.lean": "360445670c982c1472b96fc30bc101de883f377593e03efa5d61e152314bff36",
+    "Price/Rigidity.lean": "b09b70c48cce084aa0d7d38b3aee63ea5f25a79eb72ce31108faf7120bb722eb",
+    "Price/Outer.lean": "9041d281a0d5b9498b03727b4a923f6a16a67296347d5e16579b8c5a826b76d9",
+    "Price/Continuity.lean": "35801fda4bf8d163a537216f091feda76f069b8b6a02b674bb26d0af7b7ddac8",
+    "Price/Volume.lean": "bd1006018f81fdb87468af4c15d32fe74133f233768ebf28bc5177d4f7f45833",
+    "Price/Degree.lean": "201818128d1b2fa63a0910e7026602b7f2c3861dc61adfc9d6f38dac56e5bc5b",
+    "Price/Nested.lean": "328ccb57fb5bc6a2eb1b0ce291baa503d39817944a29a669d0a5a782d0802925",
+    "Price/Selection.lean": "d196b132552e298d002513bee05be58db66eb8b6475a587fc9c3ace7fb06c053",
+    "Price/Disjoint.lean": "bc4df21a8f4dfabf3049d6c74d0a361fa4fccfcc4427bf2d391824ff44df17d3",
+    "Price/Bound.lean": "38f0336af046bfb20ffcff355a146fc903e2920ab566175931003a45215fe725",
+    "Price/Limits.lean": "948cb26bedda3d36451d9e4ff6ab0e1b5674ec9be6c11d4ceca50336e66935b1",
+    "Price/LimitSystem.lean": "c0462898aa4da540495e0df0d3958533acb4f85d4c5a69b0855c067286136db3",
+    "Price/Slanted.lean": "38478959029e3c954f8308fb840cfaf828dfd5ebcf732fdb08d10a5502f477fb",
+    "Price/Packing.lean": "51ceef97720a8da030c6b426989de83c0811650a490389b160ec4394f11ba398",
+    "Price/Crossing.lean": "d470f889075016936707ff202fc8082ec06b88212a4d334c776a5b37f6250fe6",
+    "Price/FiniteSlabs.lean": "4e711a89d08deb2fb1d95415082095dd75029d72e15b8a4c128392d83d1cb30a",
+    "Price/Obstruction.lean": "b84db59294dc23b475196cf397527da56e4f3867c5c2b56f68a5471bf8c5e924",
+    "Price/Ends.lean": "e61e547bde43e6574ae99f35df0f9281db59032ff165278758a218d8e36eb09e",
+    "Price/Edges.lean": "af229dfe702c0474ebd36993d990551ef72e51474903d2ee271b2d982900ab62",
+    "Price/Gap.lean": "d4f248b1ab24bd0df297b1cce210b40e4dc1ca2e4c407b0f5ba8374c23e2b605",
+    "Price/Swap.lean": "effd73c952d38d1ae596ac28d2e3c0c256d450979e4686e7f24d4573968ed4a8",
+    "Price/Square.lean": "0939ff10af6bc5be6756370f0b0e1706ffcc85df0290c6a2a5ffc04241728910",
+    "Price/Concrete.lean": "28dbf83a5eaac49730c8a5ae5879511eacb159ccd824c4183885d2c05c07049b",
+    "Price/Frame.lean": "05ecdcd048b1e1f4643df8beab464e59bc50c49e01d576a1c537965bb269ba1e",
+    "Price/Parents.lean": "8249798e6032e7de70dfbae4a7543552609f66eef5b2ae5df2f39d315bced6f5",
+    "Price/Strip.lean": "e5e2a22528e93b30d11c81ea898f6318789a8ac2267166870d56bc9213638043",
+    "Price/FirstOrder.lean": "68c635de5d15d10e1fb97a99f855b16e3b7859880d97a5eb668711a224a66a80",
+    "Price/Flux.lean": "e721657e629dd503de3a5e802869b65a0b4110c6302ac7ebad94266bba5e1931",
+    "Price/Transverse.lean": "5849c40f6ac7998f5773678179faa1cc485485bfec043f5ec484ea21cade0390",
+    "Price/Approximate.lean": "9fea5818481591256ecf3365986a26d530e42dd3320a47f66fbaaabcb3a13625",
+    "Price/FixedLoss.lean": "7b189d75f5f85f47003e9c4720c81f53cf790cd431e6072e183420acc7228de6",
+    "Price/Drawing.lean": "49f334eb416fa73f9184c7897076c761a882417c8762e2492295c5ef4d9969a3",
+    "Price/Separate.lean": "83cf2666010402e3480fb2e33893bba457dc92edb7c5297647cb0e6f099b4816",
+    "Price/Compare.lean": "145f7f2c5cd7103896fb7e1ac6032f1ab5b0352b4ecc4d5e09e32d6a7149bb23",
+    "Price/Match.lean": "9eb9935c031995b240f5b5acda50531d0b4924ce983ad841b52c46171018feef",
+    "Price/Records.lean": "32e5b41fe3a0ff44b297692d10e4cc739fc96bb3bb7b158e3e9e955491e90a85",
+    "Price/Book.lean": "549bf411e6993aff7b8ab2c96be22648c6b887a0b9e963c0c3a5ab79fa843a2e",
+    "Price/Paint.lean": "6177c2a2421c97232fecea2e2b66cc14e3452088a7a1c7ade08156b35f622f79",
+    "Price/Rich.lean": "ed18efed7cb10851b3098be6719f51da4bb60a2d1a5448b3ab7b9affbfb78605",
+    "Price/Join.lean": "9b6bcb049b6379f947eafa53b6715b46234525e15fcbfc2755594a29f78d3175",
+    "Price/Variation.lean": "e999fba2cbf822f45319decc7169a97ccb2aaf4726f188fc4c8b16808756e3c8",
+    "Price/Windows.lean": "6d03c21f8127079be85c19c2b9d3225bbec34bde21917dec6123f4ce229db076",
+    "Price/Small.lean": "7fe9c24a0bb5e2855180854b86fb82525da7610b5ea0df08936eb5a922023d34",
+    "Price/Criterion.lean": "1ab9ec3825e1ca4799b4e1d18def17e534c8ddaaf2a6e5824de0dbe894d54fd4",
+    "Price/Conclusion.lean": "7ee556402a84264688bb1df6026b6bf55fe468cbe77f8c7470bd25835b578088",
+    "Price/OneSide.lean": "2a879ce183a2047ca48c4396693ef55c10427359872e920f1f9356992a238c2b",
+    "CommonMatrix/Target.lean": "f01aee66bc2eb9e577e01edf3d917ca48b2d4dc1d509c25efb2cb9fbf5d21229",
+    "CommonMatrix/PowerIrreducibility.lean": "7cd3602c842ed5d9b0123159908206eae3523fbb4267e0e7e65a9a257f22d39f",
+    "CommonMatrix/Symbolic.lean": "1157e667a114b6760efd0f96e7a77821483d426af6e8d1374b80e471c47591ab",
+    "CommonMatrix/PisotContraction.lean": "519daa84091b68b33ed2a27afe04b59ab4cf4914a72b2d54fd1246e23156a031",
+    "CommonMatrix/Compactness.lean": "4d0f8d5dbe5838d6828d4efa8b1b099ec37e9914a1b2801017b0610f011d334d",
+    "CommonMatrix/Recurrence.lean": "3544db8412027167d14b109c319bbe77324b34b7c6cca0247f4b9102055b2d3a",
+    "Price/Statement.lean": "4f9d85fc5b5c515dbd642a6a9db3a619a4849d6727a6e909fb52648d33ca8364",
+    "Price/Chart.lean": "d1fc008b51a86534295aa488e9d1fb6073d05a1968016f2bfcfb52cc59a2dded",
+    "Price/Tiling.lean": "90e0e3c0c44bf3dcfd63e827c4227a9a744dba59b275ba3dcd18fcf5a475826f",
+    "Price/Main.lean": "7282d0d0e9a15c588de534e5ea453ed77b5845c1211a1b815a95a5c3c77366c6",
+    "CommonMatrix/RecurrentPrice.lean": "2a2436583244f891ea6085d803faac7f1165d65936599277a7a5412df515bb3c",
+    "CommonMatrix/UniformBalance.lean": "19e5afee168553af8b1e8c242abae8f01eebbb132f307ee512a1032968ab87fd",
+    "CommonMatrix/FrequencyData.lean": "c7ca9f3c558e5758848dfc8417fcafa9a4c25bd314a1d919895c09b0e35ccf63",
+    "CommonMatrix/SymbolicOrigin.lean": "39e418540c1387423424fc0392a67dcd0dba243f1947493980ae25b20a3c9ec9",
+    "CommonMatrix/PrefixCoding.lean": "7ddae218ea7c15a324f257c05dcd9367601dd57cadbc29ab9e06bf5f80978a16",
+    "CommonMatrix/VolumeCompactness.lean": "2a43251b8520cd3b7ada41f4d9faedbbd0176e05c2b56a511e1e449c351e23a3",
+    "CommonMatrix/PrismGraph.lean": "c5430bb8850bd3e430f0b11786babe512755d96e01c1a6fd5d7d8a3209c96754",
+    "CommonMatrix/PrismComparison.lean": "86babbdbdc4244112c5b633dfa92c1e88e4db839069580705c636e0ebbc3e005",
+    "CommonMatrix/ActualPrisms.lean": "265a494de733698c650deb967ea8199c6ccaebceee4a64d3762e86563dc14bbc",
+    "CommonMatrix/PrismVolume.lean": "b1789022628a2317f3bb52a958466a04cd76d21ae9362be5a117e96d315a20db",
+    "CommonMatrix/MassTransfer.lean": "2fca0868f1768e59099f16deaab9971382e598422749a5847866b8a516744177",
+    "CommonMatrix/Complete.lean": "202caf184ae4db4fea8eea708cde63d3103dd3f4c72b2a6521ce7fe58b91ff1b",
+    "CommonMatrix.lean": "7d937754355d211d98717d1166a8e086026fa8f740c90699390c891878ff5fe5",
+    "Price/Unique.lean": "3634c590cb7529c507172725985ca9bb61c39ec0cfc70eca5ca25dcceaa40992",
+    "Price.lean": "7cd8f81517557cbc0405bd8412aa9fd788411b1c263c684144cd6b9b92e32a75"
+  },
+  "dependency_directories": [
+    "/Users/apple/PRICE-Full-20261211-zlixQ5/deps/.lake/build/lib/lean",
+    "/Users/apple/PRICE-Full-20261211-zlixQ5/deps/.lake/packages/plausible/.lake/build/lib/lean",
+    "/Users/apple/PRICE-Full-20261211-zlixQ5/deps/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "/Users/apple/PRICE-Full-20261211-zlixQ5/deps/.lake/packages/batteries/.lake/build/lib/lean",
+    "/Users/apple/PRICE-Full-20261211-zlixQ5/deps/.lake/packages/aesop/.lake/build/lib/lean",
+    "/Users/apple/PRICE-Full-20261211-zlixQ5/deps/.lake/packages/importGraph/.lake/build/lib/lean",
+    "/Users/apple/PRICE-Full-20261211-zlixQ5/deps/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "/Users/apple/PRICE-Full-20261211-zlixQ5/deps/.lake/packages/Qq/.lake/build/lib/lean"
+  ],
+  "module_order": [
+    "Price.Directive",
+    "CommonMatrix.Family",
+    "Price.Heights",
+    "Price.Cycles",
+    "Price.Moments",
+    "Price.Slab",
+    "Price.Inflation",
+    "Price.Previous",
+    "Price.SlowSpace",
+    "Price.Growth",
+    "Price.Shift",
+    "Price.Factors",
+    "Price.Minimal",
+    "Price.Balance",
+    "Price.Frequency",
+    "Price.Lift",
+    "Price.Tiles",
+    "Price.CodeHaar",
+    "Price.CodeCore",
+    "Price.Spectrum",
+    "Price.Phase",
+    "Price.CodeExtension",
+    "Price.CodeSpectrum",
+    "Price.Coding",
+    "Price.Realization",
+    "Price.Independent",
+    "Price.Kronecker",
+    "Price.Dense",
+    "Price.Mass",
+    "Price.Cube",
+    "Price.Occurrence",
+    "Price.Uniform",
+    "Price.Followers",
+    "Price.Contraction",
+    "Price.Columns",
+    "Price.Returns",
+    "Price.Aligned",
+    "Price.Offsets",
+    "Price.TileReturn",
+    "Price.Prism",
+    "Price.Rigidity",
+    "Price.Outer",
+    "Price.Continuity",
+    "Price.Volume",
+    "Price.Degree",
+    "Price.Nested",
+    "Price.Selection",
+    "Price.Disjoint",
+    "Price.Bound",
+    "Price.Limits",
+    "Price.LimitSystem",
+    "Price.Slanted",
+    "Price.Packing",
+    "Price.Crossing",
+    "Price.FiniteSlabs",
+    "Price.Obstruction",
+    "Price.Ends",
+    "Price.Edges",
+    "Price.Gap",
+    "Price.Swap",
+    "Price.Square",
+    "Price.Concrete",
+    "Price.Frame",
+    "Price.Parents",
+    "Price.Strip",
+    "Price.FirstOrder",
+    "Price.Flux",
+    "Price.Transverse",
+    "Price.Approximate",
+    "Price.FixedLoss",
+    "Price.Drawing",
+    "Price.Separate",
+    "Price.Compare",
+    "Price.Match",
+    "Price.Records",
+    "Price.Book",
+    "Price.Paint",
+    "Price.Rich",
+    "Price.Join",
+    "Price.Variation",
+    "Price.Windows",
+    "Price.Small",
+    "Price.Criterion",
+    "Price.Conclusion",
+    "Price.OneSide",
+    "CommonMatrix.Target",
+    "CommonMatrix.PowerIrreducibility",
+    "CommonMatrix.Symbolic",
+    "CommonMatrix.PisotContraction",
+    "CommonMatrix.Compactness",
+    "CommonMatrix.Recurrence",
+    "Price.Statement",
+    "Price.Chart",
+    "Price.Tiling",
+    "Price.Main",
+    "CommonMatrix.RecurrentPrice",
+    "CommonMatrix.UniformBalance",
+    "CommonMatrix.FrequencyData",
+    "CommonMatrix.SymbolicOrigin",
+    "CommonMatrix.PrefixCoding",
+    "CommonMatrix.VolumeCompactness",
+    "CommonMatrix.PrismGraph",
+    "CommonMatrix.PrismComparison",
+    "CommonMatrix.ActualPrisms",
+    "CommonMatrix.PrismVolume",
+    "CommonMatrix.MassTransfer",
+    "CommonMatrix.Complete",
+    "CommonMatrix",
+    "Price.Unique",
+    "Price"
+  ],
+  "modules": [
+    {
+      "module": "Price.Directive",
+      "exit_code": 0,
+      "seconds": 5.724,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Directive.olean",
+        "Price/Directive.lean"
+      ],
+      "olean_sha256": "5e0e443b477239d518144647737ab6b1a5b0db6780d1fbb7eb841b8a7056b5b7"
+    },
+    {
+      "module": "CommonMatrix.Family",
+      "exit_code": 0,
+      "seconds": 4.138,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/Family.olean",
+        "CommonMatrix/Family.lean"
+      ],
+      "olean_sha256": "24f6f05f5ad0b75290715a0d67ee8955d1d89be6e3123fab6771472b4326a8bd"
+    },
+    {
+      "module": "Price.Heights",
+      "exit_code": 0,
+      "seconds": 6.144,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Heights.olean",
+        "Price/Heights.lean"
+      ],
+      "olean_sha256": "150f44e2b52d0cd07b02b0417745594ab9b4314639a227bb03601306428b759f"
+    },
+    {
+      "module": "Price.Cycles",
+      "exit_code": 0,
+      "seconds": 4.51,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Cycles.olean",
+        "Price/Cycles.lean"
+      ],
+      "olean_sha256": "f51bfe3d1ba8c251b75beb5a3f8f0f3aab743f5e3b359ea9e045a77e47a1cbd2"
+    },
+    {
+      "module": "Price.Moments",
+      "exit_code": 0,
+      "seconds": 5.733,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Moments.olean",
+        "Price/Moments.lean"
+      ],
+      "olean_sha256": "9f94d058f6d861a1c29c394ad8ab1c580c3820a054696c0038baa2874afc8e64"
+    },
+    {
+      "module": "Price.Slab",
+      "exit_code": 0,
+      "seconds": 6.481,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Slab.olean",
+        "Price/Slab.lean"
+      ],
+      "olean_sha256": "046f1b751b2f87f6aa7338f6d71287f435f362af89e0768503bf565ef7f0e071"
+    },
+    {
+      "module": "Price.Inflation",
+      "exit_code": 0,
+      "seconds": 8.441,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Inflation.olean",
+        "Price/Inflation.lean"
+      ],
+      "olean_sha256": "334dda10b47b5f790112185df7c870521931d03c55a1a905f0700eec9c5722de"
+    },
+    {
+      "module": "Price.Previous",
+      "exit_code": 0,
+      "seconds": 6.893,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Previous.olean",
+        "Price/Previous.lean"
+      ],
+      "olean_sha256": "52978d867f92b5cb152fbb7c613e368fadd9fd02dcae613eb79a66c3b57f5d37"
+    },
+    {
+      "module": "Price.SlowSpace",
+      "exit_code": 0,
+      "seconds": 6.683,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/SlowSpace.olean",
+        "Price/SlowSpace.lean"
+      ],
+      "olean_sha256": "caf20d49453c0c6e401e79c7e95e1294e41f186e6c29e91a7d244d5aaf833bec"
+    },
+    {
+      "module": "Price.Growth",
+      "exit_code": 0,
+      "seconds": 6.436,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Growth.olean",
+        "Price/Growth.lean"
+      ],
+      "olean_sha256": "c9ca91ec3f24836df061ea34bafc6b1a691d6d9b0155dc8433f8316094d2b429"
+    },
+    {
+      "module": "Price.Shift",
+      "exit_code": 0,
+      "seconds": 6.628,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Shift.olean",
+        "Price/Shift.lean"
+      ],
+      "olean_sha256": "9595c235ea4d3adab04ca88a038f5341207d3cd5a586a2d5e6b784bf9b90bb48"
+    },
+    {
+      "module": "Price.Factors",
+      "exit_code": 0,
+      "seconds": 5.649,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Factors.olean",
+        "Price/Factors.lean"
+      ],
+      "olean_sha256": "20378a2a2801a3b70b6ee7453f724088e988d54a2e6045ef0bab6491dca90118"
+    },
+    {
+      "module": "Price.Minimal",
+      "exit_code": 0,
+      "seconds": 6.0,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Minimal.olean",
+        "Price/Minimal.lean"
+      ],
+      "olean_sha256": "54266f9ee431872e0eeac237f407ac45eeec857e1ee9adef3a981012ace4dc0b"
+    },
+    {
+      "module": "Price.Balance",
+      "exit_code": 0,
+      "seconds": 7.851,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Balance.olean",
+        "Price/Balance.lean"
+      ],
+      "olean_sha256": "de4800b4f11652b48222d15ca6f7ea67c52f8228997bbe1b30ace58688732d15"
+    },
+    {
+      "module": "Price.Frequency",
+      "exit_code": 0,
+      "seconds": 6.738,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Frequency.olean",
+        "Price/Frequency.lean"
+      ],
+      "olean_sha256": "792d4c59d5a5b51d8fe16f734d1768361336a2d6020508398f388afdff6a5a97"
+    },
+    {
+      "module": "Price.Lift",
+      "exit_code": 0,
+      "seconds": 6.843,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Lift.olean",
+        "Price/Lift.lean"
+      ],
+      "olean_sha256": "2c873c0f5e8db27d5a2b996f0ae70c14a1c7596969d45424b4c7e610c310cd92"
+    },
+    {
+      "module": "Price.Tiles",
+      "exit_code": 0,
+      "seconds": 6.808,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Tiles.olean",
+        "Price/Tiles.lean"
+      ],
+      "olean_sha256": "f5afa9438d56ec48b09149756d857fe559903cc0fb519c90e003ace514f3bbb2"
+    },
+    {
+      "module": "Price.CodeHaar",
+      "exit_code": 0,
+      "seconds": 6.544,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/CodeHaar.olean",
+        "Price/CodeHaar.lean"
+      ],
+      "olean_sha256": "070ebb3fe1039682889cecd397c77b6cb10e9cc63fd8e8b646565dc084e50fc6"
+    },
+    {
+      "module": "Price.CodeCore",
+      "exit_code": 0,
+      "seconds": 9.306,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/CodeCore.olean",
+        "Price/CodeCore.lean"
+      ],
+      "olean_sha256": "3a12fe80bf9f8ff81ad4aaec102b1928cbaea4493cff2af3eaa1626206439cb0"
+    },
+    {
+      "module": "Price.Spectrum",
+      "exit_code": 0,
+      "seconds": 10.569,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Spectrum.olean",
+        "Price/Spectrum.lean"
+      ],
+      "olean_sha256": "31dabcde0eb86844d8ec63cf37e53861704590e44e1d720b5b629a68f942ba44"
+    },
+    {
+      "module": "Price.Phase",
+      "exit_code": 0,
+      "seconds": 7.753,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Phase.olean",
+        "Price/Phase.lean"
+      ],
+      "olean_sha256": "4a9a7654794caf3b25165b313e4fa6daf08d29320200356426a78495c822dad9"
+    },
+    {
+      "module": "Price.CodeExtension",
+      "exit_code": 0,
+      "seconds": 6.979,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/CodeExtension.olean",
+        "Price/CodeExtension.lean"
+      ],
+      "olean_sha256": "71060f39efc8bb3f4d2ecfb08e237193dc4094ca0aaa85f113063a1c23c9fedb"
+    },
+    {
+      "module": "Price.CodeSpectrum",
+      "exit_code": 0,
+      "seconds": 9.172,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/CodeSpectrum.olean",
+        "Price/CodeSpectrum.lean"
+      ],
+      "olean_sha256": "9c22d951ff4445efd9677877035dfd804dbc11b9d1b5e09bd0c30127f8ae5deb"
+    },
+    {
+      "module": "Price.Coding",
+      "exit_code": 0,
+      "seconds": 9.786,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Coding.olean",
+        "Price/Coding.lean"
+      ],
+      "olean_sha256": "9da5860ee1453988bf15ab2d059e6714b1dcf929c11db763799465a35437e747"
+    },
+    {
+      "module": "Price.Realization",
+      "exit_code": 0,
+      "seconds": 7.674,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Realization.olean",
+        "Price/Realization.lean"
+      ],
+      "olean_sha256": "0a4cca97cc714c8e223a147d1a770d51df7d33887a0fe6a640ee7270ef01c703"
+    },
+    {
+      "module": "Price.Independent",
+      "exit_code": 0,
+      "seconds": 6.59,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Independent.olean",
+        "Price/Independent.lean"
+      ],
+      "olean_sha256": "8417eb81cd4189ae68e01e73b1c5f245ad457ac5b18a75704220ccca733b7443"
+    },
+    {
+      "module": "Price.Kronecker",
+      "exit_code": 0,
+      "seconds": 8.892,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Kronecker.olean",
+        "Price/Kronecker.lean"
+      ],
+      "olean_sha256": "ca07b9d40a0101913c8dab20e8becc7e56322bd6b60fe5ebad42d2e7cea175ec"
+    },
+    {
+      "module": "Price.Dense",
+      "exit_code": 0,
+      "seconds": 7.046,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Dense.olean",
+        "Price/Dense.lean"
+      ],
+      "olean_sha256": "193daccd6610c4b95591fef9de9ca8f2f33c2695d9b22185b5bd9b4385560992"
+    },
+    {
+      "module": "Price.Mass",
+      "exit_code": 0,
+      "seconds": 7.79,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Mass.olean",
+        "Price/Mass.lean"
+      ],
+      "olean_sha256": "fa4c57700a87f9acacfc813ccb2727c8492e0af1dcd2bc45e9d8c0335e759fd3"
+    },
+    {
+      "module": "Price.Cube",
+      "exit_code": 0,
+      "seconds": 7.978,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Cube.olean",
+        "Price/Cube.lean"
+      ],
+      "olean_sha256": "5298fe6e7d0fbefdc63ba49c80c7b4f85fcb0c26cb2d55fca6bcee3b0045db3d"
+    },
+    {
+      "module": "Price.Occurrence",
+      "exit_code": 0,
+      "seconds": 5.795,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Occurrence.olean",
+        "Price/Occurrence.lean"
+      ],
+      "olean_sha256": "2e2b7eeacf93fd73e2e295f86e78f3955229c5c68d894f16b817a100066ad6be"
+    },
+    {
+      "module": "Price.Uniform",
+      "exit_code": 0,
+      "seconds": 7.385,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Uniform.olean",
+        "Price/Uniform.lean"
+      ],
+      "olean_sha256": "e919459f7d4161d215c70c5b66ad24584a6b973021127e8c8f28bb2ed8cb7a68"
+    },
+    {
+      "module": "Price.Followers",
+      "exit_code": 0,
+      "seconds": 6.856,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Followers.olean",
+        "Price/Followers.lean"
+      ],
+      "olean_sha256": "f6547f3ab8f4c2d45952a15fffa1803ec2a689a068eacfdca92ed3e4984e78ec"
+    },
+    {
+      "module": "Price.Contraction",
+      "exit_code": 0,
+      "seconds": 7.585,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Contraction.olean",
+        "Price/Contraction.lean"
+      ],
+      "olean_sha256": "9758cfefda3d197518395db267b0c31f2935947d0a1fa81fdcec9c91f80b83a9"
+    },
+    {
+      "module": "Price.Columns",
+      "exit_code": 0,
+      "seconds": 6.767,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Columns.olean",
+        "Price/Columns.lean"
+      ],
+      "olean_sha256": "a8a52590f277645a61dcdf5a1e2a17713c6df85a604c236a4843dc566a44b25a"
+    },
+    {
+      "module": "Price.Returns",
+      "exit_code": 0,
+      "seconds": 8.327,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Returns.olean",
+        "Price/Returns.lean"
+      ],
+      "olean_sha256": "f4ac7dad1e78878d11b24fba5e781b22aa016f8114734f2cf3550d2c32b35992"
+    },
+    {
+      "module": "Price.Aligned",
+      "exit_code": 0,
+      "seconds": 8.452,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Aligned.olean",
+        "Price/Aligned.lean"
+      ],
+      "olean_sha256": "e92762e542c29451e75ee8f0dcdf1c849a8a1d72c37f04752418964cc3ff09db"
+    },
+    {
+      "module": "Price.Offsets",
+      "exit_code": 0,
+      "seconds": 6.697,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Offsets.olean",
+        "Price/Offsets.lean"
+      ],
+      "olean_sha256": "983a56e9e5c197e2abfb847f6e997d469e8f198c2295510ac46cf79b4b3c877e"
+    },
+    {
+      "module": "Price.TileReturn",
+      "exit_code": 0,
+      "seconds": 6.375,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/TileReturn.olean",
+        "Price/TileReturn.lean"
+      ],
+      "olean_sha256": "3f4d506dab0d7ed1f4eb805d44b2ac662b5027a9cda1ef30c390a46d13313447"
+    },
+    {
+      "module": "Price.Prism",
+      "exit_code": 0,
+      "seconds": 9.101,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Prism.olean",
+        "Price/Prism.lean"
+      ],
+      "olean_sha256": "430cc428459ce939b00723386a2489dcbbd2753ee8bdda13d91dc8a4ac268fd4"
+    },
+    {
+      "module": "Price.Rigidity",
+      "exit_code": 0,
+      "seconds": 6.895,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Rigidity.olean",
+        "Price/Rigidity.lean"
+      ],
+      "olean_sha256": "496db11443b423aeab103bfae4dc2d0ab1ca5e07dd2d7cb3a150c280500380d5"
+    },
+    {
+      "module": "Price.Outer",
+      "exit_code": 0,
+      "seconds": 7.538,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Outer.olean",
+        "Price/Outer.lean"
+      ],
+      "olean_sha256": "5dd8ed95a44b4598e73182b5aa213ef758f73492216d32e51db63107e74902e3"
+    },
+    {
+      "module": "Price.Continuity",
+      "exit_code": 0,
+      "seconds": 6.899,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Continuity.olean",
+        "Price/Continuity.lean"
+      ],
+      "olean_sha256": "2dffd251b07de98b20276762ef34045abf0044cb9cf9da7263e56b47ec175c03"
+    },
+    {
+      "module": "Price.Volume",
+      "exit_code": 0,
+      "seconds": 6.105,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Volume.olean",
+        "Price/Volume.lean"
+      ],
+      "olean_sha256": "3883e5a04968dafb34373f05bae4f1fc333c3261efd4e7b8c1210f1aaa9f3565"
+    },
+    {
+      "module": "Price.Degree",
+      "exit_code": 0,
+      "seconds": 7.9,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Degree.olean",
+        "Price/Degree.lean"
+      ],
+      "olean_sha256": "a7dbb5d5e7e3f94a7b30e6183ea1c3dc9a78b50f1bde13e0501013f082b1d5e3"
+    },
+    {
+      "module": "Price.Nested",
+      "exit_code": 0,
+      "seconds": 6.3,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Nested.olean",
+        "Price/Nested.lean"
+      ],
+      "olean_sha256": "1382a03c5ad788e64c431bc68c1cffc1248e35e364cfda25b12affac7c59cb1a"
+    },
+    {
+      "module": "Price.Selection",
+      "exit_code": 0,
+      "seconds": 8.156,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Selection.olean",
+        "Price/Selection.lean"
+      ],
+      "olean_sha256": "d53bb29d990c7012e56ac48b335c0367f1948fb1128b0a25ce7895494e3d61f3"
+    },
+    {
+      "module": "Price.Disjoint",
+      "exit_code": 0,
+      "seconds": 6.156,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Disjoint.olean",
+        "Price/Disjoint.lean"
+      ],
+      "olean_sha256": "674285be6ed394ae94c3a02da20a8484181e5b800eeb93393de32004e7ae3978"
+    },
+    {
+      "module": "Price.Bound",
+      "exit_code": 0,
+      "seconds": 5.688,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Bound.olean",
+        "Price/Bound.lean"
+      ],
+      "olean_sha256": "a32f47b5b5488859a8dad543296b06aef3c089938b8acc373333a8d3a9160e4e"
+    },
+    {
+      "module": "Price.Limits",
+      "exit_code": 0,
+      "seconds": 7.265,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Limits.olean",
+        "Price/Limits.lean"
+      ],
+      "olean_sha256": "c251139cecac9a57a9fafa0eb387d0445de73d5997e92c1adc7d681e7d1c0525"
+    },
+    {
+      "module": "Price.LimitSystem",
+      "exit_code": 0,
+      "seconds": 7.201,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/LimitSystem.olean",
+        "Price/LimitSystem.lean"
+      ],
+      "olean_sha256": "501c9c97d01a44efdfea683c8c1dac3e84083775d38a524de73f7c0d600e4b45"
+    },
+    {
+      "module": "Price.Slanted",
+      "exit_code": 0,
+      "seconds": 7.905,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Slanted.olean",
+        "Price/Slanted.lean"
+      ],
+      "olean_sha256": "0ab4ba66d78fe4e9d5d6457a810d767a8cd3477cb8065d4da07caafeade614a2"
+    },
+    {
+      "module": "Price.Packing",
+      "exit_code": 0,
+      "seconds": 7.987,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Packing.olean",
+        "Price/Packing.lean"
+      ],
+      "olean_sha256": "868dd1a942791d012a911808333c8c7b729d75102eb3414b8bea90b39d5bd6d9"
+    },
+    {
+      "module": "Price.Crossing",
+      "exit_code": 0,
+      "seconds": 7.483,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Crossing.olean",
+        "Price/Crossing.lean"
+      ],
+      "olean_sha256": "e59fad983c763dd04a8d988872c4699578e7fddb9d9d94c8185d116f5089e846"
+    },
+    {
+      "module": "Price.FiniteSlabs",
+      "exit_code": 0,
+      "seconds": 6.887,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/FiniteSlabs.olean",
+        "Price/FiniteSlabs.lean"
+      ],
+      "olean_sha256": "ab715519390774c528e5a36db4bee9a3296e05beb962338f1ed98184b8a835b4"
+    },
+    {
+      "module": "Price.Obstruction",
+      "exit_code": 0,
+      "seconds": 6.582,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Obstruction.olean",
+        "Price/Obstruction.lean"
+      ],
+      "olean_sha256": "5a227e793a42cf5bef0ecbdeb602038719ca2de68a2a0ba79d0682867f650268"
+    },
+    {
+      "module": "Price.Ends",
+      "exit_code": 0,
+      "seconds": 7.135,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Ends.olean",
+        "Price/Ends.lean"
+      ],
+      "olean_sha256": "c4567b8a8da7e90a7ffd2581ba8fa4a7e2879658b44d021264d8358e068fec6a"
+    },
+    {
+      "module": "Price.Edges",
+      "exit_code": 0,
+      "seconds": 7.29,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Edges.olean",
+        "Price/Edges.lean"
+      ],
+      "olean_sha256": "93333c8752ee00133cce541ca64357d91c636f1c8d648f8d112800d392a348c2"
+    },
+    {
+      "module": "Price.Gap",
+      "exit_code": 0,
+      "seconds": 7.741,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Gap.olean",
+        "Price/Gap.lean"
+      ],
+      "olean_sha256": "486f36e85428874f711b27b1f72219e27c2955f628c414be3900507347089209"
+    },
+    {
+      "module": "Price.Swap",
+      "exit_code": 0,
+      "seconds": 7.448,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Swap.olean",
+        "Price/Swap.lean"
+      ],
+      "olean_sha256": "b698ba96bfcf447496c0d37d9bf997dfb2a4eb5d4c9eaa5e777a86c962ed3f14"
+    },
+    {
+      "module": "Price.Square",
+      "exit_code": 0,
+      "seconds": 7.45,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Square.olean",
+        "Price/Square.lean"
+      ],
+      "olean_sha256": "0a80c1ff36233c959b26c25e94fe2aa4a4d016c3b05702bde6b96af3c96285ce"
+    },
+    {
+      "module": "Price.Concrete",
+      "exit_code": 0,
+      "seconds": 9.411,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Concrete.olean",
+        "Price/Concrete.lean"
+      ],
+      "olean_sha256": "4a0502b208429c95c77a7025c8f9585c306fa32d40ccd789f9a31eae440a1115"
+    },
+    {
+      "module": "Price.Frame",
+      "exit_code": 0,
+      "seconds": 6.897,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Frame.olean",
+        "Price/Frame.lean"
+      ],
+      "olean_sha256": "ace355d7c5cd66c9e347f701d0e0206a55b87411949c40b492fb2e56fc20bb92"
+    },
+    {
+      "module": "Price.Parents",
+      "exit_code": 0,
+      "seconds": 8.444,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Parents.olean",
+        "Price/Parents.lean"
+      ],
+      "olean_sha256": "e3ec9dabe4dbbff459089deba80fee2d15c5eded5878dac9d503b13991da5f15"
+    },
+    {
+      "module": "Price.Strip",
+      "exit_code": 0,
+      "seconds": 8.197,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Strip.olean",
+        "Price/Strip.lean"
+      ],
+      "olean_sha256": "13f5c6977349bd772b0f765c280a3884e4976d04596922cfaa75b9de3a45657c"
+    },
+    {
+      "module": "Price.FirstOrder",
+      "exit_code": 0,
+      "seconds": 8.825,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/FirstOrder.olean",
+        "Price/FirstOrder.lean"
+      ],
+      "olean_sha256": "02d5fec6e3f7db5a4b5dbb73e88dbe6729dc88c9336096c969611002b5c386f8"
+    },
+    {
+      "module": "Price.Flux",
+      "exit_code": 0,
+      "seconds": 9.374,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Flux.olean",
+        "Price/Flux.lean"
+      ],
+      "olean_sha256": "d7aa4da11ff683758ae29792acb88adc9e9b0c556477d3fce749af7033bbf30c"
+    },
+    {
+      "module": "Price.Transverse",
+      "exit_code": 0,
+      "seconds": 6.821,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Transverse.olean",
+        "Price/Transverse.lean"
+      ],
+      "olean_sha256": "bdbc47e8b06e5ad28ca103c596b8d01ba63ebebb0374c3a71970f0054722b370"
+    },
+    {
+      "module": "Price.Approximate",
+      "exit_code": 0,
+      "seconds": 6.699,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Approximate.olean",
+        "Price/Approximate.lean"
+      ],
+      "olean_sha256": "6799e98993d881409969c19c599d943349c21fcc131a1270fc75a9381cc33b2a"
+    },
+    {
+      "module": "Price.FixedLoss",
+      "exit_code": 0,
+      "seconds": 8.395,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/FixedLoss.olean",
+        "Price/FixedLoss.lean"
+      ],
+      "olean_sha256": "c7add94d154b0ed90327c89269c0f3002a54467098d06a7cbf58404137e13a45"
+    },
+    {
+      "module": "Price.Drawing",
+      "exit_code": 0,
+      "seconds": 7.408,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Drawing.olean",
+        "Price/Drawing.lean"
+      ],
+      "olean_sha256": "200099dffd41a7d31430cfb1c95d4282ddaacd29843823949357e98708655c2a"
+    },
+    {
+      "module": "Price.Separate",
+      "exit_code": 0,
+      "seconds": 7.879,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Separate.olean",
+        "Price/Separate.lean"
+      ],
+      "olean_sha256": "c0fac3bc262bc237465dc21a8fb1e6338e037e13e6c79fc9ad8383187197680f"
+    },
+    {
+      "module": "Price.Compare",
+      "exit_code": 0,
+      "seconds": 6.557,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Compare.olean",
+        "Price/Compare.lean"
+      ],
+      "olean_sha256": "99d94d7d4998f102b70c5bca047aca7f78e7854f4e28ca06cbc52ff75c7bf2f9"
+    },
+    {
+      "module": "Price.Match",
+      "exit_code": 0,
+      "seconds": 7.244,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Match.olean",
+        "Price/Match.lean"
+      ],
+      "olean_sha256": "acd66401d205823db90e656125234848eb0f4fb217377e72222366c713fc5797"
+    },
+    {
+      "module": "Price.Records",
+      "exit_code": 0,
+      "seconds": 9.6,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Records.olean",
+        "Price/Records.lean"
+      ],
+      "olean_sha256": "3811aed40e0b97230b0ae38cae86cae152b094c302cb6faa6fc112c0c3bbe487"
+    },
+    {
+      "module": "Price.Book",
+      "exit_code": 0,
+      "seconds": 7.104,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Book.olean",
+        "Price/Book.lean"
+      ],
+      "olean_sha256": "d2cca478cfaf547934357d3eef9a27a17e8c9326c0aa0565ef8ac6a6ec716ccb"
+    },
+    {
+      "module": "Price.Paint",
+      "exit_code": 0,
+      "seconds": 7.411,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Paint.olean",
+        "Price/Paint.lean"
+      ],
+      "olean_sha256": "94a731a4073b2699e8b252b6a26147d6cf1493e7c49e3ee918c71a99b1c8b2cc"
+    },
+    {
+      "module": "Price.Rich",
+      "exit_code": 0,
+      "seconds": 7.816,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Rich.olean",
+        "Price/Rich.lean"
+      ],
+      "olean_sha256": "ff84b4743b3e7b40e00205a5e9c5ef7a11b25d3e8a88d4c24e8784c159b45547"
+    },
+    {
+      "module": "Price.Join",
+      "exit_code": 0,
+      "seconds": 6.752,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Join.olean",
+        "Price/Join.lean"
+      ],
+      "olean_sha256": "f3ba0e1d91fd1610df297ad32c4deb5e634e7d03c81cb53c989779971aca4d99"
+    },
+    {
+      "module": "Price.Variation",
+      "exit_code": 0,
+      "seconds": 7.119,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Variation.olean",
+        "Price/Variation.lean"
+      ],
+      "olean_sha256": "9bc80b5f0cde168f35df42a24eba30ed2140e3ed682fd53026a651241f03f4ec"
+    },
+    {
+      "module": "Price.Windows",
+      "exit_code": 0,
+      "seconds": 8.67,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Windows.olean",
+        "Price/Windows.lean"
+      ],
+      "olean_sha256": "32d2075441dd3dab80f10bfca3f0a355e747db95c136764132b752565f115072"
+    },
+    {
+      "module": "Price.Small",
+      "exit_code": 0,
+      "seconds": 8.265,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Small.olean",
+        "Price/Small.lean"
+      ],
+      "olean_sha256": "7eb6706f626d7ecfb7aa03eecbadd18ce2ee7968a42aea99145be211faf68ce6"
+    },
+    {
+      "module": "Price.Criterion",
+      "exit_code": 0,
+      "seconds": 6.929,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Criterion.olean",
+        "Price/Criterion.lean"
+      ],
+      "olean_sha256": "1b9422c81701eaf5e9d0a8102a23acb2a25342be4243e0f9df52a168653f4473"
+    },
+    {
+      "module": "Price.Conclusion",
+      "exit_code": 0,
+      "seconds": 8.028,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Conclusion.olean",
+        "Price/Conclusion.lean"
+      ],
+      "olean_sha256": "074f19a2fbc33b09faac82bf105efd4eb42618e45d53331848d005fa22f16ae9"
+    },
+    {
+      "module": "Price.OneSide",
+      "exit_code": 0,
+      "seconds": 7.82,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/OneSide.olean",
+        "Price/OneSide.lean"
+      ],
+      "olean_sha256": "4ad2a0da4e77a2d390c601d24bc980c76b9ab448b0a9c8a5e21ba834c87fe4ff"
+    },
+    {
+      "module": "CommonMatrix.Target",
+      "exit_code": 0,
+      "seconds": 6.6,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/Target.olean",
+        "CommonMatrix/Target.lean"
+      ],
+      "olean_sha256": "789a01dc595aa25dd878687a7e02fa0177908b3118e6fe38eb0ed1f501b30c1e"
+    },
+    {
+      "module": "CommonMatrix.PowerIrreducibility",
+      "exit_code": 0,
+      "seconds": 9.638,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/PowerIrreducibility.olean",
+        "CommonMatrix/PowerIrreducibility.lean"
+      ],
+      "olean_sha256": "e8d7d86a11c6ec1967e551fe76962821e1bd3935be826dfd8002832ac134dc4e"
+    },
+    {
+      "module": "CommonMatrix.Symbolic",
+      "exit_code": 0,
+      "seconds": 5.971,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/Symbolic.olean",
+        "CommonMatrix/Symbolic.lean"
+      ],
+      "olean_sha256": "de3887f3ade22f08db8f256b873b86d15e07f4f2fd10d054db921b24231dd039"
+    },
+    {
+      "module": "CommonMatrix.PisotContraction",
+      "exit_code": 0,
+      "seconds": 7.325,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/PisotContraction.olean",
+        "CommonMatrix/PisotContraction.lean"
+      ],
+      "olean_sha256": "c8827dc4f55de99d704d556bf3207d443a7b39811f7372cf2cb158c8b84a1481"
+    },
+    {
+      "module": "CommonMatrix.Compactness",
+      "exit_code": 0,
+      "seconds": 4.627,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/Compactness.olean",
+        "CommonMatrix/Compactness.lean"
+      ],
+      "olean_sha256": "0ed5b09fc4328762609ad695d42ebd3f487ca45d8b054511f86d18cadd25cec3"
+    },
+    {
+      "module": "CommonMatrix.Recurrence",
+      "exit_code": 0,
+      "seconds": 3.603,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/Recurrence.olean",
+        "CommonMatrix/Recurrence.lean"
+      ],
+      "olean_sha256": "5abcabf64e833fef342b6c7d7d412e7d15011d077616c5cbafc1a3b621a9a220"
+    },
+    {
+      "module": "Price.Statement",
+      "exit_code": 0,
+      "seconds": 4.852,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Statement.olean",
+        "Price/Statement.lean"
+      ],
+      "olean_sha256": "f6e5d90f575cebd08135691771b7bd9a83f905e77728b76a3398139a2cb4161c"
+    },
+    {
+      "module": "Price.Chart",
+      "exit_code": 0,
+      "seconds": 7.681,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Chart.olean",
+        "Price/Chart.lean"
+      ],
+      "olean_sha256": "ebabd9c45086871c7a02b51a78931f4b77a204e11f988c93dea54ec9a05eba35"
+    },
+    {
+      "module": "Price.Tiling",
+      "exit_code": 0,
+      "seconds": 8.758,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Tiling.olean",
+        "Price/Tiling.lean"
+      ],
+      "olean_sha256": "c9143b5f7166543346b5ba6611ef4fd917107d9160d683c13f1758fccbef0558"
+    },
+    {
+      "module": "Price.Main",
+      "exit_code": 0,
+      "seconds": 6.916,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Main.olean",
+        "Price/Main.lean"
+      ],
+      "olean_sha256": "ea2a4389682ae71f2e0a9c04e21c049cdd60dbb17c4931373c6d30cd191dfeb4"
+    },
+    {
+      "module": "CommonMatrix.RecurrentPrice",
+      "exit_code": 0,
+      "seconds": 6.986,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/RecurrentPrice.olean",
+        "CommonMatrix/RecurrentPrice.lean"
+      ],
+      "olean_sha256": "b3213b9d7e7fc20c9bf5deb17b8b2cb5134022167130308522870436b5b049be"
+    },
+    {
+      "module": "CommonMatrix.UniformBalance",
+      "exit_code": 0,
+      "seconds": 9.129,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/UniformBalance.olean",
+        "CommonMatrix/UniformBalance.lean"
+      ],
+      "olean_sha256": "54bcbd5206f1a53c639c89a5939e9db7d32cd0be78c350260bc187840e64b3f6"
+    },
+    {
+      "module": "CommonMatrix.FrequencyData",
+      "exit_code": 0,
+      "seconds": 7.362,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/FrequencyData.olean",
+        "CommonMatrix/FrequencyData.lean"
+      ],
+      "olean_sha256": "8dfc6c3a0e11d428b205be3f4095cd7c4e370d991d522b4459988e695e2aced9"
+    },
+    {
+      "module": "CommonMatrix.SymbolicOrigin",
+      "exit_code": 0,
+      "seconds": 7.304,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/SymbolicOrigin.olean",
+        "CommonMatrix/SymbolicOrigin.lean"
+      ],
+      "olean_sha256": "637dc1dd3c41c1db36a1796e7d326268fe32e292fe492f0e32018b19f304aacc"
+    },
+    {
+      "module": "CommonMatrix.PrefixCoding",
+      "exit_code": 0,
+      "seconds": 11.229,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/PrefixCoding.olean",
+        "CommonMatrix/PrefixCoding.lean"
+      ],
+      "olean_sha256": "d5ff70895f731f0bfe44133831acca8b90d54a1a61ced776f3f668c7f05fac97"
+    },
+    {
+      "module": "CommonMatrix.VolumeCompactness",
+      "exit_code": 0,
+      "seconds": 5.868,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/VolumeCompactness.olean",
+        "CommonMatrix/VolumeCompactness.lean"
+      ],
+      "olean_sha256": "6254da5c4f0359c8ccbfe8348cda19e4e41b2ed1ad8593166b79b20f7908f24d"
+    },
+    {
+      "module": "CommonMatrix.PrismGraph",
+      "exit_code": 0,
+      "seconds": 8.166,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/PrismGraph.olean",
+        "CommonMatrix/PrismGraph.lean"
+      ],
+      "olean_sha256": "37777f89bdef4a715d99bccad543951cf39bd96130bdaf92e5773c7cdf53d7ac"
+    },
+    {
+      "module": "CommonMatrix.PrismComparison",
+      "exit_code": 0,
+      "seconds": 8.825,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/PrismComparison.olean",
+        "CommonMatrix/PrismComparison.lean"
+      ],
+      "olean_sha256": "2b1107fac776253a47d50e5d681c052b5d1f74e710ca1ac7a5c59d6a336da3c0"
+    },
+    {
+      "module": "CommonMatrix.ActualPrisms",
+      "exit_code": 0,
+      "seconds": 8.232,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/ActualPrisms.olean",
+        "CommonMatrix/ActualPrisms.lean"
+      ],
+      "olean_sha256": "130b58538bb72dd172cc986e5eb35b7c81b8bec7584adbec59c21c14fd5efa50"
+    },
+    {
+      "module": "CommonMatrix.PrismVolume",
+      "exit_code": 0,
+      "seconds": 8.992,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/PrismVolume.olean",
+        "CommonMatrix/PrismVolume.lean"
+      ],
+      "olean_sha256": "b28f60ad8f8988bd51a39c59975338c8b9b1c4f5e2a8ac75ec8593f599005e61"
+    },
+    {
+      "module": "CommonMatrix.MassTransfer",
+      "exit_code": 0,
+      "seconds": 6.134,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/MassTransfer.olean",
+        "CommonMatrix/MassTransfer.lean"
+      ],
+      "olean_sha256": "a13ea9f573bc7d2909a624186910c096571ead692b98e587dc49c5753a42f49c"
+    },
+    {
+      "module": "CommonMatrix.Complete",
+      "exit_code": 0,
+      "seconds": 8.106,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix/Complete.olean",
+        "CommonMatrix/Complete.lean"
+      ],
+      "olean_sha256": "7b7560ec0ceac4e0673a0a5c36b410c7a56ee6aa628b01ad58fb05dc0b62f9d9"
+    },
+    {
+      "module": "CommonMatrix",
+      "exit_code": 0,
+      "seconds": 7.105,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "CommonMatrix.olean",
+        "CommonMatrix.lean"
+      ],
+      "olean_sha256": "6f78c6a2e4963235c58fda504ad656dc980698da27c9b7f1e68f37307c43cb66"
+    },
+    {
+      "module": "Price.Unique",
+      "exit_code": 0,
+      "seconds": 12.636,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price/Unique.olean",
+        "Price/Unique.lean"
+      ],
+      "olean_sha256": "fba1a531df139a5f8c26c47b1f0b8ee260b17c891e44c44417dd349e165fd962"
+    },
+    {
+      "module": "Price",
+      "exit_code": 0,
+      "seconds": 7.118,
+      "command": [
+        "lean",
+        "-j1",
+        "-DwarningAsError=true",
+        "-o",
+        "Price.olean",
+        "Price.lean"
+      ],
+      "olean_sha256": "849830eaca16bc0d83fbe209a42b02f48578085d1e992d1c510a31fbb5184e66"
+    }
+  ],
+  "axiom_audit_exit_code": 0,
+  "axiom_audit_sha256": "69f73d834e1a6b96b328ae5a92d5eb2334eee8f8d5a3aaf56c03c089435d1206",
+  "status": "all_local_sources_rebuilt_and_audited",
+  "supplementary_phase": "Added unchanged Price.Unique and Price umbrella after main 108-module build."
+}

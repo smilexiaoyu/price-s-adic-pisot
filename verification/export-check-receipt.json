@@ -1,0 +1,21 @@
+{
+  "roots": [
+    "CommonMatrix.pureDiscreteConjecture",
+    "CommonMatrix.PisotFamily.torus_realizations"
+  ],
+  "export_bytes": 396590519,
+  "export_sha256": "e2aeb04e346fbf8607603c83e09bf0df8bf896c362ebda958cb907a85414809a",
+  "sandbox_disabled": true,
+  "source_manifest_sha256": "0cc5a0841050a4878aa252458083d45ad47989d65e1a6152a3942af832a73e0f",
+  "command": [
+    "lake",
+    "check",
+    "--paranoid",
+    "--json",
+    "--from-export=/Users/apple/CommonMatrix-20261211-Independent/verification-fresh/proof.ndjson",
+    "--inadvisably-no-sandbox"
+  ],
+  "exit_code": 0,
+  "seconds_including_export": 929.416,
+  "checker_log_sha256": "39ae3f70d724890f6a5908c89997d92b5338b25b789f9129db512c3566270b7c"
+}

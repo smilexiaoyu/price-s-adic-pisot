@@ -1,0 +1,36 @@
+Supplementary fresh source build: Price.Unique
+Supplementary fresh source build: Price
+All 110 shipped project modules compiled; source hashes match release.
+{
+  "roots": [
+    "CommonMatrix.pureDiscreteConjecture",
+    "CommonMatrix.PisotFamily.torus_realizations"
+  ],
+  "export_bytes": 396590519,
+  "export_sha256": "e2aeb04e346fbf8607603c83e09bf0df8bf896c362ebda958cb907a85414809a",
+  "sandbox_disabled": true,
+  "source_manifest_sha256": "0cc5a0841050a4878aa252458083d45ad47989d65e1a6152a3942af832a73e0f"
+}
+WARNING: Sandbox disabled, this run is not trustworthy.
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 55776 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: accepted 55775 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 55775 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+
+CHECK_EXIT 0
