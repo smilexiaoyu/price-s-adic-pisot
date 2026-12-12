@@ -1,0 +1,5 @@
+{'meta': {'exporter': {'name': 'lean4export', 'version': '3.1.0'}, 'format': {'version': '3.1.0'}, 'lean': {'githash': '611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9', 'version': '4.36.0'}}}
+targets in export ['Twin.Example.all_orders', 'Twin.commuting_pair', 'Twin.finite_family', 'Twin.pair']
+axioms ['Classical.choice', 'Quot.sound', 'propext']
+selected record counts {'inductive': 1049, 'quot': 4, 'def': 11882, 'thm': 48006, 'axiom': 3, 'opaque': 2}
+PASS
