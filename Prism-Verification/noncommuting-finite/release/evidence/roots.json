@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "version": "4.36.0"
+    }
+  },
+  "roots": {
+    "Sadic.uniform": "thm",
+    "Sadic.finite_family": "thm",
+    "Sadic.finite_alphabet": "thm",
+    "Sadic.Example.all_orders": "thm",
+    "Sadic.binary_finite_family": "thm"
+  },
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "selected_record_counts": {
+    "inductive": 1049,
+    "quot": 4,
+    "def": 11908,
+    "thm": 48128,
+    "axiom": 3,
+    "opaque": 2
+  }
+}

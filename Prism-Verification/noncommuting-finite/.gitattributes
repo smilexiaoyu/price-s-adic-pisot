@@ -1,0 +1,25 @@
+# Preserve the exact byte sequences of the reviewed release and verification records.
+release/Higher/Audit.lean whitespace=-blank-at-eof
+release/Higher/Balance.lean whitespace=-blank-at-eof
+release/Higher/Base.lean whitespace=-blank-at-eof
+release/Higher/Frequencies.lean whitespace=-blank-at-eof,-blank-at-eol
+release/Higher/Gaps.lean whitespace=-blank-at-eof
+release/Higher/Language.lean whitespace=-blank-at-eof
+release/Higher/Normalize.lean whitespace=-blank-at-eof
+release/Higher/Periodic.lean whitespace=-blank-at-eof
+release/Higher/Placement.lean whitespace=-blank-at-eof
+release/Higher/Pool.lean whitespace=-blank-at-eof
+release/Higher/Positive.lean whitespace=-blank-at-eof
+release/Higher/Returns.lean whitespace=-blank-at-eof
+release/Higher/Scale.lean whitespace=-blank-at-eof
+release/Higher/Signs.lean whitespace=-blank-at-eof
+release/Higher/Uniform.lean whitespace=-blank-at-eof
+release/Proof-ZH.md whitespace=-blank-at-eof
+release/check.py whitespace=-blank-at-eof
+release/evidence/clean.log whitespace=-blank-at-eol
+release/export_roots.py whitespace=-blank-at-eof
+release/lakefile.toml whitespace=-blank-at-eof
+release/regression/matrices.py whitespace=-blank-at-eof
+release/replay.sh whitespace=-blank-at-eof
+release/validation.py whitespace=-blank-at-eof
+release/verify.py whitespace=-blank-at-eof

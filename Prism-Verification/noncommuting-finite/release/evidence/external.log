@@ -1,0 +1,77 @@
+ 8534925 457940488 sadic.ndjson
+672f0742b2bea4232915e2e50fbbe7c55f614b2ba70b991b0acb9a2dc0b7be4e
+Lean default kernel accepts the solution
+theorem Sadic.finite_alphabet.{u_1 u_2} :
+  forall {A : Type u_1} [inst._@.Higher.Main.1131575866._hygCtx._hyg.3 : Fintype A]
+    [inst._@.Higher.Main.1131575866._hygCtx._hyg.6 : DecidableEq A]
+    [inst._@.Higher.Main.1131575866._hygCtx._hyg.9 : TopologicalSpace A]
+    [inst._@.Higher.Main.1131575866._hygCtx._hyg.12 : DiscreteTopology A]
+    [inst._@.Higher.Main.1131575866._hygCtx._hyg.15 : MeasurableSpace A]
+    [inst._@.Higher.Main.1131575866._hygCtx._hyg.18 : BorelSpace A]
+    (hcard : LE.le (OfNat.ofNat 2) (Fintype.card A)) {J : Type u_2}
+    [inst._@.Higher.Main.1131575866._hygCtx._hyg.28 : Finite J] (F : J → Matrix A A Int),
+  (forall (j : J), Ne (Matrix.det (F j)) (OfNat.ofNat 0)) → (forall (L : Nat),
+  LT.lt (OfNat.ofNat 0) L → (forall (w : Fin L → J) (i j : A),
+    LT.lt (OfNat.ofNat 0) (Sadic.orderedProduct F L w i j)) →
+  (forall (w : Fin L → J) (j : A),
+    LT.lt (Sadic.compoundNorm (Sadic.orderedProduct F L w))
+      (Finset.sum Finset.univ (fun (i : A) => Sadic.orderedProduct F L w i j))) →
+  (forall (σ : Price.Directive.Seq A),
+  (forall (k : Nat), Exists (fun (j : J) => Eq (Price.Directive.incidence (σ k)) (F j))) → Price.PureSystem
+    (DFunLike.coe (Price.Directive.shift σ (OfNat.ofNat 0))))) :=
+  _
+
+theorem Sadic.finite_family.{u_1} :
+  forall {n : Nat} [inst._@.Higher.Main.2808771348._hygCtx._hyg.5 : PaperLib.Pisot.Native.AlphabetSize n]
+    [inst._@.Higher.Main.2808771348._hygCtx._hyg.8 : Nat.AtLeastTwo n] {J : Type u_1}
+    [inst._@.Higher.Main.2808771348._hygCtx._hyg.12 : Finite J] (F : J → Sadic.Mat n),
+  (forall (j : J), Ne (Matrix.det (F j)) (OfNat.ofNat 0)) → (forall (L : Nat),
+  LT.lt (OfNat.ofNat 0) L → (forall (w : Fin L → J) (i j : Fin n),
+    LT.lt (OfNat.ofNat 0) (Sadic.orderedProduct F L w i j)) →
+  (forall (w : Fin L → J) (j : Fin n),
+    LT.lt (Sadic.c2norm (Sadic.orderedProduct F L w))
+      (Finset.sum Finset.univ (fun (i : Fin n) => Sadic.orderedProduct F L w i j))) →
+  (forall (σ : Sadic.Seq n),
+  (forall (k : Nat), Exists (fun (j : J) => Eq (Price.Directive.incidence (σ k)) (F j))) → Price.PureSystem
+    (DFunLike.coe (Price.Directive.shift σ (OfNat.ofNat 0))))) :=
+  _
+
+theorem Sadic.Example.all_orders (σ : Sadic.Seq (OfNat.ofNat 3))
+  (choice :
+    (forall (k : Nat),
+    Or (Eq (Price.Directive.incidence (σ k)) Sadic.Example.M)
+      (Eq (Price.Directive.incidence (σ k)) Sadic.Example.N))) :
+  Price.PureSystem (DFunLike.coe (Price.Directive.shift σ (OfNat.ofNat 0))) :=
+  _
+
+theorem Sadic.binary_finite_family.{u_1} :
+  forall {J : Type u_1} [inst._@.Higher.Examples.2864032105._hygCtx._hyg.3 : Finite J]
+    (F : J → Sadic.Mat (OfNat.ofNat 2)),
+  (forall (b : J) (i j : Fin (OfNat.ofNat 2)), LT.lt (OfNat.ofNat 0) (F b i j)) → (forall (b : J),
+    Ne (Matrix.det (F b)) (OfNat.ofNat 0)) →
+  (forall (b : J) (j : Fin (OfNat.ofNat 2)),
+    LT.lt (abs (Matrix.det (F b))) (Finset.sum Finset.univ (fun (i : Fin (OfNat.ofNat 2)) => F b i j))) →
+  (forall (σ : Sadic.Seq (OfNat.ofNat 2)),
+  (forall (k : Nat), Exists (fun (b : J) => Eq (Price.Directive.incidence (σ k)) (F b))) → Price.PureSystem
+    (DFunLike.coe (Price.Directive.shift σ (OfNat.ofNat 0)))) :=
+  _
+
+theorem Sadic.uniform :
+  forall {d : Nat} [inst._@.Higher.Uniform.4058031289._hygCtx._hyg.5 : PaperLib.Pisot.Native.AlphabetSize d]
+    [inst._@.Higher.Uniform.4058031289._hygCtx._hyg.8 :
+      Nat.AtLeastTwo PaperLib.Pisot.Native.AlphabetSize.card] (K : Nat) (q : Real),
+  LE.le (OfNat.ofNat 0) q → LT.lt q (OfNat.ofNat 1) → Exists
+    (fun (N : Nat) =>
+    forall {σ : Sadic.Seq d} {f : Nat → Sadic.Vec d},
+    Sadic.Bounds σ K q → Sadic.Track σ f → (forall (s : Nat),
+    Exists (fun (p : Nat) => And (LE.le p N) (Sadic.Wins σ K q s p)))) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 63294 declarations with no errors

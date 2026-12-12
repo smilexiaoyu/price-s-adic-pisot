@@ -1,0 +1,18 @@
+{
+  "baseline_commit": "2af66a40fc7cc97a861e57e1d6a082291f8f95ba",
+  "baseline_directory": "Prism-Verification/noncommuting-binary",
+  "repository": "https://github.com/smilexiaoyu/price-s-adic-pisot",
+  "baseline_lean_sources": 280,
+  "baseline_catalog_sha256": "c3dd3158c1eceda4d7d28c49442b7f38a1c76bebf4b03a8956c9a162c6e7438e",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "new_directory": "Higher",
+  "raw_endpoints": [
+    "Sadic.finite_alphabet",
+    "Sadic.finite_family"
+  ],
+  "acceptance_endpoints": [
+    "Sadic.Example.all_orders",
+    "Sadic.binary_finite_family"
+  ]
+}
