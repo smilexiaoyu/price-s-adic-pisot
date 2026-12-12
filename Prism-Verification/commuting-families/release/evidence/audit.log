@@ -1,0 +1,138 @@
+PR #5 sources, lockfile, toolchain, fresh.py and license match
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Checked source scan 261
+Phase one checked 240
+Commute/Products.lean bcc2347b6fd1c96f13fc5ac3c8a29917462095e4cdcd35a37cdb7ccf02e7d567 0
+Commute/Language.lean adfd3fe5b3ef923a7ff89f52d652d3368e0133e9bbd4142aead0d24acb0241b1 0
+Commute/Perron.lean d8dcf22be5934a656fcd3b5e1a5ff606371c63ebd4b2437b418757c22ab74593 0
+Commute/Mixed.lean fac00b783d79ac2d08fd2fd17bba4ebb75a886eb14672bc70b3c163db82fe902 0
+Commute/Rates.lean 271841fceb9d7070952facbf0c6468a0f2c209d95df86fc89400ab3129f5f453 0
+Commute/RatePisot.lean 143bd2c4eecbd6fbdce4436071e78adf41fb420304db74f6801e2ee7b67e50f2 0
+Commute/Block.lean 3287d834a8ea0ab7363fdf63461cccd6376b3a41b5d59baba726bd855a9e3bb1 0
+Commute/Decay.lean 853e0859dbd65892f01c3600d40665dcf134e355067234e655efd696c79910ce 0
+Commute/Balance.lean ba8202788b1b296b56ec1cf3c1ea85c2da8cbd8f73c6f5d71eecd9216209faa2 0
+Commute/Estimate.lean dcef24c28504e38d72304447051965e3364f2ac657f90674477ee036760fe94a 0
+Commute/Frame.lean 37db9d2266d8eaac025be7dbfc30dda3a255cd07e7288672ac28b673ffa0ec06 0
+Commute/Returns.lean 34183c8e733745d39bb4e1d6a2528a608be34ba587c4ca117cc8c64aa8508b90 0
+Commute/Uniform.lean c0edf174e8f694091a1bf18f823dc9511342637d8c0dba3dad6d3c210b8fca34 0
+Commute/Placement.lean de0755ee77fd19269f494d92bf133a775ac5e8780baa123ce95c0fed86e8f600 0
+Commute/Scale.lean 55e84c25a394fa502cf0f35df2e3fa9eea652b2716e9ab001eacdc9b98d9257d 0
+Commute/Gaps.lean ebe0d4eaef7e6998a4f84629ca6998cb66d538e4950a885ce1400e2737bd05af 0
+Commute/Main.lean fe5cf650b2f735ed34675f119534c841ffa5892fea2e89e66feb0cb91632f35f 0
+Commute/Example.lean b4b1746f209f7554ff49eb9f742dbf994b8b06885e9a5dbcc71d9a2e05bfd1d5 0
+Commute/Centralizer.lean 92a2e7894468b953f23e994ff79eefa056a609419f5afc2e0f3add903d8d5950 0
+Commute/Negative.lean 4cda8f8689a98b143f4727027465c7dcf7d1ee1d4085a39751320eb8c449ab2f 0
+Commute/Audit.lean 503d59c75f50b4dc62916328a1511fc2d97f31c5c3f2d16acb5bcd7319cdb639 0
+Twin.commuting_pair.{u_1} {A : Type u_1} [Fintype A] [DecidableEq A] [TopologicalSpace A] [DiscreteTopology A]
+  [MeasurableSpace A] [BorelSpace A] (hn : 2 ≤ Fintype.card A) (M N : Matrix A A ℤ) (hM : ∀ (i j : A), 0 ≤ M i j)
+  (hN : ∀ (i j : A), 0 ≤ N i j) (hp : CommonMatrix.Primitive M) (hp' : CommonMatrix.Primitive N)
+  (hi : CommonMatrix.IrreduciblePisot M) (hi' : CommonMatrix.IrreduciblePisot N) (hc : Commute M N)
+  (σ : Price.Directive.Seq A)
+  (he : ∀ (k : ℕ), Price.Directive.incidence (σ k) = M ∨ Price.Directive.incidence (σ k) = N) :
+  Price.PureSystem ⇑(Price.Directive.shift σ 0)
+Twin.finite_family.{u_1, u_2} {A : Type u_1} {J : Type u_2} [Fintype A] [DecidableEq A] [TopologicalSpace A]
+  [DiscreteTopology A] [MeasurableSpace A] [BorelSpace A] [Fintype J] (hn : 2 ≤ Fintype.card A) (M : J → Matrix A A ℤ)
+  (h : ∀ (t : J) (i j : A), 0 ≤ M t i j) (hp : ∀ (t : J), CommonMatrix.Primitive (M t))
+  (hi : ∀ (t : J), CommonMatrix.IrreduciblePisot (M t)) (hc : ∀ (a b : J), Commute (M a) (M b))
+  (σ : Price.Directive.Seq A) (he : ∀ (k : ℕ), ∃ j, Price.Directive.incidence (σ k) = M j) :
+  Price.PureSystem ⇑(Price.Directive.shift σ 0)
+Twin.pair {n : ℕ} (hn : 2 ≤ n) (M N : Matrix (Fin n) (Fin n) ℤ) (hM : ∀ (i j : Fin n), 0 ≤ M i j)
+  (hN : ∀ (i j : Fin n), 0 ≤ N i j) (hp : CommonMatrix.Primitive M) (hp' : CommonMatrix.Primitive N)
+  (hi : CommonMatrix.IrreduciblePisot M) (hi' : CommonMatrix.IrreduciblePisot N) (hc : Commute M N)
+  (σ : Price.Directive.Seq (Fin n))
+  (he : ∀ (k : ℕ), Price.Directive.incidence (σ k) = M ∨ Price.Directive.incidence (σ k) = N) :
+  Price.PureSystem ⇑(Price.Directive.shift σ 0)
+Twin.uniform_all.{u_2} {J : Type u_2} {n : ℕ} [PaperLib.Pisot.Native.AlphabetSize n]
+  [PaperLib.Pisot.Native.AlphabetSize.card.AtLeastTwo] [Fintype J] (hn : 2 ≤ Fintype.card (Fin n))
+  (M : J → Matrix (Fin n) (Fin n) ℤ) (h : ∀ (t : J) (i j : Fin n), 0 ≤ M t i j)
+  (hp : ∀ (t : J), CommonMatrix.Primitive (M t)) (hi : ∀ (t : J), CommonMatrix.IrreduciblePisot (M t))
+  (hc : ∀ (a b : J), Commute (M a) (M b)) (first : J) :
+  have F := Twin.allRules hn M h hp hi hc first;
+  ∃ d N,
+    ∀ (w : F.Path) (s : ℕ),
+      ∃ p ≤ N,
+        ∀ (i j : PaperLib.Pisot.Native.Letter),
+          ∀ z ∈ d.data.Pool,
+            PaperLib.Pisot.Native.PositiveParentOverlap d.data.ℓ i j z → Nonunit.Hit (Twin.B F w s p) i j z
+Twin.Example.all_orders (s : Price.Directive.Seq (Fin 2))
+  (he :
+    ∀ (k : ℕ), Price.Directive.incidence (s k) = Twin.Example.M ∨ Price.Directive.incidence (s k) = Twin.Example.N) :
+  Price.PureSystem ⇑(Price.Directive.shift s 0)
+Twin.Example.diagonal {n : ℕ} (hn : 2 ≤ n) (A : Matrix (Fin n) (Fin n) ℤ) (hp : CommonMatrix.Primitive A)
+  (hi : CommonMatrix.IrreduciblePisot A) (s : Price.Directive.Seq (Fin n))
+  (he : ∀ (k : ℕ), Price.Directive.incidence (s k) = A) : Price.PureSystem ⇑(Price.Directive.shift s 0)
+Twin.Example.square {n : ℕ} (hn : 2 ≤ n) (A : Matrix (Fin n) (Fin n) ℤ) (h : ∀ (i j : Fin n), 0 ≤ A i j)
+  (hp : CommonMatrix.Primitive A) (hi : CommonMatrix.IrreduciblePisot A) (s : Price.Directive.Seq (Fin n))
+  (he : ∀ (k : ℕ), Price.Directive.incidence (s k) = A ∨ Price.Directive.incidence (s k) = A ^ 2) :
+  Price.PureSystem ⇑(Price.Directive.shift s 0)
+def CommonMatrix.Primitive.{u_1} : {A : Type u_1} → [Fintype A] → [DecidableEq A] → Matrix A A ℤ → Prop :=
+fun {A} [Fintype A] [DecidableEq A] M => ∃ b, 0 < b ∧ ∀ (i j : A), 0 < (M ^ b) i j
+def CommonMatrix.IrreduciblePisot.{u_1} : {A : Type u_1} → [Fintype A] → [DecidableEq A] → Matrix A A ℤ → Prop :=
+fun {A} [Fintype A] [DecidableEq A] M =>
+  Irreducible (M.map ⇑(Int.castRingHom ℚ)).charpoly ∧
+    ∃ β,
+      1 < β ∧
+        (M.map ⇑(Int.castRingHom ℂ)).charpoly.IsRoot ↑β ∧
+          ∀ (z : ℂ), (M.map ⇑(Int.castRingHom ℂ)).charpoly.IsRoot z → z = ↑β ∨ ‖z‖ < 1
+def Price.Directive.language.{u_1} : {A : Type u_1} → Price.Directive.Seq A → ℕ → Set (List A) :=
+fun {A} σ s => {u | ∃ n i, u <:+: Price.Directive.block σ s n i}
+def Price.Directive.space.{u_1} : {A : Type u_1} → Price.Directive.Seq A → ℕ → Set (ℤ → A) :=
+fun {A} σ s => {x | ∀ (z : ℤ) (m : ℕ), Price.Directive.window x z m ∈ Price.Directive.language σ s}
+def Price.Directive.shift.{u_1} : {A : Type u_1} →
+  [inst : TopologicalSpace A] →
+    (σ : Price.Directive.Seq A) → (s : ℕ) → ↑(Price.Directive.space σ s) ≃ₜ ↑(Price.Directive.space σ s) :=
+fun {A} [TopologicalSpace A] σ s =>
+  { toFun := Price.Directive.translate 1, invFun := Price.Directive.translate (-1), left_inv := ⋯, right_inv := ⋯,
+    continuous_toFun := ⋯, continuous_invFun := ⋯ }
+def Price.DiscreteSpectrum.{u_1} : {X : Type u_1} →
+  [inst : MeasurableSpace X] → (X → X) → MeasureTheory.Measure X → Prop :=
+fun {X} [MeasurableSpace X] T μ =>
+  MeasureTheory.IsFiniteMeasure μ ∧
+    ∃ (hT : MeasureTheory.MeasurePreserving T μ μ),
+      (Submodule.span ℂ {v | ∃ c, (MeasureTheory.Lp.compMeasurePreservingₗᵢ ℂ T hT) v = c • v}).topologicalClosure = ⊤
+def Price.PureSystem.{u_1} : {X : Type u_1} → [MeasurableSpace X] → (X → X) → Prop :=
+fun {X} [MeasurableSpace X] T =>
+  ∃ μ,
+    MeasureTheory.IsProbabilityMeasure μ ∧
+      Price.DiscreteSpectrum T μ ∧
+        ∀ (η : MeasureTheory.Measure X),
+          MeasureTheory.IsProbabilityMeasure η → MeasureTheory.MeasurePreserving T η η → η = μ
+'Twin.commuting_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.finite_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.family_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.uniform_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowersMix.centralizer_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowersMix.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.shared_eig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.shared_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Bank.rate_pisot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Bank.primB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Bank.pisotB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Bank.bound_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Bank.uniform_discrepancy_of_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Frame.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Frame.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Frame.pool_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Frame.pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Frame.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Bank.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Frame.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Frame.length_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Frame.placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Frame.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Bank.pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Example.determinants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Example.no_common_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Example.words_do_not_commute' depends on axioms: [propext]
+'Twin.Example.pisot_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Example.all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Example.switching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Example.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Example.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Negative.rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Negative.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Negative.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Negative.not_pisot' depends on axioms: [propext, Classical.choice, Quot.sound]
+AXIOM AUDITS 37 PASS
+COMPLETE 261 local Lean sources

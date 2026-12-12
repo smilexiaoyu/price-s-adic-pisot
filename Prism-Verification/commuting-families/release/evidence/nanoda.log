@@ -1,0 +1,60 @@
+theorem Twin.commuting_pair.{u_1} :
+  forall {A : Type u_1} [inst._@.Commute.Main.2566102803._hygCtx._hyg.4 : Fintype A]
+    [inst._@.Commute.Main.2566102803._hygCtx._hyg.7 : DecidableEq A]
+    [inst._@.Commute.Main.2566102803._hygCtx._hyg.13 : TopologicalSpace A]
+    [inst._@.Commute.Main.2566102803._hygCtx._hyg.16 : DiscreteTopology A]
+    [inst._@.Commute.Main.2566102803._hygCtx._hyg.19 : MeasurableSpace A]
+    [inst._@.Commute.Main.2566102803._hygCtx._hyg.22 : BorelSpace A]
+    (hn : LE.le (OfNat.ofNat 2) (Fintype.card A)) (M N : Matrix A A Int),
+  (forall (i j : A), LE.le (OfNat.ofNat 0) (M i j)) → (forall (i j : A), LE.le (OfNat.ofNat 0) (N i j)) →
+  CommonMatrix.Primitive M → CommonMatrix.Primitive N → CommonMatrix.IrreduciblePisot M →
+  CommonMatrix.IrreduciblePisot N → Commute M N → (forall (σ : Price.Directive.Seq A),
+  (forall (k : Nat),
+    Or (Eq (Price.Directive.incidence (σ k)) M) (Eq (Price.Directive.incidence (σ k)) N)) →
+  Price.PureSystem (DFunLike.coe (Price.Directive.shift σ (OfNat.ofNat 0)))) :=
+  _
+
+theorem Twin.finite_family.{u_1 u_2} :
+  forall {A : Type u_1} {J : Type u_2} [inst._@.Commute.Main.2808771348._hygCtx._hyg.4 : Fintype A]
+    [inst._@.Commute.Main.2808771348._hygCtx._hyg.7 : DecidableEq A]
+    [inst._@.Commute.Main.2808771348._hygCtx._hyg.13 : TopologicalSpace A]
+    [inst._@.Commute.Main.2808771348._hygCtx._hyg.16 : DiscreteTopology A]
+    [inst._@.Commute.Main.2808771348._hygCtx._hyg.19 : MeasurableSpace A]
+    [inst._@.Commute.Main.2808771348._hygCtx._hyg.22 : BorelSpace A]
+    [inst._@.Commute.Main.2808771348._hygCtx._hyg.25 : Fintype J]
+    (hn : LE.le (OfNat.ofNat 2) (Fintype.card A)) (M : J → Matrix A A Int),
+  (forall (t : J) (i j : A), LE.le (OfNat.ofNat 0) (M t i j)) → (forall (t : J),
+    CommonMatrix.Primitive (M t)) →
+  (forall (t : J), CommonMatrix.IrreduciblePisot (M t)) → (forall (a b : J), Commute (M a) (M b)) →
+  (forall (σ : Price.Directive.Seq A),
+  (forall (k : Nat), Exists (fun (j : J) => Eq (Price.Directive.incidence (σ k)) (M j))) → Price.PureSystem
+    (DFunLike.coe (Price.Directive.shift σ (OfNat.ofNat 0)))) :=
+  _
+
+theorem Twin.pair :
+  forall {n : Nat} (hn : LE.le (OfNat.ofNat 2) n) (M N : Matrix (Fin n) (Fin n) Int),
+  (forall (i j : Fin n), LE.le (OfNat.ofNat 0) (M i j)) → (forall (i j : Fin n),
+    LE.le (OfNat.ofNat 0) (N i j)) →
+  CommonMatrix.Primitive M → CommonMatrix.Primitive N → CommonMatrix.IrreduciblePisot M →
+  CommonMatrix.IrreduciblePisot N → Commute M N → (forall (σ : Price.Directive.Seq (Fin n)),
+  (forall (k : Nat),
+    Or (Eq (Price.Directive.incidence (σ k)) M) (Eq (Price.Directive.incidence (σ k)) N)) →
+  Price.PureSystem (DFunLike.coe (Price.Directive.shift σ (OfNat.ofNat 0)))) :=
+  _
+
+theorem Twin.Example.all_orders (s : Price.Directive.Seq (Fin (OfNat.ofNat 2)))
+  (he :
+    (forall (k : Nat),
+    Or (Eq (Price.Directive.incidence (s k)) Twin.Example.M)
+      (Eq (Price.Directive.incidence (s k)) Twin.Example.N))) :
+  Price.PureSystem (DFunLike.coe (Price.Directive.shift s (OfNat.ofNat 0))) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 63146 declarations with no errors

@@ -1,0 +1,12 @@
+det=2,-7; commute=True; substitutions_commute=False; eigenvalues=2+/-sqrt(2),5+/-4sqrt(2)
+R: states=104 edges=[264, 500]
+  min_winning_by_word=[2, 8, 24, 40, 68, 102, 104] depth=6
+  graph-sha256=a8ed069e167a8f34b5cab291691d535d7a690c7dca569e4fab4482571cac5166
+R+sqrt(2): states=116 edges=[292, 554]
+  min_winning_by_word=[2, 8, 24, 48, 68, 112, 116] depth=6
+  graph-sha256=117d4fdc4719ce036f16029c9435bb4b3c313a52978cba1fafadbf8c5d995adc
+2R+sqrt(2): states=216 edges=[552, 1032]
+  min_winning_by_word=[2, 8, 24, 64, 116, 124, 202, 216] depth=7
+  graph-sha256=bbef11dd3022b8d126a4bdde44d3855c98a4b0b27e1088b6f0cb5c62ee9f55f1
+all permutations: rules=8+3575=3583 closed_states=228
+K=M+I: common Perron direction, expanding transverse factor 3-sqrt(2)>1
