@@ -1,0 +1,8 @@
+.lake/
+__pycache__/
+*.olean
+*.ilean
+*.pyc
+*.ndjson
+*.pdf
+*.zip

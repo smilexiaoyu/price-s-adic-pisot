@@ -1,0 +1,55 @@
+ 8448218 454985540 pair.ndjson
+0bf81d9a0db2e1fcbddb08213c156882c817131900a9547be65fd992c2a1b0ed
+Lean default kernel accepts the solution
+theorem Drift.pair (M N : Drift.Mat)
+  (hM : (forall (i j : Fin (OfNat.ofNat 2)), LT.lt (OfNat.ofNat 0) (M i j)))
+  (hN : (forall (i j : Fin (OfNat.ofNat 2)), LT.lt (OfNat.ofNat 0) (N i j)))
+  (hd : LT.lt (OfNat.ofNat 1) (abs (Matrix.det M))) (hd' : LT.lt (OfNat.ofNat 1) (abs (Matrix.det N)))
+  (hm :
+    (forall (j : Fin (OfNat.ofNat 2)),
+    LT.lt (abs (Matrix.det M)) (Finset.sum Finset.univ (fun (i : Fin (OfNat.ofNat 2)) => M i j))))
+  (hn :
+    (forall (j : Fin (OfNat.ofNat 2)),
+    LT.lt (abs (Matrix.det N)) (Finset.sum Finset.univ (fun (i : Fin (OfNat.ofNat 2)) => N i j))))
+  (σ : Drift.Seq)
+  (he :
+    (forall (k : Nat),
+    Or (Eq (Price.Directive.incidence (σ k)) M) (Eq (Price.Directive.incidence (σ k)) N))) :
+  Price.PureSystem (DFunLike.coe (Price.Directive.shift σ (OfNat.ofNat 0))) :=
+  _
+
+theorem Drift.finite_family.{u_1} :
+  forall {J : Type u_1} [inst._@.Moving.Main.2808771348._hygCtx._hyg.3 : Finite J] (M : J → Drift.Mat),
+  (forall (b : J) (i j : Fin (OfNat.ofNat 2)), LT.lt (OfNat.ofNat 0) (M b i j)) → (forall (b : J),
+    Ne (Matrix.det (M b)) (OfNat.ofNat 0)) →
+  (forall (b : J) (j : Fin (OfNat.ofNat 2)),
+    LT.lt (abs (Matrix.det (M b))) (Finset.sum Finset.univ (fun (i : Fin (OfNat.ofNat 2)) => M b i j))) →
+  (forall (σ : Drift.Seq),
+  (forall (k : Nat), Exists (fun (b : J) => Eq (Price.Directive.incidence (σ k)) (M b))) → Price.PureSystem
+    (DFunLike.coe (Price.Directive.shift σ (OfNat.ofNat 0)))) :=
+  _
+
+theorem Drift.Example.all_orders (s : Drift.Seq)
+  (he :
+    (forall (k : Nat),
+    Or (Eq (Price.Directive.incidence (s k)) Drift.Example.M)
+      (Eq (Price.Directive.incidence (s k)) Drift.Example.N))) :
+  Price.PureSystem (DFunLike.coe (Price.Directive.shift s (OfNat.ofNat 0))) :=
+  _
+
+theorem Drift.uniform (K : Nat) (q : Real) (hq : LE.le (OfNat.ofNat 0) q) (h1 : LT.lt q (OfNat.ofNat 1)) :
+  Exists
+    (fun (N : Nat) =>
+    forall {σ : Drift.Seq} {f : Nat → Drift.Vec},
+    Drift.Bounds σ K q → Drift.Track σ f → (forall (s : Nat),
+    Exists (fun (p : Nat) => And (LE.le p N) (Drift.Wins σ K q s p)))) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+Checked 63054 declarations with no errors
