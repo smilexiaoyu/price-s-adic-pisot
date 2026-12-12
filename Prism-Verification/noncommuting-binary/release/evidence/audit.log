@@ -1,0 +1,145 @@
+Twin sources, lockfile, toolchain, fresh.py and license match
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Checked source scan 280
+Phase one checked 261
+Moving/Basic.lean 85767918a8324262e3dd169903ec156dc9013a363b0747afabdcf71b61ed5a90 0
+Moving/Base.lean b3bc14d72a039bba32c4e728ef83e37e7e7930ad7ca5bd7c4031eccce465e410 0
+Moving/Language.lean 31a2e2954ff8610c70552a5a0d77cc9a1f69ef080d4f829d8f3c76d4ae58a2f2 0
+Moving/Transport.lean 00306756df02083477eb644445d3e815343434f92f877d300944e8ff0032428c 0
+Moving/Frequencies.lean e2d031258f7fdbab725812814b049af0d8144a750a309b2c1f09848967ad2b89 0
+Moving/Normalize.lean f03f24362a92240dc7433669c4d1404e1dbfa110c413b210fa245d8c40653e6c 0
+Moving/Returns.lean 363f7b75614043b2ce741bee877121cf7149c0253c661b859dde09f65f80aa16 0
+Moving/Pisot.lean a52e1057a532545ab8e8718547b91d603abaa2cddc9afc8bea326bbd226d007c 0
+Moving/Signs.lean 19f9cd745c92fb353ec4cfd945a5d0c03dc6281dc4e8a11c29f51617273ad8b3 0
+Moving/Balance.lean 5cff025d833412dfc68dbb3a1dd561cd2e623f4f9ce0c8e4354c4e7d4acd7a20 0
+Moving/Pool.lean 5cd3286ce0f4d607ad2b1c4206af9b47a04dff9583abd2058fb407a1fbe7f27b 0
+Moving/Periodic.lean 6b30e2e2c67f79c7550b53279ca7788039921c02cea64ead2ead35027134b5e4 0
+Moving/Uniform.lean 9116bc37ac8387d45bd31a92d30ebd98f702477df624542a7f6b038691c3958a 0
+Moving/Scale.lean f716c6212842a34f36cc40918b2276e51511b102c9cc292bc016b286eaa9c5b4 0
+Moving/Placement.lean 6b07d4f5bbbed1e53d28f8669117b1cb957d8be08efa22d610a9e5974c09a99e 0
+Moving/Gaps.lean d44a3092c2b0474350c3c36afb997064164b792ee76e3c8630bdc2c7718ef0a9 0
+Moving/Main.lean 466cda91cef2ac4a7622d38bb3e29bcff620b1d565ab96fb312f656fec02f76c 0
+Moving/Examples.lean 252a0f99ae8593730d95f21fbf9c271d3d243f3f34498ecc2390274270ca9f6e 0
+Moving/Audit.lean e1ccd306d479687bf4c428a744238da917d78e98214b10779babd9c7a6e0dc04 0
+Drift.pair (M N : Drift.Mat) (hM : ∀ (i j : Fin 2), 0 < M i j) (hN : ∀ (i j : Fin 2), 0 < N i j)
+  (hd : 1 < |Matrix.det M|) (hd' : 1 < |Matrix.det N|) (hm : ∀ (j : Fin 2), |Matrix.det M| < ∑ i, M i j)
+  (hn : ∀ (j : Fin 2), |Matrix.det N| < ∑ i, N i j) (σ : Drift.Seq)
+  (he : ∀ (k : ℕ), Price.Directive.incidence (σ k) = M ∨ Price.Directive.incidence (σ k) = N) :
+  Price.PureSystem ⇑(Price.Directive.shift σ 0)
+Drift.finite_family.{u_1} {J : Type u_1} [Finite J] (M : J → Drift.Mat) (hpos : ∀ (b : J) (i j : Fin 2), 0 < M b i j)
+  (hnz : ∀ (b : J), Matrix.det (M b) ≠ 0) (hsmall : ∀ (b : J) (j : Fin 2), |Matrix.det (M b)| < ∑ i, M b i j)
+  (σ : Drift.Seq) (he : ∀ (k : ℕ), ∃ b, Price.Directive.incidence (σ k) = M b) :
+  Price.PureSystem ⇑(Price.Directive.shift σ 0)
+Drift.Example.all_orders (s : Drift.Seq)
+  (he :
+    ∀ (k : ℕ), Price.Directive.incidence (s k) = Drift.Example.M ∨ Price.Directive.incidence (s k) = Drift.Example.N) :
+  Price.PureSystem ⇑(Price.Directive.shift s 0)
+Drift.uniform (K : ℕ) (q : ℝ) (hq : 0 ≤ q) (h1 : q < 1) :
+  ∃ N,
+    ∀ {σ : Drift.Seq} {f : ℕ → Drift.Vec},
+      Drift.Bounds σ K q → Drift.Track σ f → ∀ (s : ℕ), ∃ p ≤ N, Drift.Wins σ K q s p
+Drift.placement {σ : Drift.Seq} {q : ℝ} {K : ℕ} {f : ℕ → Drift.Vec} (d : Drift.Bounds σ K q) (t : Drift.Track σ f)
+  (l p : ℕ) (hw : Drift.Wins σ K q l p) {u : PaperLib.Pisot.Native.Word} (hu : u ∈ Price.Directive.language σ (l + p))
+  {k : ℕ} (hk : Drift.Return σ f (l + p) k) (b W : ℕ)
+  (hW : ∀ (i : PaperLib.Pisot.Native.Letter), 2 * List.length (Drift.B σ 0 (l + p) i) ≤ W)
+  (hfit : b + k + W ≤ (List.flatMap (Drift.B σ 0 (l + p)) u).length) :
+  ∃ a x y r s,
+    List.flatMap (Drift.B σ 0 (l + p)) u = x ++ (Drift.B σ 0 l a ++ r) ∧
+      List.flatMap (Drift.B σ 0 (l + p)) u = y ++ (Drift.B σ 0 l a ++ s) ∧
+        List.length y = List.length x + k ∧ b ≤ List.length x ∧ List.length x + List.length (Drift.B σ 0 l a) ≤ b + W
+def Price.Directive.language.{u_1} : {A : Type u_1} → Price.Directive.Seq A → ℕ → Set (List A) :=
+fun {A} σ s => {u | ∃ n i, u <:+: Price.Directive.block σ s n i}
+def Price.Directive.space.{u_1} : {A : Type u_1} → Price.Directive.Seq A → ℕ → Set (ℤ → A) :=
+fun {A} σ s => {x | ∀ (z : ℤ) (m : ℕ), Price.Directive.window x z m ∈ Price.Directive.language σ s}
+def Price.Directive.shift.{u_1} : {A : Type u_1} →
+  [inst : TopologicalSpace A] →
+    (σ : Price.Directive.Seq A) → (s : ℕ) → ↑(Price.Directive.space σ s) ≃ₜ ↑(Price.Directive.space σ s) :=
+fun {A} [TopologicalSpace A] σ s =>
+  { toFun := Price.Directive.translate 1, invFun := Price.Directive.translate (-1), left_inv := ⋯, right_inv := ⋯,
+    continuous_toFun := ⋯, continuous_invFun := ⋯ }
+def Price.DiscreteSpectrum.{u_1} : {X : Type u_1} →
+  [inst : MeasurableSpace X] → (X → X) → MeasureTheory.Measure X → Prop :=
+fun {X} [MeasurableSpace X] T μ =>
+  MeasureTheory.IsFiniteMeasure μ ∧
+    ∃ (hT : MeasureTheory.MeasurePreserving T μ μ),
+      (Submodule.span ℂ {v | ∃ c, (MeasureTheory.Lp.compMeasurePreservingₗᵢ ℂ T hT) v = c • v}).topologicalClosure = ⊤
+def Price.PureSystem.{u_1} : {X : Type u_1} → [MeasurableSpace X] → (X → X) → Prop :=
+fun {X} [MeasurableSpace X] T =>
+  ∃ μ,
+    MeasureTheory.IsProbabilityMeasure μ ∧
+      Price.DiscreteSpectrum T μ ∧
+        ∀ (η : MeasureTheory.Measure X),
+          MeasureTheory.IsProbabilityMeasure η → MeasureTheory.MeasurePreserving T η η → η = μ
+structure Drift.Good (M : Drift.Mat) : Prop
+number of parameters: 1
+fields:
+  Drift.Good.pos : ∀ (i j : Fin 2), 0 < M i j
+  Drift.Good.nz : Matrix.det M ≠ 0
+  Drift.Good.small : ∀ (j : Fin 2), |Matrix.det M| < ∑ i, M i j
+constructor:
+  Drift.Good.mk {M : Drift.Mat} (pos : ∀ (i j : Fin 2), 0 < M i j) (nz : Matrix.det M ≠ 0)
+    (small : ∀ (j : Fin 2), |Matrix.det M| < ∑ i, M i j) : Drift.Good M
+structure Drift.Bounds (σ : Drift.Seq) (K : ℕ) (q : ℝ) : Prop
+number of parameters: 3
+fields:
+  Drift.Bounds.pos : Drift.Positive σ
+  Drift.Bounds.nz : ∀ (k : ℕ), (Price.Directive.incidence (σ k)).det ≠ 0
+  Drift.Bounds.cap : ∀ (k : ℕ) (i : Fin 2), (σ k i).length ≤ K
+  Drift.Bounds.hk : 1 ≤ K
+  Drift.Bounds.hq : 0 ≤ q
+  Drift.Bounds.small : q < 1
+  Drift.Bounds.ratio : ∀ (k : ℕ), Drift.tight (Price.Directive.incidence (σ k)) q
+constructor:
+  Drift.Bounds.mk {σ : Drift.Seq} {K : ℕ} {q : ℝ} (pos : Drift.Positive σ)
+    (nz : ∀ (k : ℕ), (Price.Directive.incidence (σ k)).det ≠ 0) (cap : ∀ (k : ℕ) (i : Fin 2), (σ k i).length ≤ K)
+    (hk : 1 ≤ K) (hq : 0 ≤ q) (small : q < 1) (ratio : ∀ (k : ℕ), Drift.tight (Price.Directive.incidence (σ k)) q) :
+    Drift.Bounds σ K q
+structure Drift.Track (σ : Drift.Seq) (f : ℕ → Drift.Vec) : Prop
+number of parameters: 2
+fields:
+  Drift.Track.norm : ∀ (t : ℕ), Drift.normed (f t)
+  Drift.Track.link : ∀ (t : ℕ), Drift.between (Price.Directive.incidence (σ t)) (f t) (f (t + 1))
+constructor:
+  Drift.Track.mk {σ : Drift.Seq} {f : ℕ → Drift.Vec} (norm : ∀ (t : ℕ), Drift.normed (f t))
+    (link : ∀ (t : ℕ), Drift.between (Price.Directive.incidence (σ t)) (f t) (f (t + 1))) : Drift.Track σ f
+def Drift.Wins : Drift.Seq → ℕ → ℝ → ℕ → ℕ → Prop :=
+fun σ K q s p =>
+  ∀ (i j : PaperLib.Pisot.Native.Letter),
+    ∀ z ∈ Drift.pool K q, Drift.Cross (Price.Directive.mat σ 0 (s + p)) i j z → Nonunit.Hit (Drift.B σ s p) i j z
+'Drift.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.finite_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.family_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.Bounds.pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.clear_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.hit_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.frequencies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.product_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.Good.pisot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.Good.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.length_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.Bounds.scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.Positive.nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.Positive.minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.Example.counts_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.Example.products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.Example.noncommuting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.Example.all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.Example.switching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.Negative.pisot_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.Negative.pisot_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.Negative.fails_strict_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.Negative.expanding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Drift.Negative.not_pisot_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+AXIOM AUDITS 35 PASS
+COMPLETE 280 local Lean sources

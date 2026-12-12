@@ -1,0 +1,28 @@
+det=2,3 min_column=3,4 MN=((8,10),(5,7)) NM=((9,12),(4,6))
+stepwise test: C,D Pisot; CD smaller root (11-sqrt(73))/2 > 1
+pool |x-2y|<=37 endpoints=23 cells=45 states/cell=100..208
+checked every positive child for all 18+40 rules, across all ratio cells
+two named rules
+depth nonfull_cells minimal_nonfull max_missing_orbits
+0 45 45 103
+1 17 17 100
+2 6 6 90
+3 3 3 82
+4 3 3 62
+5 3 3 34
+last failure: initial ratio 1 path (('aab', 'aabb'), ('aab', 'aabb'), ('aaab', 'aaabb'), ('aaab', 'aaabb'), ('aaab', 'aaabb')) state (0, 0, -15, 11)
+expanded lengths (818, 1066) signed displacement -544 no hit
+6 0 0 0
+all 58 rules
+depth nonfull_cells minimal_nonfull max_missing_orbits
+0 45 45 103
+1 17 68 102
+2 6 165 99
+3 3 124 90
+4 3 86 80
+5 3 116 62
+6 3 110 42
+7 2 8 11
+last failure: initial ratio 1 path (('aba', 'abab'), ('abaa', 'baaba'), ('aaba', 'abaab'), ('aaba', 'abaab'), ('abaa', 'baaba'), ('abaa', 'abaab'), ('abaa', 'bbaaa')) state (0, 0, -15, 11)
+expanded lengths (19199, 25012) signed displacement -12853 no hit
+8 0 0 0

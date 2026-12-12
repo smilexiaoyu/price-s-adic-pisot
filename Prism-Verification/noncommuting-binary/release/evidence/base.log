@@ -1,0 +1,441 @@
+LEAN_PATH [new project output and nine locked package paths]
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+PROJECT MODULES 261
+CommonMatrix.Compactness 4d0f8d5dbe5838d6828d4efa8b1b099ec37e9914a1b2801017b0610f011d334d 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraPrimitive 48feb129912e444c2ed41db637dd381a009ce39fd11b31b41edae039722525a3 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraArithmetic c1faaf70bc419bb463c66a4533a9d8d1d777722f71aeb0e18b7b08ce5ddd2b54 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.General.PrefixIndependence 4e4723aede4df50d40db01ea2370e0251bcbe94643f674a51be49e886e86a4c2 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraTaylor d95424184a0812c251555555cfaf86ea411109d7c3e16cd23e91da1431157dc9 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.General20.Tensor f463b8f3610e02b248c52941a1b304c8035940da73b9d3f3a52a62cea90b82e4 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.GeneralFraction c9c9846ef56dbaeab65a4fbc54dcb5fd65a5b63c94b9df38ec6a84b7f5f5e6d2 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.Native 3639ee6988fae8646dfcbf4fba736e3ed44af84d5732c5b92195721bb4efa524 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.Geometry fc97d05f0540c3a177bc25aa9e4dd5cc0e574f8427e88a2f93352814e414fdd1 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.Perron f2bab27bc87daf94f40272c52494ae37b2bb418f645c05bfc0d8e855ddd7d061 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.Strip 98a5f9fa8e5421d3f892e3c90df337ba706a7aa34bd9b8fd68a85eadc7c09710 0 
+Price.Cycles 523d92acb5774ed43f34e957905f18b72b05ef6e45ebcb54534663fd87aba503 0 
+Price.CodeHaar db213e70789c7fa6a1a6ab182b08b274ef5060e045342cfcffcb6c8937281af9 0 
+Price.Heights 9bd7bdeb8359c3c1842a850d4b6f85439bd258ad54896f56d00b16d4aaa16839 0 
+Price.Directive 277aa1e416683bc67a20d0ccc913fc0736b448d5537e460c07f5b40fbfc0d667 0 
+Price.Kronecker 336e5c72c8ada92edfd6e221eaea3fe303fdb9ae8c961d4658fa631328a63489 0 
+Price.Moments df8df64f4bbc60bacde3cfe6d9b46ca0124206a09aa1c030e8755f14d563c946 0 
+Price.Lift 028d8e934e81d13d26851cce55abb8ec52a661d2cf467d4cfea0fce9ee7d8638 0 
+Price.Slab e551d73a34003c5acdf8d5dbfa96bc490f91c604276dab7908801aa1a10636b3 0 
+CommonMatrix.Recurrence 3544db8412027167d14b109c319bbe77324b34b7c6cca0247f4b9102055b2d3a 0 
+Price.Spectrum a80a5a9c4131dcf0c2c12881914eb4058689f0b5afd6659d68c0d90ed1632d92 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraLeading dfadb5f9dfb9260d10e28cecc69d5f209be62114d08552960c53d8b7863bb686 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.GeneralProduct 4ca24273a83ad4a4756cbf785c296747d01b00833338cf31b9f5d8a70386a792 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.General20.StableColumns 754e43aaa49583018933eff47e886fdc2f0568c8151894b8ccd2b591e2ffd57e 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.General20.TensorSpectrum 0e2726817082622204011cef314073ea18229f61e004b3500ba3a21c0df2d2a7 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeIterates d98c8a20d390753a39c07c19deb54175c54385374faa4207400aa2b9b9b88ac8 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativePositive e11bf0cbb4752d1347154129b53677e6fb26f35348754855d26964d01f60e3ab 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.Target 0057e1c56ed51ae644b911a682ef4ca51da3f60be6dac2440771e26835dfec9d 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.FibrePairs a93240ac34fd692b9a99f9740007897792acbc277188f4790f17c9504d944074 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.GeometryPackets 5ecfaf5511278f52dca6ca477ee133fdbcfa28c39d5b755416d1ba2a5c0ae70e 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.GeometryRotation f62106943c5758ee838211df7e13f670e12420fb1e2e910b997e916b02934703 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeL1 1a19fe2b83a8b6d4ed5778fdd23ea6dd8ce8fbf4a5fe1261cbc0eaa59dd7ff24 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.FiniteCycleComparison 33c436c00c86620bd85565d0fa9277ca67fddb111466a3babc6cfcee69386b7a 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.StripNative fb032eb3e440ddea6e7dfe66a92a5b353907a90a7abfa85b4f3da957de1dfc0e 0 
+CommonMatrix.Family 1a4aa84083a2113bbb4d06a4aafa22c08f29249c3a5967fa373287066bbdc723 0 
+Price.Growth 6f265ed38379952124b168edf4262157464f1abbb1ca4512ad036520d05c5d45 0 
+Price.CodeCore 6f20c5e186b699b832e68529529946c9b7f2cff2e2212818c3d9963f2f5f1096 0 
+Price.Inflation b24c621c14ae8d2d86def03f59a160c7b502e744fd769a4b1e5ee040a51b0196 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.General20.NoSmall b6e7a45131f3d9cbf39d87dc6621c66db520d4501dca504b9f0040d0be53ee7c 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeMarkedWords 610cb381cd79ea2e07828f52bc20d0bcd3495c979963e5f25b2f58637be9daf6 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeFraction c134de13f2bf3ad092cfd882f770fef2d9a47d1625176efc28df0e5571276387 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeMinorTransfer 7e4af2418bec563862831fee5acecf521f867b8c09f784c36e9b226e277da01d 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.SpectralEigenspaces ac321ab5c435fe4b1eb023364a6cdadf6db0179dcd58c3d8c375af8ecf0af3bc 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraLegalWords 3abe9ac1ecde0833a7030432e2a0e5986db86cd3732abd1a90b66b37f8d34e80 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.SpectralSuspension 9015abf62230ec67483b7ffd5a59b21c5de92c4f38b04e94469095aac975ccbf 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.TargetDynamics 31258cb2b7c8d92327641265e0c1ee33e2a7530dd43144deedffbb3cc804944a 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.GeometryCompletePackets 8bf74fed69c4844c9a67e5ed79cb2541fded354e607b018810ac8981cdc55733 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.KernelFractionRow 1cfdf8f13be179ccb3d4b9050b11ae165bf815602dc468f32c5d4bbe9b78c26c 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativePerron 9f67e2d4ac709bc67623e5263a665fe23bfa142d66a1522647073e6949fe9ee5 0 
+Price.Factors bf913ebc37485b5f0e049227c9d14885e649c863e88898d3cb6a34022ed737c3 0 
+CommonMatrix.PowerIrreducibility 7cd3602c842ed5d9b0123159908206eae3523fbb4267e0e7e65a9a257f22d39f 0 
+Price.Shift 47f781c79dafdd53518139c6f45374c55c60e9bf4dec052fbc53e003614e8318 0 
+Price.CodeExtension 01cefbfe609f31e96d783a24c86ef70700b4b6ac33742eed3b03f95a272ad516 0 
+Price.Previous 8a87b1f7fa0236332e85a1baf26d0ef02fd1f1a30b4335bfdb09aed46a180d81 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeCuts 3ccf25adde76ebe81b4701270409aa9ab6e5aecfe163b4aaffa474bbfac0ed54 0 
+Price.CodeSpectrum d427eee7578598def5f42faa263529d4c48f639b1523f1404f51ce83edfcd6ee 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeFastPairing 9e09731a92da777e06a4e895d4305d8ecb9095e330253ddde10ccf47fec4c549 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.SpectralGeometric 9a5cf71f3bee11c607b8f93b4ff3c1eb91f1c5131369c5698b6d669c20ff4d8f 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.GeometryNativeFlow b73899a819a1da7510525ad34c18b68a5540d1310544da9efca113eb0523be2e 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.SpectralCoboundary cd78fa8f1ca3908ceaeb7f389b97e32794fb6b8d6a39e073d6a3953bfa80429c 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.FibreRank 919ed24a1184f3d02929ef96aea9a1e1cdb71b7d1a3870c6eb2cf7a3ab5fb776 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.GeometryMismatch e9f24a4e08de6f650ab4e183f903ab74401f3c8e04edcb0c5e5c76021dc5015a 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.CycleComparisonNorm 9750c3ecfa4b7edf85714b368c05c18095398270656c071a85f97aac434d4a03 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeFiniteComparison e4fb1af8a696a428940924b3f9f9f8ff60b7fd599b720fce4b9cd2e8bb03bdc2 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeNoSmall 0c348cf6189516ad67c88694c570fd45e0db4b7d7aa3920961979465b178037e 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativePerronExistence 51a18c302bc174a35fbc637fa7cc2551b2d0dc6627ca757ec0888770dfa0c80a 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.TileIntegral e1458472549d4870834a6d500a625e281cce32780dac8601ba1e087687034ce9 0 
+Price.Balance c17dead38d2447e9508997b8b0847cd5919a69fd6513464136bbaa3217a66718 0 
+Price.Minimal f70e39efd123bf18c0bb92a76ef8f49d028abdd72acbadc290399e1f93630be2 0 
+Price.SlowSpace 84f50de7e9a13841e452149baa7cca9bcd1f62dd5f6ce448be17a5115a25c170 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeFast a5fd0e9b921a149f8cc2475a0acff8c50a4071306188825bad320b4a95f501e3 0 
+Price.Coding df5ddc51759c6976398c39cf8629dad33a55b14dfd286ce529e0439c0f08cd80 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.SpectralContraction 39b4fb85ccdbddc5dec1fecb8d0ce4318297b4fc8d7f7d7afe331855d154e927 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.GeometryNativeMetric e8ce209de2365357176071350eab320db22af0d608baccdc2f85d998621155ec 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.ObservationRigidity 78102258be846d8623d10873057450f6e99efdbb5b9fb3d7089c86e0eaf4cc99 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraNativeTopology 3780220e12135cd65ac20ca44c637dac5d2f85d3d14253748f9da7ff8771473b 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.SpectralPerron 1bb46b5a30ddada351e3cb0ebc95a5cc34d7bcac429eb96582596abb4d294baf 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeIndependent a61f7b7aecc4686697949e344ffc5990b918bf72a5a74e834a97ea1bc26955ea 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.UniformMass 21e1fbd2d67ef9c3171e55e111571ed033690cdb71e53806745bf8d315ed4b56 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.CycleComparisonGrowth eebaf8e09c112c2251ee2b9019416b2c7d0ace084f4b734548d2e08ec475c111 0 
+Price.Frequency 0868bf07ad4a50081780e25d216e5645b8bfebc9c9e7bdddf806ca4b902543d3 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.SpectralMinimal 580809a66d213ef757e520bf94df79ddd052b80d237b9ceadfa7589b40088a8d 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.GeometryNativeStarts 3029360c8621373bacf821681a7d34952d778cb721e638c0bb12b4db1cdd3caf 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.ObservationRotation 5b5e0bf98838e2260c9608f874392c1de3228a7188113f60c246b22c36fec485 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraNativeStarts dabfbf8c42835422ea657b918a0075c0c30cfe2a47addea03565dac5681f1ce9 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.SpectralDiscrepancy f573dc435903682927c914e7bd651c4e3fb7d84e549328167802da8da5e0861d 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativePacketMass 98aa0c1c7aa29316ede720914c6eef15dd96445cfc2ef70dc5e5285bcb617048 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NeutralCuts 9021b923e3681f93fe66f921e435624cd51e91c95031c8ae8eedb99b7f25fc42 0 
+Price.Independent b85ad9875b34837ae7f5c0676028bd154f163e38b29edfc585f94f77389b7232 0 
+Price.Tiles 30cab48551740777f74e4d599bb7a8e779720a346c20b6bcea500a17afbd204e 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraNativeNonempty ee4d61378927b52c4afb136baf70d7a996634fb8ca8a38992a3c3fbeff4aff67 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.ObservationFrequency c82ab357154090b5a2072917dd1c3712f4de18ebc6cc5d517b1e0bc27fa81f2b 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraNativeProbes 0e07b4de4d73e0f1ae42c789a5eace9ca134e2cdaeb67dbb8c5f2897f9c30766 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraStartAgreement 0def0de18ff39e6479d9751c5424b8b290146d72f608c70f6dc90889f35bf2c5 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.SpectralRoof fa0a5d4718ea1cde8dbfb37a9beeed0a95d8de35cd724c36f090a52fbc7bb65a 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeSmallCycle f83d2c5be842c521916c2dcca30e68b618bfa13cdaeb009590c8384c1e3d9621 0 
+Price.Dense 2f2efca08c92957072e05d3587270911f601afcbe08bbf87dc9f2284846f8e83 0 
+Price.Occurrence f8a15966968bec95fd8a3a012fb431cd75938ebe42f8f55c0e1bffdff1cc5021 0 
+CommonMatrix.Symbolic 1157e667a114b6760efd0f96e7a77821483d426af6e8d1374b80e471c47591ab 0 
+Price.Phase a755b669bf4a15b3d0f127023d94bf1df2e79bee8d2315824b32f55f47051d4b 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraNativeAperiodic 2f8aeb02f42d45091f2eb5f4cd5795fa9bbdcd66964dafeb19387996df60cb48 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraWindowCut f0409a0d82762a3383b74ed56e04412a6e192e8403eaf5e1cb7a7a56abb88990 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.ObservationLinearProbes 3b3cfba5dea2a6813f3f56997bc7e101c8c73c24e39e78d16dc82634e9dcefd8 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeTorusPhase 284240926006168fc0fc4ec405d4f19347954c5af70ed72de04fef45c7b681c3 0 
+Price.Followers 66fc415744c42a089445fe686b5994ab64b894c4c1234868990fb5d8bdcb845d 0 
+Price.Uniform 4b84c68535a0defa569e0190b4c511f824038318d201bdefbe99d71e4eda3296 0 
+CommonMatrix.PisotContraction 519daa84091b68b33ed2a27afe04b59ab4cf4914a72b2d54fd1246e23156a031 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.ExpansionWords 5e3808edd55f49941bea09767851a7d3cf78bb57fba6fd83170c98cc99f11999 0 
+Price.Realization 6fe8bd369f42820399ae26b58c3aaf9894fa919efdaec88f640263ee1d4a37ac 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraPacketEnumeration 935aa988f4da43e82a0f3f6468b761e4e0f135899e4bf13c3f8fc9a8134bdc7e 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.ObservationAtomic d3e8b69ceb04744a574b1fdec601c7a6cbcf647eac3c229855db654ea91ba729 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraPhysicalDensities 22733cd40c08e3ce250ca9c10ef6004ccd4bfeea7dd945da77a1bb2e7f91de15 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativePhaseOffsets 545ec9e2e211dd3268ac6725eeec4e41fc88e940de103edeaf916504ba0d8e5a 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.ExpansionFlow 0d1f4644472bb2db63ba434627218b52ac257d3e996500652e7d088b8e7a32a0 0 
+Price.Contraction 4b665e9151648d690240c4142ebaaec51837a534247239b4a856bf4fd36614ba 0 
+Price.Mass 12a8dca195642ea76315a71ea376290c031695140dbbb39a69843c1452489a37 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraPacketFrequencies 952dd8e18d07d0ccd610cf68b5d3ec9b0e7eae0ebb0ceb5b9c55cd9f7c604916 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraPatchPacking 4848c7c58da6c796e458f1041193d70ff24e6d56e078e5f32ead1ecff52c6a09 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.ObservationEndpoints dcae56a117e3a11ef75f3484a75610025715c01754300578524c4abbf3e0509a 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.ExpansionDescendants 29d60b28b5ca060b05a647a91588aa0063982b2f173ffc702a0ec821a9e01d23 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.MefHistory 35a3a92f299d38d39ffa2adee0a1ef2cb048567c36ef8c48a2eaf06126910b6b 0 
+Price.Aligned 1c2c6a4d9274a9583bb01b8329a1d7799bfb224ee847efc92e5eba070a5eb7a9 0 
+Price.Columns d88379fa83368b7e0afb1a760e23dc7a56315c7522e5a1dd57e605064eb759e0 0 
+Price.Cube 697933b78b3959fa6488f01451cbdba565bbce14b565b8ba1728adbca77858be 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraClosedDisjoint 52fbc22a5f0c14aac728dca8a595c0eff240d9adc13d6e155441749c841dda78 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraPatchSeparation d149d2a57c1533c0da11a288694796300c7b4eedb755fc078acb84f1dbbea16e 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.ObservationNativePacket c86f92a1f30886185c32a8734837966dd9fddc0a8472b5372671e6f4ffa8d610 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraPatchGrowth 53306eed3791c069d00d036b6720f1c61f590578e760b09e3b74cae7963fab58 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.ExpansionCoefficients b3be190ff4114e75c76552df0ed25c041a2ad79048c247b167c6b1b6888c6aa9 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.MefPhase d7090cdc76accbc741a11f7842f10acc1d917cef8d8a07097aa2df37dd6254d8 0 
+Price.Prism 360445670c982c1472b96fc30bc101de883f377593e03efa5d61e152314bff36 0 
+Price.Nested 328ccb57fb5bc6a2eb1b0ce291baa503d39817944a29a669d0a5a782d0802925 0 
+Price.Returns 6a18eeb028a0d69cedb443d26c658868de3450d9abcfac77b8436f4ba4c8f2fc 0 
+Price.Packing 51ceef97720a8da030c6b426989de83c0811650a490389b160ec4394f11ba398 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraRegularPackets a6e93dd52a53ae48faa5645490adb8dabfdd47fe54d796f4d82a349e268457c8 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraPatchCloseness e137b924a4945d50d7aab3b591854be3815ef31b967cac791fdc1cc21fa109f0 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.ObservationProjectedPackets ca9fb7152ce0f490995dd19ce8de2590651568b13bc9678d04fdc33f8bfe6b98 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraParentGrowth 8e2700d8edb2b292c4e7fcad2fe49cd958ee25286cc247478726ff98557234a4 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.MefFinite df8ab10c0a3c80e90076172badc6d64d7f6e6012b495ba80d31d2e21e033a91e 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.ExpansionPackets 1e16368a4af5f49160f1a811ed7b65fe2d33cfa1ebd3b6e4bc28659862cf9bf2 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.MefAffine 5201f443ceb3aaf80931c6a7e9949d9666d68606a791bb94fdd5281331682b69 0 
+Price.Edges af229dfe702c0474ebd36993d990551ef72e51474903d2ee271b2d982900ab62 0 
+Price.Offsets 594490ca8b7794f39e2a8c52d61d7b9d0807394ad995866e2bd7c7eaa0ac3cfb 0 
+Price.Rigidity b09b70c48cce084aa0d7d38b3aee63ea5f25a79eb72ce31108faf7120bb722eb 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.ProjectedPacketInflation b404b7b2c737ef7e4fe86c5b0db7a35cdb63e3aa28b310e030913e7c443d3fd1 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraParentMetric 25433d4b9a9a0b5c2743ea6fd5c0a19aef2145a91fb86b7867e7d9daba1b4c0b 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeCrossingCuts ec363f63e90fbbde6f768f400c8607a78492e70345905cb6476177c8a9bb78da 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.MefFactor 1a7da7cfd18b752bfaafe63ace1dfdab8396508de467114e68343b617c2fe6ac 0 
+Price.TileReturn 89281a76a34a01dc9df3375f4a5f591f2445bdd6b57eedaefd41df6bd8eca412 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.AlgebraHistoryCollision 8854e75a5f999f8d1cf6948c98dfa96c67d005cf51027d15e0e0ebd018c7bdcf 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeCutTail 6a13108d5aa2bd518419afa7236e96f985352c17e90ad4cb29129a0a3fde2a9f 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeRegisteredCuts c5e65127db45b47aca453a81e161652953ae48ddc15703c70990dfb8091216e2 0 
+Price.Outer 9041d281a0d5b9498b03727b4a923f6a16a67296347d5e16579b8c5a826b76d9 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeFibres 554e826cc04f9465b7ce62d47e2d338ce3f518f95f333378c025c4a89b4701c4 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeCutResidual 6f3147a264747eecbf05897bd88f483c4400b48319a2cc3f62de785c98408363 0 
+Price.Continuity 35801fda4bf8d163a537216f091feda76f069b8b6a02b674bb26d0af7b7ddac8 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeResidualCover 3603648ba1d4b4af5b07e55c326d3f9731156ef48a63aa099e8031d56bd28d16 0 
+Price.Volume bd1006018f81fdb87468af4c15d32fe74133f233768ebf28bc5177d4f7f45833 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.ProjectedPacketEvent c3517cc7db82d4fb4171faa3b0012c7e5085ad0399521acac2179f8feef87b3f 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeObservedCycle be1344f375abbe788762a961809578cd5224ad86bcd2c760d7fb1928619ced5e 0 
+Price.Degree 201818128d1b2fa63a0910e7026602b7f2c3861dc61adfc9d6f38dac56e5bc5b 0 
+Price.Limits 948cb26bedda3d36451d9e4ff6ab0e1b5674ec9be6c11d4ceca50336e66935b1 0 
+Price.Disjoint bc4df21a8f4dfabf3049d6c74d0a361fa4fccfcc4427bf2d391824ff44df17d3 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.ProjectedPacketFast d588fb368e02b78a1651d13b58cc4ea554356aeb0ed61351352cd7a22dff9d4f 0 
+Price.Selection d196b132552e298d002513bee05be58db66eb8b6475a587fc9c3ace7fb06c053 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.ProjectedPacketRegular 5c3c8cc18b719ef74e9a96eafd2d1c599bf45aae6b9045a13a47e9a5e40d38d2 0 
+Price.Bound 38f0336af046bfb20ffcff355a146fc903e2920ab566175931003a45215fe725 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativePacketRank 54bdb3b21b68feb292b6b5cca986bd4a0c96ad899baf12201f82154998cd21b8 0 
+Price.LimitSystem c0462898aa4da540495e0df0d3958533acb4f85d4c5a69b0855c067286136db3 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.PureDiscreteSpectrum.NativeHistoryRank 1988fa7d9119b2c4e303565ef06f8ed706348b9cefc5474abe052dd64911b9da 0 
+PaperLib.Dynamics.SymbolicDynamics.PisotSubstitution.OverlapCoincidence 5f4f3617fbc9d9d33e2c967f9ff1af3f89e942d46a358280106e32fe6c3f7cbb 0 
+Price.Slanted 38478959029e3c954f8308fb840cfaf828dfd5ebcf732fdb08d10a5502f477fb 0 
+Price.Crossing d470f889075016936707ff202fc8082ec06b88212a4d334c776a5b37f6250fe6 0 
+Price.FiniteSlabs 4e711a89d08deb2fb1d95415082095dd75029d72e15b8a4c128392d83d1cb30a 0 
+Price.Obstruction b84db59294dc23b475196cf397527da56e4f3867c5c2b56f68a5471bf8c5e924 0 
+Price.Ends e61e547bde43e6574ae99f35df0f9281db59032ff165278758a218d8e36eb09e 0 
+Price.Gap d4f248b1ab24bd0df297b1cce210b40e4dc1ca2e4c407b0f5ba8374c23e2b605 0 
+Price.Swap effd73c952d38d1ae596ac28d2e3c0c256d450979e4686e7f24d4573968ed4a8 0 
+Price.Square 0939ff10af6bc5be6756370f0b0e1706ffcc85df0290c6a2a5ffc04241728910 0 
+Price.Concrete 28dbf83a5eaac49730c8a5ae5879511eacb159ccd824c4183885d2c05c07049b 0 
+Price.Frame 05ecdcd048b1e1f4643df8beab464e59bc50c49e01d576a1c537965bb269ba1e 0 
+Price.Parents 8249798e6032e7de70dfbae4a7543552609f66eef5b2ae5df2f39d315bced6f5 0 
+Price.FirstOrder 68c635de5d15d10e1fb97a99f855b16e3b7859880d97a5eb668711a224a66a80 0 
+Price.Flux e721657e629dd503de3a5e802869b65a0b4110c6302ac7ebad94266bba5e1931 0 
+Price.Rich ed18efed7cb10851b3098be6719f51da4bb60a2d1a5448b3ab7b9affbfb78605 0 
+Price.Separate 83cf2666010402e3480fb2e33893bba457dc92edb7c5297647cb0e6f099b4816 0 
+Price.Records 32e5b41fe3a0ff44b297692d10e4cc739fc96bb3bb7b158e3e9e955491e90a85 0 
+Price.Strip e5e2a22528e93b30d11c81ea898f6318789a8ac2267166870d56bc9213638043 0 
+Price.Transverse 5849c40f6ac7998f5773678179faa1cc485485bfec043f5ec484ea21cade0390 0 
+Price.Approximate 9fea5818481591256ecf3365986a26d530e42dd3320a47f66fbaaabcb3a13625 0 
+Price.Small 7fe9c24a0bb5e2855180854b86fb82525da7610b5ea0df08936eb5a922023d34 0 
+Price.FixedLoss 7b189d75f5f85f47003e9c4720c81f53cf790cd431e6072e183420acc7228de6 0 
+Price.Windows 6d03c21f8127079be85c19c2b9d3225bbec34bde21917dec6123f4ce229db076 0 
+Price.Criterion 1ab9ec3825e1ca4799b4e1d18def17e534c8ddaaf2a6e5824de0dbe894d54fd4 0 
+Price.Compare 145f7f2c5cd7103896fb7e1ac6032f1ab5b0352b4ecc4d5e09e32d6a7149bb23 0 
+Price.Drawing 49f334eb416fa73f9184c7897076c761a882417c8762e2492295c5ef4d9969a3 0 
+Price.Match 9eb9935c031995b240f5b5acda50531d0b4924ce983ad841b52c46171018feef 0 
+Price.Variation e999fba2cbf822f45319decc7169a97ccb2aaf4726f188fc4c8b16808756e3c8 0 
+Price.Book 549bf411e6993aff7b8ab2c96be22648c6b887a0b9e963c0c3a5ab79fa843a2e 0 
+Price.Paint 6177c2a2421c97232fecea2e2b66cc14e3452088a7a1c7ade08156b35f622f79 0 
+Price.Join 9b6bcb049b6379f947eafa53b6715b46234525e15fcbfc2755594a29f78d3175 0 
+Price.Conclusion 7ee556402a84264688bb1df6026b6bf55fe468cbe77f8c7470bd25835b578088 0 
+Price.OneSide 2a879ce183a2047ca48c4396693ef55c10427359872e920f1f9356992a238c2b 0 
+Price.Statement 4f9d85fc5b5c515dbd642a6a9db3a619a4849d6727a6e909fb52648d33ca8364 0 
+Price.Chart d1fc008b51a86534295aa488e9d1fb6073d05a1968016f2bfcfb52cc59a2dded 0 
+Nonunit.Target 0c57907fc502ff9f22c320ea52d0f7da64547f220072e70949af78ca364f3259 0 
+Price.Tiling 90e0e3c0c44bf3dcfd63e827c4227a9a744dba59b275ba3dcd18fcf5a475826f 0 
+Price.Main 7282d0d0e9a15c588de534e5ea453ed77b5845c1211a1b815a95a5c3c77366c6 0 
+CommonMatrix.RecurrentPrice 2a2436583244f891ea6085d803faac7f1165d65936599277a7a5412df515bb3c 0 
+CommonMatrix.UniformBalance 19e5afee168553af8b1e8c242abae8f01eebbb132f307ee512a1032968ab87fd 0 
+Nonunit.Base 2980e05c12155ab246d542f370e37e9c76a09ba8fcb41dc40d0ce21302b5118a 0 
+Powers.Levels da02155b6677b022a1975952a99b1d88cb16b8dd1f19606e20b85bbd18e68433 0 
+Nonunit.Perron 7c34428c44f4dc48343f12df339859579b5b131d438b02b689a4848484da9958 0 
+Powers.Balance 3032f7026a44aa287518d07125f5a0f40d40f031a5cd4c191c0700bddfa00617 0 
+Nonunit.Pool 19cd4d88e17309c9e1ebae19ac9824c4ad855504e893d04f9d83e955a509442d 0 
+Nonunit.Matches 08eb6c410e47e2fbdb27f5513ed44365c40ca2e6af1821c0287c71013c26f03b 0 
+Nonunit.Uniform 07690f4940701b671d04a020c1d7209be010c131a3a5828644463cecc4995752 0 
+Commute.Perron d8dcf22be5934a656fcd3b5e1a5ff606371c63ebd4b2437b418757c22ab74593 0 
+Nonunit.Returns 66677e60e20ada377d40a6dfc3c4b1061c76566c5d9490721fc5c8ab0fb37f88 0 
+Powers.Frame d16d9e061be00226a0e4eb5aa6de08451d026345da606e6d8a2c59e2fe386407 0 
+Nonunit.Bohr 418670955584bfed5c726e41145d2dc70d47f2cfd5adc3399316080e47a7fddd 0 
+Nonunit.Placement 838b833f3a2b8c70fe99bf8fdccc98e05da7dd2486ab60d1655adc81994ae2a1 0 
+Powers.Uniform 11f78dcedcccc6711216e3e5c01ec06ec16d8798f0eacd2b8de0ee7d8c726659 0 
+Nonunit.Gaps 4e264b2db4ad3131fc1fe9e19f08a12e712daa413540cb4fd4b3cd675451c1ac 0 
+Nonunit.Mean 514b381b7a491958abcfaceea2f4574d3667a8ccefbb62a506814d3c377c81af 0 
+Powers.Placement cb9a774add4a706f0a0335d3ff86dac2f32238a0ca4594466517f9a48aa77c95 0 
+Nonunit.Unique 505093c3586ab6fb220ed0cfa831c6003ad2a1ed7db445d7afca488ccc4c2454 0 
+Nonunit.Fourier 8008af692882f8acc1bfb8972030b3b38f885d46615440b79cb1907b8089a0fb 0 
+Nonunit.Koopman 83b3a694820c43a3a640b5fb47160cc8613164cdba5a1c2f2b24c599f4a96453 0 
+Nonunit.Density 80dd0a24b87fa3dceb272e77e4bb9e7c2f47cf05f39272e91188edc9e69741aa 0 
+Nonunit.Pure b8a071c6760af576f7ed4c311ed6ec172f41d649f5aa8f2d4ca406c666815547 0 
+Nonunit.Unary 1e65903ffd664b2d16e1ce4c0b88f061e3fa7b5c65b6f0b2fbeab94078ba6fd8 0 
+Nonunit.Systems f52f007ab2aee5470bef0fa9441e8749bc133b05833a8d06004948601d32f43e 0 
+Nonunit.Complete 72451b90530acf0f79c5725c15cb2d54f85a0159005873165a79f40e86ae23bb 0 
+Powers.Gaps 03cb0e5f3b5865bfa7bfc451681e8db8bc55c08fdc7a1f8cc4a3d27d978f509c 0 
+Nonunit.Directive 2a472e263944d8882a1f341605863a1a04dd54fa173ad7abf75099c784c2661d 0 
+Nonunit.Example ba2b912397881de7999568a795efa11971ff3e63a072e53186238e9cdc2de395 0 
+Commute.Centralizer 92a2e7894468b953f23e994ff79eefa056a609419f5afc2e0f3add903d8d5950 0 
+Powers.Main a020a28773f6ec77ed58d124bfeb0562807320aeb46d5ba5635d025ff636674c 0 
+Commute.Mixed fac00b783d79ac2d08fd2fd17bba4ebb75a886eb14672bc70b3c163db82fe902 0 
+Commute.Products bcc2347b6fd1c96f13fc5ac3c8a29917462095e4cdcd35a37cdb7ccf02e7d567 0 
+Commute.Negative 4cda8f8689a98b143f4727027465c7dcf7d1ee1d4085a39751320eb8c449ab2f 0 
+Powers.Alphabet 76d0dc3be14ca0f61535ed7377dfa8216cc1f1b750d8a2a7f7be83ae42d9fc7a 0 
+Powers.Regression ad5556bede48342e039f82e95a4e9e505da72fbf8c3ad5415f63f6cec1fc8ba7 0 
+Commute.Decay 853e0859dbd65892f01c3600d40665dcf134e355067234e655efd696c79910ce 0 
+Commute.Language adfd3fe5b3ef923a7ff89f52d652d3368e0133e9bbd4142aead0d24acb0241b1 0 
+Commute.Rates 271841fceb9d7070952facbf0c6468a0f2c209d95df86fc89400ab3129f5f453 0 
+Powers.Audit 3fb4924dda74f8b2cc383ec93bf316de819af383052f547cf5814c18cf981caf 0 Powers.nonunit_bounded_powers {n : ℕ} (hn : 2 ≤ n) (M : Matrix (Fin n) (Fin n) ℤ) (h : ∀ (i j : Fin n), 0 ≤ M i j)
+  (hp : CommonMatrix.Primitive M) (hi : CommonMatrix.IrreduciblePisot M) (hd : 1 < |M.det|) (Q : ℕ) (_hQ : 1 ≤ Q)
+  (σ : Price.Directive.Seq (Fin n)) (_hne : ∀ (k : ℕ) (a : Fin n), σ k a ≠ []) (q : ℕ → ℕ)
+  (hq : ∀ (k : ℕ), 1 ≤ q k ∧ q k ≤ Q) (he : ∀ (k : ℕ), Price.Directive.incidence (σ k) = M ^ q k) :
+  Price.PureSystem ⇑(Price.Directive.shift σ 0)
+Powers.spectrum {n : ℕ} (hn : 2 ≤ n) (M : Matrix (Fin n) (Fin n) ℤ) (h : ∀ (i j : Fin n), 0 ≤ M i j)
+  (hp : CommonMatrix.Primitive M) (hi : CommonMatrix.IrreduciblePisot M) (Q : ℕ) (σ : Price.Directive.Seq (Fin n))
+  (hs : ∀ (k : ℕ), ∃ q, 1 ≤ q ∧ q ≤ Q ∧ Price.Directive.incidence (σ k) = M ^ q) :
+  Price.PureSystem ⇑(Price.Directive.shift σ 0)
+Powers.finite_alphabet.{u_1} {A : Type u_1} [Fintype A] [DecidableEq A] [TopologicalSpace A] [DiscreteTopology A]
+  [MeasurableSpace A] [BorelSpace A] (hn : 2 ≤ Fintype.card A) (M : Matrix A A ℤ) (h : ∀ (i j : A), 0 ≤ M i j)
+  (hp : CommonMatrix.Primitive M) (hi : CommonMatrix.IrreduciblePisot M) (Q : ℕ) (σ : Price.Directive.Seq A)
+  (hs : ∀ (k : ℕ), ∃ q, 1 ≤ q ∧ q ≤ Q ∧ Price.Directive.incidence (σ k) = M ^ q) :
+  Price.PureSystem ⇑(Price.Directive.shift σ 0)
+Powers.uniform_all {n : ℕ} [PaperLib.Pisot.Native.AlphabetSize n] [PaperLib.Pisot.Native.AlphabetSize.card.AtLeastTwo]
+  (hn : 2 ≤ n) (M : Matrix (Fin n) (Fin n) ℤ) (Q : ℕ) (h : ∀ (i j : Fin n), 0 ≤ M i j) (hp : CommonMatrix.Primitive M)
+  (hi : CommonMatrix.IrreduciblePisot M) :
+  ∃ d N,
+    ∀ (w : ℕ → Powers.Step M Q) (s : ℕ),
+      ∃ p,
+        (Powers.allRules M Q h).E w s p ≤ N ∧
+          ∀ (i j : PaperLib.Pisot.Native.Letter),
+            ∀ z ∈ d.data.Pool,
+              PaperLib.Pisot.Native.PositiveParentOverlap d.data.ℓ i j z →
+                Nonunit.Hit (Powers.B (Powers.allRules M Q h) w s p) i j z
+Powers.two {n : ℕ} (hn : 2 ≤ n) (M : Matrix (Fin n) (Fin n) ℤ) (h : ∀ (i j : Fin n), 0 ≤ M i j)
+  (hp : CommonMatrix.Primitive M) (hi : CommonMatrix.IrreduciblePisot M) (σ : Price.Directive.Seq (Fin n))
+  (he : ∀ (k : ℕ), Price.Directive.incidence (σ k) = M ∨ Price.Directive.incidence (σ k) = M ^ 2) :
+  Price.PureSystem ⇑(Price.Directive.shift σ 0)
+Powers.one {n : ℕ} (hn : 2 ≤ n) (M : Matrix (Fin n) (Fin n) ℤ) (hp : CommonMatrix.Primitive M)
+  (hi : CommonMatrix.IrreduciblePisot M) (σ : Price.Directive.Seq (Fin n))
+  (he : ∀ (k : ℕ), Price.Directive.incidence (σ k) = M) : Price.PureSystem ⇑(Price.Directive.shift σ 0)
+Powers.Regression.switching (w : ℕ → Bool) :
+  Price.PureSystem
+    ⇑(Price.Directive.shift (fun k => if w k = true then Powers.Regression.tau else Powers.Regression.sigma) 0)
+def Price.PureSystem.{u_1} : {X : Type u_1} → [MeasurableSpace X] → (X → X) → Prop :=
+fun {X} [MeasurableSpace X] T =>
+  ∃ μ,
+    MeasureTheory.IsProbabilityMeasure μ ∧
+      Price.DiscreteSpectrum T μ ∧
+        ∀ (η : MeasureTheory.Measure X),
+          MeasureTheory.IsProbabilityMeasure η → MeasureTheory.MeasurePreserving T η η → η = μ
+def Price.DiscreteSpectrum.{u_1} : {X : Type u_1} →
+  [inst : MeasurableSpace X] → (X → X) → MeasureTheory.Measure X → Prop :=
+fun {X} [MeasurableSpace X] T μ =>
+  MeasureTheory.IsFiniteMeasure μ ∧
+    ∃ (hT : MeasureTheory.MeasurePreserving T μ μ),
+      (Submodule.span ℂ {v | ∃ c, (MeasureTheory.Lp.compMeasurePreservingₗᵢ ℂ T hT) v = c • v}).topologicalClosure = ⊤
+def Price.Directive.space.{u_1} : {A : Type u_1} → Price.Directive.Seq A → ℕ → Set (ℤ → A) :=
+fun {A} σ s => {x | ∀ (z : ℤ) (m : ℕ), Price.Directive.window x z m ∈ Price.Directive.language σ s}
+def Price.Directive.language.{u_1} : {A : Type u_1} → Price.Directive.Seq A → ℕ → Set (List A) :=
+fun {A} σ s => {u | ∃ n i, u <:+: Price.Directive.block σ s n i}
+'Powers.nonunit_bounded_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.finite_alphabet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.uniform_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.Regression.switching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.Regression.no_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.Regression.determinants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.Frame.pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.Frame.placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.Frame.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.Bank.uniform_discrepancy_of_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Commute.Balance ba8202788b1b296b56ec1cf3c1ea85c2da8cbd8f73c6f5d71eecd9216209faa2 0 
+Commute.RatePisot 143bd2c4eecbd6fbdce4436071e78adf41fb420304db74f6801e2ee7b67e50f2 0 
+Commute.Scale 55e84c25a394fa502cf0f35df2e3fa9eea652b2716e9ab001eacdc9b98d9257d 0 
+Commute.Estimate dcef24c28504e38d72304447051965e3364f2ac657f90674477ee036760fe94a 0 
+Commute.Block 3287d834a8ea0ab7363fdf63461cccd6376b3a41b5d59baba726bd855a9e3bb1 0 
+Commute.Returns 34183c8e733745d39bb4e1d6a2528a608be34ba587c4ca117cc8c64aa8508b90 0 
+Commute.Frame 37db9d2266d8eaac025be7dbfc30dda3a255cd07e7288672ac28b673ffa0ec06 0 
+Commute.Uniform c0edf174e8f694091a1bf18f823dc9511342637d8c0dba3dad6d3c210b8fca34 0 
+Commute.Placement de0755ee77fd19269f494d92bf133a775ac5e8780baa123ce95c0fed86e8f600 0 
+Commute.Gaps ebe0d4eaef7e6998a4f84629ca6998cb66d538e4950a885ce1400e2737bd05af 0 
+Commute.Main fe5cf650b2f735ed34675f119534c841ffa5892fea2e89e66feb0cb91632f35f 0 
+Commute.Example b4b1746f209f7554ff49eb9f742dbf994b8b06885e9a5dbcc71d9a2e05bfd1d5 0 
+Commute.Audit 503d59c75f50b4dc62916328a1511fc2d97f31c5c3f2d16acb5bcd7319cdb639 0 Twin.commuting_pair.{u_1} {A : Type u_1} [Fintype A] [DecidableEq A] [TopologicalSpace A] [DiscreteTopology A]
+  [MeasurableSpace A] [BorelSpace A] (hn : 2 ≤ Fintype.card A) (M N : Matrix A A ℤ) (hM : ∀ (i j : A), 0 ≤ M i j)
+  (hN : ∀ (i j : A), 0 ≤ N i j) (hp : CommonMatrix.Primitive M) (hp' : CommonMatrix.Primitive N)
+  (hi : CommonMatrix.IrreduciblePisot M) (hi' : CommonMatrix.IrreduciblePisot N) (hc : Commute M N)
+  (σ : Price.Directive.Seq A)
+  (he : ∀ (k : ℕ), Price.Directive.incidence (σ k) = M ∨ Price.Directive.incidence (σ k) = N) :
+  Price.PureSystem ⇑(Price.Directive.shift σ 0)
+Twin.finite_family.{u_1, u_2} {A : Type u_1} {J : Type u_2} [Fintype A] [DecidableEq A] [TopologicalSpace A]
+  [DiscreteTopology A] [MeasurableSpace A] [BorelSpace A] [Fintype J] (hn : 2 ≤ Fintype.card A) (M : J → Matrix A A ℤ)
+  (h : ∀ (t : J) (i j : A), 0 ≤ M t i j) (hp : ∀ (t : J), CommonMatrix.Primitive (M t))
+  (hi : ∀ (t : J), CommonMatrix.IrreduciblePisot (M t)) (hc : ∀ (a b : J), Commute (M a) (M b))
+  (σ : Price.Directive.Seq A) (he : ∀ (k : ℕ), ∃ j, Price.Directive.incidence (σ k) = M j) :
+  Price.PureSystem ⇑(Price.Directive.shift σ 0)
+Twin.pair {n : ℕ} (hn : 2 ≤ n) (M N : Matrix (Fin n) (Fin n) ℤ) (hM : ∀ (i j : Fin n), 0 ≤ M i j)
+  (hN : ∀ (i j : Fin n), 0 ≤ N i j) (hp : CommonMatrix.Primitive M) (hp' : CommonMatrix.Primitive N)
+  (hi : CommonMatrix.IrreduciblePisot M) (hi' : CommonMatrix.IrreduciblePisot N) (hc : Commute M N)
+  (σ : Price.Directive.Seq (Fin n))
+  (he : ∀ (k : ℕ), Price.Directive.incidence (σ k) = M ∨ Price.Directive.incidence (σ k) = N) :
+  Price.PureSystem ⇑(Price.Directive.shift σ 0)
+Twin.uniform_all.{u_2} {J : Type u_2} {n : ℕ} [PaperLib.Pisot.Native.AlphabetSize n]
+  [PaperLib.Pisot.Native.AlphabetSize.card.AtLeastTwo] [Fintype J] (hn : 2 ≤ Fintype.card (Fin n))
+  (M : J → Matrix (Fin n) (Fin n) ℤ) (h : ∀ (t : J) (i j : Fin n), 0 ≤ M t i j)
+  (hp : ∀ (t : J), CommonMatrix.Primitive (M t)) (hi : ∀ (t : J), CommonMatrix.IrreduciblePisot (M t))
+  (hc : ∀ (a b : J), Commute (M a) (M b)) (first : J) :
+  have F := Twin.allRules hn M h hp hi hc first;
+  ∃ d N,
+    ∀ (w : F.Path) (s : ℕ),
+      ∃ p ≤ N,
+        ∀ (i j : PaperLib.Pisot.Native.Letter),
+          ∀ z ∈ d.data.Pool,
+            PaperLib.Pisot.Native.PositiveParentOverlap d.data.ℓ i j z → Nonunit.Hit (Twin.B F w s p) i j z
+Twin.Example.all_orders (s : Price.Directive.Seq (Fin 2))
+  (he :
+    ∀ (k : ℕ), Price.Directive.incidence (s k) = Twin.Example.M ∨ Price.Directive.incidence (s k) = Twin.Example.N) :
+  Price.PureSystem ⇑(Price.Directive.shift s 0)
+Twin.Example.diagonal {n : ℕ} (hn : 2 ≤ n) (A : Matrix (Fin n) (Fin n) ℤ) (hp : CommonMatrix.Primitive A)
+  (hi : CommonMatrix.IrreduciblePisot A) (s : Price.Directive.Seq (Fin n))
+  (he : ∀ (k : ℕ), Price.Directive.incidence (s k) = A) : Price.PureSystem ⇑(Price.Directive.shift s 0)
+Twin.Example.square {n : ℕ} (hn : 2 ≤ n) (A : Matrix (Fin n) (Fin n) ℤ) (h : ∀ (i j : Fin n), 0 ≤ A i j)
+  (hp : CommonMatrix.Primitive A) (hi : CommonMatrix.IrreduciblePisot A) (s : Price.Directive.Seq (Fin n))
+  (he : ∀ (k : ℕ), Price.Directive.incidence (s k) = A ∨ Price.Directive.incidence (s k) = A ^ 2) :
+  Price.PureSystem ⇑(Price.Directive.shift s 0)
+def CommonMatrix.Primitive.{u_1} : {A : Type u_1} → [Fintype A] → [DecidableEq A] → Matrix A A ℤ → Prop :=
+fun {A} [Fintype A] [DecidableEq A] M => ∃ b, 0 < b ∧ ∀ (i j : A), 0 < (M ^ b) i j
+def CommonMatrix.IrreduciblePisot.{u_1} : {A : Type u_1} → [Fintype A] → [DecidableEq A] → Matrix A A ℤ → Prop :=
+fun {A} [Fintype A] [DecidableEq A] M =>
+  Irreducible (M.map ⇑(Int.castRingHom ℚ)).charpoly ∧
+    ∃ β,
+      1 < β ∧
+        (M.map ⇑(Int.castRingHom ℂ)).charpoly.IsRoot ↑β ∧
+          ∀ (z : ℂ), (M.map ⇑(Int.castRingHom ℂ)).charpoly.IsRoot z → z = ↑β ∨ ‖z‖ < 1
+def Price.Directive.language.{u_1} : {A : Type u_1} → Price.Directive.Seq A → ℕ → Set (List A) :=
+fun {A} σ s => {u | ∃ n i, u <:+: Price.Directive.block σ s n i}
+def Price.Directive.space.{u_1} : {A : Type u_1} → Price.Directive.Seq A → ℕ → Set (ℤ → A) :=
+fun {A} σ s => {x | ∀ (z : ℤ) (m : ℕ), Price.Directive.window x z m ∈ Price.Directive.language σ s}
+def Price.Directive.shift.{u_1} : {A : Type u_1} →
+  [inst : TopologicalSpace A] →
+    (σ : Price.Directive.Seq A) → (s : ℕ) → ↑(Price.Directive.space σ s) ≃ₜ ↑(Price.Directive.space σ s) :=
+fun {A} [TopologicalSpace A] σ s =>
+  { toFun := Price.Directive.translate 1, invFun := Price.Directive.translate (-1), left_inv := ⋯, right_inv := ⋯,
+    continuous_toFun := ⋯, continuous_invFun := ⋯ }
+def Price.DiscreteSpectrum.{u_1} : {X : Type u_1} →
+  [inst : MeasurableSpace X] → (X → X) → MeasureTheory.Measure X → Prop :=
+fun {X} [MeasurableSpace X] T μ =>
+  MeasureTheory.IsFiniteMeasure μ ∧
+    ∃ (hT : MeasureTheory.MeasurePreserving T μ μ),
+      (Submodule.span ℂ {v | ∃ c, (MeasureTheory.Lp.compMeasurePreservingₗᵢ ℂ T hT) v = c • v}).topologicalClosure = ⊤
+def Price.PureSystem.{u_1} : {X : Type u_1} → [MeasurableSpace X] → (X → X) → Prop :=
+fun {X} [MeasurableSpace X] T =>
+  ∃ μ,
+    MeasureTheory.IsProbabilityMeasure μ ∧
+      Price.DiscreteSpectrum T μ ∧
+        ∀ (η : MeasureTheory.Measure X),
+          MeasureTheory.IsProbabilityMeasure η → MeasureTheory.MeasurePreserving T η η → η = μ
+'Twin.commuting_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.finite_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.family_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.uniform_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowersMix.centralizer_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowersMix.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.shared_eig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.shared_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Bank.rate_pisot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Bank.primB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Bank.pisotB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Bank.bound_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Bank.uniform_discrepancy_of_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Frame.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Frame.control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Frame.pool_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Frame.pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Frame.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Bank.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Frame.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Frame.length_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Frame.placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Frame.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Bank.pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Example.determinants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Example.no_common_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Example.words_do_not_commute' depends on axioms: [propext]
+'Twin.Example.pisot_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Example.all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Example.switching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Example.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Example.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Negative.rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Negative.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Negative.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Twin.Negative.not_pisot' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+COMPLETE 261

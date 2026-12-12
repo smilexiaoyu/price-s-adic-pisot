@@ -1,0 +1,4 @@
+* text eol=lf
+release/evidence/*.log whitespace=-blank-at-eol,-blank-at-eof
+release/Moving/Frequencies.lean whitespace=-blank-at-eol
+release/regression/overlap.py whitespace=-blank-at-eof
