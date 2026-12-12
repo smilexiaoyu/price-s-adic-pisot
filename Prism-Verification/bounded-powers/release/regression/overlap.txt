@@ -1,0 +1,10 @@
+det=2,4; M-factor pairs=64; factorizations of tau=0
+R: states=60 edges=[146, 268]
+  robust=[2, 6, 12, 34, 60] min_winning_by_word=[2, 8, 24, 52, 60] depth=4
+  graph-sha256=7133c1c5fe1bc661afabf78a0b119504c129b7f14df9955281133c0972a64a6b
+R+sqrt(2): states=68 edges=[174, 308]
+  robust=[2, 6, 12, 34, 66, 68] min_winning_by_word=[2, 8, 24, 60, 68] depth=4
+  graph-sha256=b7ad1e3e3ca36d6e7be0dabcc5d779dc9825e2f8bdf79bf8bec57e2cfa092803
+2R+sqrt(2): states=128 edges=[322, 624]
+  robust=[2, 6, 12, 34, 68, 122, 128] min_winning_by_word=[2, 8, 24, 64, 120, 128] depth=5
+  graph-sha256=ac10005c72a60505844862237c0dc870b9a4be661d66ea2e6b3e72782c478177

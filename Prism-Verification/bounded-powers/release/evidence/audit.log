@@ -1,0 +1,81 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Checked source scan 240
+Phase one checked 229
+Nonunit/Example.lean ba2b912397881de7999568a795efa11971ff3e63a072e53186238e9cdc2de395 0
+Powers/Levels.lean da02155b6677b022a1975952a99b1d88cb16b8dd1f19606e20b85bbd18e68433 0
+Powers/Balance.lean 3032f7026a44aa287518d07125f5a0f40d40f031a5cd4c191c0700bddfa00617 0
+Powers/Frame.lean d16d9e061be00226a0e4eb5aa6de08451d026345da606e6d8a2c59e2fe386407 0
+Powers/Uniform.lean 11f78dcedcccc6711216e3e5c01ec06ec16d8798f0eacd2b8de0ee7d8c726659 0
+Powers/Placement.lean cb9a774add4a706f0a0335d3ff86dac2f32238a0ca4594466517f9a48aa77c95 0
+Powers/Gaps.lean 03cb0e5f3b5865bfa7bfc451681e8db8bc55c08fdc7a1f8cc4a3d27d978f509c 0
+Powers/Main.lean a020a28773f6ec77ed58d124bfeb0562807320aeb46d5ba5635d025ff636674c 0
+Powers/Regression.lean ad5556bede48342e039f82e95a4e9e505da72fbf8c3ad5415f63f6cec1fc8ba7 0
+Powers/Alphabet.lean 76d0dc3be14ca0f61535ed7377dfa8216cc1f1b750d8a2a7f7be83ae42d9fc7a 0
+Powers/Audit.lean 3fb4924dda74f8b2cc383ec93bf316de819af383052f547cf5814c18cf981caf 0
+Powers.nonunit_bounded_powers {n : ℕ} (hn : 2 ≤ n) (M : Matrix (Fin n) (Fin n) ℤ) (h : ∀ (i j : Fin n), 0 ≤ M i j)
+  (hp : CommonMatrix.Primitive M) (hi : CommonMatrix.IrreduciblePisot M) (hd : 1 < |M.det|) (Q : ℕ) (_hQ : 1 ≤ Q)
+  (σ : Price.Directive.Seq (Fin n)) (_hne : ∀ (k : ℕ) (a : Fin n), σ k a ≠ []) (q : ℕ → ℕ)
+  (hq : ∀ (k : ℕ), 1 ≤ q k ∧ q k ≤ Q) (he : ∀ (k : ℕ), Price.Directive.incidence (σ k) = M ^ q k) :
+  Price.PureSystem ⇑(Price.Directive.shift σ 0)
+Powers.spectrum {n : ℕ} (hn : 2 ≤ n) (M : Matrix (Fin n) (Fin n) ℤ) (h : ∀ (i j : Fin n), 0 ≤ M i j)
+  (hp : CommonMatrix.Primitive M) (hi : CommonMatrix.IrreduciblePisot M) (Q : ℕ) (σ : Price.Directive.Seq (Fin n))
+  (hs : ∀ (k : ℕ), ∃ q, 1 ≤ q ∧ q ≤ Q ∧ Price.Directive.incidence (σ k) = M ^ q) :
+  Price.PureSystem ⇑(Price.Directive.shift σ 0)
+Powers.finite_alphabet.{u_1} {A : Type u_1} [Fintype A] [DecidableEq A] [TopologicalSpace A] [DiscreteTopology A]
+  [MeasurableSpace A] [BorelSpace A] (hn : 2 ≤ Fintype.card A) (M : Matrix A A ℤ) (h : ∀ (i j : A), 0 ≤ M i j)
+  (hp : CommonMatrix.Primitive M) (hi : CommonMatrix.IrreduciblePisot M) (Q : ℕ) (σ : Price.Directive.Seq A)
+  (hs : ∀ (k : ℕ), ∃ q, 1 ≤ q ∧ q ≤ Q ∧ Price.Directive.incidence (σ k) = M ^ q) :
+  Price.PureSystem ⇑(Price.Directive.shift σ 0)
+Powers.uniform_all {n : ℕ} [PaperLib.Pisot.Native.AlphabetSize n] [PaperLib.Pisot.Native.AlphabetSize.card.AtLeastTwo]
+  (hn : 2 ≤ n) (M : Matrix (Fin n) (Fin n) ℤ) (Q : ℕ) (h : ∀ (i j : Fin n), 0 ≤ M i j) (hp : CommonMatrix.Primitive M)
+  (hi : CommonMatrix.IrreduciblePisot M) :
+  ∃ d N,
+    ∀ (w : ℕ → Powers.Step M Q) (s : ℕ),
+      ∃ p,
+        (Powers.allRules M Q h).E w s p ≤ N ∧
+          ∀ (i j : PaperLib.Pisot.Native.Letter),
+            ∀ z ∈ d.data.Pool,
+              PaperLib.Pisot.Native.PositiveParentOverlap d.data.ℓ i j z →
+                Nonunit.Hit (Powers.B (Powers.allRules M Q h) w s p) i j z
+Powers.two {n : ℕ} (hn : 2 ≤ n) (M : Matrix (Fin n) (Fin n) ℤ) (h : ∀ (i j : Fin n), 0 ≤ M i j)
+  (hp : CommonMatrix.Primitive M) (hi : CommonMatrix.IrreduciblePisot M) (σ : Price.Directive.Seq (Fin n))
+  (he : ∀ (k : ℕ), Price.Directive.incidence (σ k) = M ∨ Price.Directive.incidence (σ k) = M ^ 2) :
+  Price.PureSystem ⇑(Price.Directive.shift σ 0)
+Powers.one {n : ℕ} (hn : 2 ≤ n) (M : Matrix (Fin n) (Fin n) ℤ) (hp : CommonMatrix.Primitive M)
+  (hi : CommonMatrix.IrreduciblePisot M) (σ : Price.Directive.Seq (Fin n))
+  (he : ∀ (k : ℕ), Price.Directive.incidence (σ k) = M) : Price.PureSystem ⇑(Price.Directive.shift σ 0)
+Powers.Regression.switching (w : ℕ → Bool) :
+  Price.PureSystem
+    ⇑(Price.Directive.shift (fun k => if w k = true then Powers.Regression.tau else Powers.Regression.sigma) 0)
+def Price.PureSystem.{u_1} : {X : Type u_1} → [MeasurableSpace X] → (X → X) → Prop :=
+fun {X} [MeasurableSpace X] T =>
+  ∃ μ,
+    MeasureTheory.IsProbabilityMeasure μ ∧
+      Price.DiscreteSpectrum T μ ∧
+        ∀ (η : MeasureTheory.Measure X),
+          MeasureTheory.IsProbabilityMeasure η → MeasureTheory.MeasurePreserving T η η → η = μ
+def Price.DiscreteSpectrum.{u_1} : {X : Type u_1} →
+  [inst : MeasurableSpace X] → (X → X) → MeasureTheory.Measure X → Prop :=
+fun {X} [MeasurableSpace X] T μ =>
+  MeasureTheory.IsFiniteMeasure μ ∧
+    ∃ (hT : MeasureTheory.MeasurePreserving T μ μ),
+      (Submodule.span ℂ {v | ∃ c, (MeasureTheory.Lp.compMeasurePreservingₗᵢ ℂ T hT) v = c • v}).topologicalClosure = ⊤
+def Price.Directive.space.{u_1} : {A : Type u_1} → Price.Directive.Seq A → ℕ → Set (ℤ → A) :=
+fun {A} σ s => {x | ∀ (z : ℤ) (m : ℕ), Price.Directive.window x z m ∈ Price.Directive.language σ s}
+def Price.Directive.language.{u_1} : {A : Type u_1} → Price.Directive.Seq A → ℕ → Set (List A) :=
+fun {A} σ s => {u | ∃ n i, u <:+: Price.Directive.block σ s n i}
+'Powers.nonunit_bounded_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.finite_alphabet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.uniform_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.Regression.switching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.Regression.no_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.Regression.determinants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.Frame.pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.Frame.placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.Frame.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Powers.Bank.uniform_discrepancy_of_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+AXIOM AUDITS 13 PASS
+COMPLETE 240 local Lean sources
