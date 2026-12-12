@@ -1,0 +1,13 @@
+{
+  "sha256": "672f0742b2bea4232915e2e50fbbe7c55f614b2ba70b991b0acb9a2dc0b7be4e",
+  "bytes": 457940488,
+  "lines": 8534925,
+  "declarations": 63294,
+  "roots": [
+    "Sadic.finite_alphabet",
+    "Sadic.finite_family",
+    "Sadic.Example.all_orders",
+    "Sadic.binary_finite_family",
+    "Sadic.uniform"
+  ]
+}

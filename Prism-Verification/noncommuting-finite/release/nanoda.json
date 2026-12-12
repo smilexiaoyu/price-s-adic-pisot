@@ -1,0 +1,25 @@
+{
+  "export_file_path": "sadic.ndjson",
+  "use_stdin": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "pp_declars": [
+    "Sadic.finite_alphabet",
+    "Sadic.finite_family",
+    "Sadic.Example.all_orders",
+    "Sadic.binary_finite_family",
+    "Sadic.uniform"
+  ],
+  "pp_to_stdout": true,
+  "pp_options": {
+    "proofs": false,
+    "width": 110
+  },
+  "print_success_message": true
+}
